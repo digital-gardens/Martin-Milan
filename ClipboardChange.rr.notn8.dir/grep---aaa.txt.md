@@ -1365,3 +1365,184 @@
   - ###### - AI Mode
   - ######- Assistant
   - ###### - Gemini Apps
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  -  - ###### Hádej kdo tě hlídá
+  - - # which web apps work with local dirs like e.g. vscode.dev
+  - - # which web apps work with local dirs like e.g. vscode.dev
+  - - # which web apps work with local dirs like e.g. vscode.dev
+  - ###### - Kromě hudební scény a žánru se riot grrrl stala subkulturou zahrnující 
+- ######   DIY etiku, ziny, umění, politické akce a aktivismus. Hnutí se rychle rozšířilo daleko za hudební kořeny a ovlivnilo živou zinovou a internetovou povahu čtvrté vlny feminismu. Aktivistky organizovaly setkání a pobočky, podporovaly
+  - ###### - Mezitím se situace zamotala i v označení elektrické hudby. Přestával se užívat pojem Rock and roll – to znělo vždycky příliš úpadkově a americky, a tak se na čas ujal termín twistové skupiny, který brzy vystřídal 'big-beat'. Kolikrát se na téma big-beat diskutovalo, se nedá spočítat. Jinde se prakti
+  - ###### - V roce 1963 se spojením souborů Big Beat Quintet a Karkulka zrodila legenda československého rocku, kapela Olympic, v níž se vystřídala většina hvězd tehdejší bigbítové scény. Začínají se natáčet první singly. V roce 1964 Olympic opouští Semafor a stává se profesionální kapelou, vydávající své první
+- ###### ![](https://www.pribehheavymetalu.cz/aaagrafika/pasek.jpg)
+  - ###### - „Život je příliš krátký na to, abys dělal věci, které nemiluješ.“
+  - # minimap Local Directory Web Apps
+  - # awesome local web apps
+  - # awesome vscode minimap asciiart
+  - ###### - edge://apps/details/vscode.dev/jhdpafkbedbgckdnecbbppbpboebapeb
+  - ###### - edge://settings/privacy/sitePermissions/allSites/siteDetails?site=https://vscode.dev
+  - # dievini vscode.dev,cve,vscode-web
+  - ###### - ===Runs in the browser (e.g. vscode.dev), supports editing GitHub repositories and live collaboration.
+  - # - Moje aktivita.## autohotkey.publ.v2 .. #aa reloaded  ----------------.###### Hádej kdo tě hlídá
+  - ###### - extensions.. recommended.. how can i add all my installed extensions to the re
+- # chrome apps or extensions that can work with local dirs with .csv files  
+  - - # chrome apps or extensions that can work with local dirs with .csv files  
+  - - # chrome apps or extensions that can work with local dirs with .csv files  
+  - - # chrome apps or extensions that can work with local dirs with .csv files  
+  - ###### - C:\Users\marti\OneDrive\Dokumenty\00-MM\vscode.dev-for-the-web\extensions.txt
+  - - # vscode extension list .. i would like to add the list of all my installed extensions .. to the list of recommended extensions in an experimental workspace
+- ###### luna paint in vscode.dev
+- # i am so weak, that i write into my clipboard log
+- # sdružení Tempus //čas
+- # sdružení Tempus //čas
+  - - # Tempus Association //time
+  - - # Tempus Association //time
+  - #rps⬇️sundown.011J-02 🎵rukou-bricho   1804-JM
+  - #rps💛 0111 rukou 🌬️😮‍💨😤😡nos YSong screen apnea or email apnea
+  - #rps^fℹ️ .meta.rrr .VIC.DUL ^f find .Workspace   -- rr tre ---Work----space0 fail🆕add emoji 
+  - ###### - 😮‍💨
+  - ###### - 🌬️
+  - ###### - 😤
+  - ###### - • Emoji Kitchen – nástroj inspirovaný funkcí z klávesnice Gboard pro vytváření kombinovaných samolepek ze dvou emotikonů.
+  - #Emoji Fusion: AI-Generated Creative Emoji Mashups!
+  -   - #rps💛 0111 rukou 🌬️😮‍💨😤😡nos YSong screen apnea or email apnea
+  - - # ||: .repeatSpace // .0111.ddk.rrr 🎵🌬️😮‍💨️😤😡😮‍💨 :||
+  - # - https://onedrive.live.com/sharedbyyou
+  - # - https://onedrive.live.com/shared
+  - # - https://account.microsoft.com/family/home
+  - ###### - When Microsoft 365 detects a ransomware attack, you'll get a notification on your device and receive an email from Microsoft 365. If you're not a subscriber, your first notification and recovery is free. See available plans.
+  - ###### - edit pozn. také platím Microsoft 365.. nejlevnější tarif je pro 6 lidí
+  - ###### - platím Google disk... nejlevnější tarif je 100GB pro 6 lidí
+  - ###### - začal jsem platit Google Gemini ai...nejlevnější tarif je  pro 6 lidí
+  -   - # - https://account.microsoft.com/family/home
+  -   - # - https://onedrive.live.com/sharedbyyou
+  - # - https://onedrive.live.com/shared
+  -   - # - https://account.microsoft.com/family/home
+  - # - https://onedrive.live.com/sharedbyyou
+  - # - https://onedrive.live.com/shared
+  - # - https://account.microsoft
+  - # - https://onedrive.live.com/sharedbyyou
+  - # - http
+  - # - https://onedrive.live.com/sharedbyyou
+  - # - http
+  - # - https://onedrive.live.com/sharedbyy
+  - # ℹ️ℹ️ℹ️ℹ️ dle filosofie dr. Praška a antifragility ... možná se rodina pro příštích 50 let trochu posílila ...
+  - # ℹ️ℹ️ℹ️ℹ️ dle filosofie dr. Praška a antifragility ... možná se rodina pro příštích 50 let trochu posílila ...
+  - # ℹ️ℹ️ℹ️ℹ️ dle filosofie dr. Praška a antifragility ... možná se rodina pro příštích 50 let trochu posílila ...
+  - - # // darek k Vanocum ...
+  - # ℹ️ℹ️ℹ️ℹ️ dle filosofie dr. Praška a antifragility ... možná se rodina pro příštích 50 let trochu posílila ...
+  - # rps ℹ️ℹ️ℹ️ℹ️ dle filosofie dr. Praška a antifragility ... možná se rodina pro příštích 50 let trochu posílila ...
+  - # rps ℹ️ℹ️ℹ️ℹ️ dle filosofie dr. Praška a antifragility ... možná se rodina pro příštích 50 let trochu posílila ...
+  - # rps ℹ️ℹ️ℹ️ℹ️ dle filosofie dr. Praška a antifragility ... možná se rodina pro příštích 50 let trochu posílila ...
+  - # rps ℹ️ℹ️ℹ️ℹ️ dle filosofie dr. Praška a antifragility ... možná se rodina pro příštích 50 let trochu posílila ...
+  - # rps ℹ️ℹ️ℹ️ℹ️ dle filosofie dr. Praška a antifragility ... možná se rodina pro příštích 50 let trochu posílila ...
+  - # rps ℹ️ℹ️ℹ️ℹ️ dle filosofie dr. Praška a antifragility ... možná se rodina pro příštích 50 let trochu posílila ... - Hledat Googlem
+  - - ###### tumsa nakte zala zale 
+  - - ###### song lyrics.. tumsa nakte zala zale 
+  - - ###### tumsa nakte zala zale 
+  - - # ℹ️ ......songs, písně ,Tumša nakte, zaļa zāle Laukā laidu kumeliņu
+  - # skill
+- ######   and documentation. Progressive disclosure via index.md files solves one of the biggest bottlenecks in agentic workflows: context window bloat and wasted tokens on irrelevant instructions.
+  - ###### - Struktura: Soubor se skládá z hlavičky YAML frontmatter (minimálně name a description) a vlastních instrukcí v Markdownu. Složka se dovedností může obsahovat i přiložené skripty, šablony nebo referenční materiály.
+  - # what are some new terms, identifiers and phrases, related to .. "skill.md"
+- ###### title: "**index.md** - progressive disclosure. Agents navigate the bundle by reading index files at each level, drilling down only when the task is relevant. This is the same progressive loading that makes Claude Skills token-efficient."
+  - ###### - The same post points at the fix without quite naming it. It recommends keeping "lightweight identifiers (file paths, stored queries, web links, etc.)" and having agents "dynamically load data into context at runtime using tools." It describes agents that "incrementally discover relevant context thro
+  - ###### - Three teams got here independently, which is usually a sign the idea is real rather than fashionable.
+  - ###### - <a href="http://go/chrome-devtools:automatic-workspace-folders-design">go/chrome-devtools:automatic-workspace-folders-design</a>
+  - ###### - f12 128
+  - # what are some new terms, identifiers and phrases, related to .. ""
+  - # what are some new terms, identifiers and phrases, related to .. "open knowledge format"
+  - # Show me a nearly minimal example of an OKF file tree .. with YAML frontmatter
+  - # Show me a nearly minimal example of an OKF file tree .. with YAML frontmatter
+  - ###### - Start dated notes with `YYYY-MM-DD` or `YYMMDD`.
+  - ###### - Avoid spaces in filenames so relative links stay portable.
+  - ###### - Each concept's ID is simply its relative path without .md (for example, rules/file-naming).
+  - ###### -  Willison, Simon (10 October 2025). "Superpowers: How I'm using coding agents in October 2025". Simon Willison's Weblog.
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - - ###### rož.nov.ské.. ho..di.ny 
+  - - ###### song lyrics.. tum.sa. na..kte za.la za..le 
+  - ###### - dup-koshik-pred-odeslanim
+  - ## November 26, 2026
+  - - ###### ❔ smím napsat babičce Tvoje telefonní číslo?
+  - - ##### ❔ smím napsat babičce Tvoje telefonní číslo?
+  - # WhatsApp Chat Export: Charri Lay
+  - ###### songs help me to breathe
+  - -# I am researching
+  - # //// ℹ️ 20261111  musím na kontrolu na psychiatrii ... (doufám, že se mi podaří udržet moji váhu)
+  - ###### pomalu mohu  přecházet na 1 nebo více z  vscode + gemini, antigravity+gemini, vscode+claude
+  - # přecházet ℹ️  na jiné AI raději **postupně** ,  pomalu, spojitě, ℹ️ℹ️ℹ️ srovnávat
+  - ###### až teď mě napadlo
+  - ###### // kopíruji z mého clipboard_log, proto ten zvláštní markup na začátku řádků, vysvětlím později
+- ###### C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\Charri Lay\November 26, 2026.md
+- ###### C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261128.clipboard_log.rr.n8.txt.md
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - - ###### rož.nov.ské.. ho..di.ny 
+  - - ###### song lyrics.. tum.sa. na..kte za.la za..le 
+  - ## November 26, 2026
+  - - ###### ❔ smím napsat babičce Tvoje telefonní číslo?
+  - - ##### ❔ smím napsat babičce Tvoje telefonní číslo?
+  - # WhatsApp Chat Export: Charri Lay
+  - ###### songs help me to breathe
+  - -# I am researching
+  - # //// ℹ️ 20261111  musím na kontrolu na psychiatrii ... (doufám, že se mi podaří udržet moji váhu)
+  - ###### pomalu mohu  přecházet na 1 nebo více z  vscode + gemini, antigravity+gemini, vscode+claude
+  - # přecházet ℹ️  na jiné AI raději **postupně** ,  pomalu, spojitě, ℹ️ℹ️ℹ️ srovnávat
+  - ###### až teď mě napadlo
+  - ###### // kopíruji z mého clipboard_log, proto ten zvláštní markup na začátku řádků, vysvětlím později
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - - # ||: .repeatSpace // .0111.ddk.rrr 🎵🌬️😮‍💨️😤😡😮‍💨 :||
+  -   - ###### - - ℹ️ #aa *G*, 80 bpm 1. Nandej mi do hlavy tvý brouky A bůh nám seber beznaděj V d hn  uši zbylo světlo z jedný holky Tak mi teď ...
+  -   - ###### - Nohavica Jaromír - Dokud se zpívá
+  - - ###### pf- hard snare
+- # I will respond to your topics in a week or 2 🎵 , I hope
+- ##
+  - - ###### C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\Charri Lay\1128.chat.md
+  -   - - ###### rož.nov.ské.. ho..di.ny 
+  -   - - ###### song lyrics.. tum.sa. na..kte za.la za..le 
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261128.clipboard_log.rr.n8.txt.md
+  -   - # Show me a nearly minimal example of an OKF file tree .. with YAML frontmatter
+- ###### please write a nearly minimal example of an OKF bundle
+- ###### please write a nearly minimal example of an OKF bundle
+  - # OKF Bundle
+  - # OKF Bundle
+- ###### nnn warning - Files without a `type` field—like `AGENTS.md`—are skipped by OKF consumers.
+  - ###### - Skipped as non-concepts. Validators may log a warning.
+  - ###### warn - Watch out for AGENTS.md itself: An OKF consumer skips it, while a coding agent (like Claude Code or Codex) still reads it for instructions—the two layers simply ignore each other's files.   
+- ###### please write a nearly minimal example of an OKF bundle
+- ###### please write a nearly minimal example of an OKF bundle
+- ###### please write a nearly minimal example of an OKF bundle
+- ###### btw, can skill name contain unicode characters like lowercase latin letters with diacritics??
+  - - ###### btw, can skill name contain unicode characters like lowercase latin letters with diacritics??
+  - # I will stick to plain ASCII
+  - # please write a skill.md file ...
+- ###### /// I am merely a retiree, a hobbyist
+  - # can I add this /cz skill to *your* memory
+  - ## Sensitive areas
+  - ## Psychological stability and groundedness
+  - ## Claude's wellbeing
+  - # CONFIG
+  - # UTILITIES
+  - # API
+  -     # Build response -> filepath mapping (absolute paths for PyCharm clickability)
+  -                 # Ramp up: double the last successful, but cap at max_tokens
+  -                 # Early abort if not enough valid responses to possibly reach consensus
+  -                     # lstrip to avoid double spaces at join point (prefill already ends with space from trim_to_word_boundary)
+  - - # ℹ️ ......songs, písně ,Tumša nakte, zaļa zāle Laukā laidu kumeliņu
+  - - ###### tsh- open hi-hat
+  - ## Why you received the "Important changes to your OneDrive files" email
+  - ### How do I prevent OneDrive from renaming my folders?
+  - ## Why OneDrive changes filenames that contain unsupported characters
+- # chromium sandbox windows  
+- ###### chromium sandbox windows  ... uses integrity levels and restricted tokens to sandbox processes on Windows
+- ###### who else uses integrity levels and restricted tokens to sandbox processes on Windows  
+- ###### title: "Claude Desktop on Windows quietly sandboxes everything it runs. Cost me 3 days of Fable tokens on repairs that never touched my real system"
+  - ###### - Turns out the desktop app installs as an MSIX package. Anything a session spawns, PowerShell included, plus whatever PowerShell launches like OUTLOOK.EXE or rundll32, runs inside that container. HKCU registry writes from there go into a package-private virtual registry that the real Windows never se
+  - # chromium sandbox windows  
+- ###### uses integrity levels and restricted tokens to sandbox processes on Windows
+- ###### who else uses integrity levels and restricted tokens to sandbox processes on Windows  
+  - # chromium sandbox windows  
+- ###### chromium sandbox windows  ... uses integrity levels and restricted tokens to sandbox processes on Windows
+- ###### who else uses integrity levels and restricted tokens to sandbox processes on Windows  
+  - - ###### could it mean, that antigravity ide extensions are sandboxed, ... nnno
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
