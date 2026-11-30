@@ -6,17 +6,23 @@
 - # --- todo slightly increase the 255
 
 
+- ###### i reverted to the original powershell 2 command 
+```powershell
+
+Add-Type -AssemblyName PresentationFramework
+[System.Windows.MessageBox]::Show("rsi app ate mouse events", "Clipboard Log", [System.Windows.MessageBoxButton]::OK, [System.Windows.MessageBoxImage]::Information, [System.Windows.MessageBoxResult]::OK, [System.Windows.MessageBoxOptions]::DefaultDesktopOnly  )
+
+```
+
 
 - # ||: .repeatSpace // .0111.ddk.rrr 🎵🌬️😮‍💨️😤😡😮‍💨 :||
 - # .0111.ddk.rrr 
 - # .0111.rr 
 
 
-
 - ###### Microsoft Task Scheduler
 - ###### [ |o] Enable all tasks History
 20261021
-
 
 Important: On Pixel phone, some of these steps work only on Android 11 and up. Learn how to check your Android version.
 
@@ -29,7 +35,6 @@ https://www.znamylekar.cz/profil/jana-brychtova#profile-info
 - #  meta .how to .remember.. 20261002 .Log? .Ded? a .bicategory of .logics?  of institutions? .2-.rig of logics???
 
 
-
   - # "b - k - b b k -" beatbox
   -  it's just written as it sounds, most commonly (for example):
 
@@ -37,19 +42,19 @@ https://www.znamylekar.cz/profil/jana-brychtova#profile-info
 
 - ###### k- standard snare
 
-pf- hard snare
+- ###### pf- hard snare
 
-ka- rim shot
+- ###### ka- rim shot
 
 - ###### t or ts- closed hi-hat
 
-tsh- open hi-hat
+- ###### tsh- open hi-hat
 
 - ###### d or dm- toms
 
-ff- brushes on snare
+- ###### ff- brushes on snare
 
-psh- crash cymbal
+- ###### psh- crash cymbal
 
 There is no official beatboxing alphabet but this 
   - d or dm- toms
@@ -58,24 +63,42 @@ There is no official beatboxing alphabet but this
 
 
 
-  - - ℹ️ #aa *G*, 80 bpm 1. Nandej mi do hlavy tvý brouky A bůh nám seber beznaděj V d hn  uši zbylo světlo z jedný holky Tak mi teď ...
+  - ###### - - ℹ️ #aa *G*, 80 bpm 1. Nandej mi do hlavy tvý brouky A bůh nám seber beznaděj V d hn  uši zbylo světlo z jedný holky Tak mi teď ...
 
   - ;  explorer     "C:\Users\marti\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup"
-  - Nohavica Jaromír - Dokud se zpívá
+  - ###### - Nohavica Jaromír - Dokud se zpívá
 
   - 	;Send, {Down}
 - ###### ^f12  
 
-I am interested 
-in the discussion about time signatures and rhythm patterns, particularly the differences between 2/4 and 4/4 time. The conversation highlights how these time signatures can affect the feel and structure of music, and how they are used in various musical contexts.  - I am interested 
 
 
 ---
 
+dir
+code ..
+
+
+- # I will respond to your topics in a week or 2 🎵 , I hope
+
+for now🎵 , I will paste a recent link, that is distantly related to your topic,
+and that seems inspiring to me 🎵 
+https://www.reddit.com/r/claudexplorers/comments/1saecnt/claude_as_emotional_support_and_cognitive/?sort=top
+
+- ###### //// i write "🎵" , when i want to remember a related song lyrics ... i hope that you dont mind
+////// your mom says, that some songs ~~ annoy
+- ###### i can reduce my frequency of writing "🎵" 
+
+
+, if you want me to do that 
+
+
+
+
+
 - # ℹ️ I am interested 
 
 - #  I apologize ... sometimes I reply  ℹ️ in a week or 2
-
  // je toho na mne ted' moc
 
 - ## I am researching 
@@ -226,3 +249,29 @@ c:\Users\marti\OneDrive\Dokumenty\0111--songs--music--lyrics----písně--texty\5
 c:\Users\marti\OneDrive\Dokumenty\0111--songs--music--lyrics----písně--texty\5.Clippings\03 Číslo na konzultační centrum záchranky je těžké dohledat.md
 c:\Users\marti\OneDrive\Dokumenty\0111--songs--music--lyrics----písně--texty\5.Clippings\DIP WINDOW lunch.md
 
+
+
+```powershell
+
+Add-Type -AssemblyName System.Windows.Forms
+
+$owner = New-Object System.Windows.Forms.Form
+$owner.TopMost = $true
+$owner.ShowInTaskbar = $false
+$owner.StartPosition = 'Manual'
+$owner.Location = New-Object System.Drawing.Point(-32000, -32000)
+$owner.Size = New-Object System.Drawing.Size(1,1)
+$owner.Show()
+
+[System.Windows.Forms.MessageBox]::Show(
+  $owner,
+  "Test message",
+  "Clipboard Log",
+  [System.Windows.Forms.MessageBoxButtons]::OK,
+  [System.Windows.Forms.MessageBoxIcon]::Information
+)
+
+$owner.Close()
+$owner.Dispose()
+
+```

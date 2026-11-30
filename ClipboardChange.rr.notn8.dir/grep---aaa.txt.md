@@ -1551,3 +1551,15 @@
   - ###### - https://gemini.google.com/app/61885c84d1acc1ae
 - ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
 - ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ###### i killed onedr sync service,  and  then it did not come back
+- ###### was it of another user??? 
+- # rsi app ate mouse      events
+- ###### oops that is too long for f8  ... C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\15-notgrep-🎵-hand.selected-aaa.txt.md
+- ###### i reverted to the original powershell 2 command 
+  - - # rsi app ate mouse      events
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  -   - - # rsi app ate mouse      events
+  - # taskm onedri
+  - # taskm onedri
+  - ### [Batch file: Drop elevated privileges (run a command as...](https://stackoverflow.com/questions/20218076/batch-file-drop-elevated-privileges-run-a-command-as-original-user)
+- ###### i reverted to the original powershell 2 command 
