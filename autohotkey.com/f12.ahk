@@ -47,10 +47,16 @@ $F12::
 ;1028 comment out
 	;Send {Home}+{End}
 	;Send this is a test {Enter} , aaaa ; bbbb
+
+
 	Sleep 200  ; v2: no comma after command name
 
 	Send "^c"  ; v2: keys are a quoted string
+; aaa causing ahk error?  something like:  Can't write to file  The process cannot access the file because it is being used by another process.  ?
+; AA WORKAROUND: LONGER sleep??
 	Sleep 200  ; v2: no comma after command name
+
+
 
 	Send "{Down}"  ; v2: quoted string
 	;Sleep, 460
@@ -66,7 +72,10 @@ $F12::
         contents2 := "f12 " . StrLen(contents2)  ; "  " contents2
         ;contents2 := "  f12 debug 20261114  " . StrLen(contents2)  ; "  " contents2
 
-        FileAppend  "  - "  contents2 "`n", logFile, "UTF-8"
+        ;;;;;;;;FileAppend  "  - "  contents2 "`n", logFile, "UTF-8"
+; #BUG causing ahk error:  something like:  Can't write to file  The process cannot access the file because it is being used by another process.   ....
+;aaa  when 9.clipb is foreground,  and  the script is running,  and  f12 is pressed,  then 9.clipb is not able to write to the log file,  because the log file is being used by another process.  ?
+; AA WORKAROUND:  use a temp file, ?
 
 
 ;20261025

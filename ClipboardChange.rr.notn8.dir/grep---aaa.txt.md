@@ -1543,6 +1543,11 @@
   - # chromium sandbox windows  
 - ###### chromium sandbox windows  ... uses integrity levels and restricted tokens to sandbox processes on Windows
 - ###### who else uses integrity levels and restricted tokens to sandbox processes on Windows  
+  - ###### - OpenAI Codex on Windows (a notable design split)Codex uses write-restricted tokens via CreateRestrictedToken plus synthetic restricting SIDs to limit which folders an AI agent can modify.Notably, OpenAI evaluated Low integrity and rejected it.Relabeling a developer's workspace as Low integrity would
+  - ###### - OS version requirement:It requires Windows 11 24H2 or later with the August 2026 update or later.On Windows 10 or unpatched Windows 11 builds, the sandbox is unavailable.
+  - ###### - Windows Process Security Environments are quickly replacing older ad-hoc token hacks for local AI agents.
   - - ###### could it mean, that antigravity ide extensions are sandboxed, ... nnno
+- ######   - Neither VS Code nor Google Antigravity sandboxes desktop IDE extensions.
+  - ###### - https://gemini.google.com/app/61885c84d1acc1ae
 - ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
 - ## autohotkey.publ.v2 .. #aa reloaded  ----------------  

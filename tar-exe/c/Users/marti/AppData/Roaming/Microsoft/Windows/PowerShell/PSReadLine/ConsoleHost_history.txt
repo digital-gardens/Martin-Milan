@@ -3859,3 +3859,7 @@ code ..
 dir
 mkdir skill-md---okf-bundle---related
 pwsh
+Add-Type -AssemblyName PresentationFramework
+[System.Windows.MessageBox]::Show("Test message", "Clipboard Log")
+[System.Windows.MessageBox]::Show("Test message", "Clipboard Log", [System.Windows.MessageBoxButton]::OK, [System.Windows.MessageBoxImage]::Information, [System.Windows.MessageBoxResult]::OK, [System.Windows.MessageBoxOptions]::DefaultDesktopOnly  )
+[System.Windows.MessageBox]::Show("rsi app ate mouse events", "Clipboard Log", [System.Windows.MessageBoxButton]::OK, [System.Windows.MessageBoxImage]::Information, [System.Windows.MessageBoxResult]::OK, [System.Windows.MessageBoxOptions]::DefaultDesktopOnly  )

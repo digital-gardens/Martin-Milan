@@ -191,6 +191,10 @@ ClipChanged(DataType) { ; I renamed 'Type' to 'DataType' to avoid confusion, but
 
 
 
+;==============================  2026  #include s ARE AT AAAA  THE END     ============================== yyyy do the test at the end of this file yyyy
+
+
+
 ;==============================  20260609.1221  hotstrings yyyy   ============================== yyyy do the test at the end of this file yyyy
 ; #n qqache?      #todo eee?
 ; #n capslock -- hand ache?  #todo  sss?  ddd
@@ -219,6 +223,9 @@ ClipChanged(DataType) { ; I renamed 'Type' to 'DataType' to avoid confusion, but
 :X*:hh::Send("{#}")
 
 ;============================== F12 (separate file) ==============================
+
+
+
 #Include %A_ScriptDir%\f12.ahk
 
 
