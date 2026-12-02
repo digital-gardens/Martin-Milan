@@ -1,0 +1,30 @@
+{
+	"apps": [
+		{
+			"installId": "8aa4cf5067757bb374c48fe86c9a4743",
+			"artifactUuid": "ada89473-a165-4eda-9e52-b6adc4d797dd",
+			"org": "85112e05-2c20-4998-b076-130fb4cbd1f3",
+			"name": "Vitals System Monitor",
+			"places": [
+				"startMenu",
+				"desktop"
+			],
+			"kind": "msix",
+			"icon": "C:\\Users\\marti\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\artifact-apps\\icons\\8aa4cf5067757bb374c48fe86c9a4743-1.ico",
+			"iconSlot": 1
+		},
+		{
+			"installId": "73b5b2f9770d4fc9e3ef1959853a76d6",
+			"artifactUuid": "afa459c1-9805-43ec-b940-74b6ead3fce9",
+			"org": "85112e05-2c20-4998-b076-130fb4cbd1f3",
+			"name": "Footprint Disk Space Explorer",
+			"places": [
+				"startMenu",
+				"desktop"
+			],
+			"kind": "msix",
+			"icon": "C:\\Users\\marti\\AppData\\Local\\Claude-Data\\claude_pzs8sxrjxfjjc\\artifact-apps\\icons\\73b5b2f9770d4fc9e3ef1959853a76d6-1.ico",
+			"iconSlot": 1
+		}
+	]
+}

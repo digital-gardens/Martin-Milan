@@ -1559,7 +1559,39 @@
   - - # rsi app ate mouse      events
 - ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
   -   - - # rsi app ate mouse      events
+  - ###### - C:\Users\marti\OneDrive\Desktop\01-joy-260406  20260512  wonder success dopamine opens possibilities happy fun pleasure good feelings útěcha úleva satisfaction  beauty - Shortcut.lnk
+  - ###### - autohotkey.com\f12.ahk
   - # taskm onedri
   - # taskm onedri
+  - ###### - C:\Users\marti\OneDrive\Dokumenty\00-MM\CVE-2026-45321--npm,github,vscode,python--20260527\trustlevel doesn't do what it is supposed to anyway, and never has although it does disable the administrators group, high instead of medium.md
   - ### [Batch file: Drop elevated privileges (run a command as...](https://stackoverflow.com/questions/20218076/batch-file-drop-elevated-privileges-run-a-command-as-original-user)
 - ###### i reverted to the original powershell 2 command 
+- ###### Add-Type -AssemblyName PresentationFramework
+- ###### [System.Windows.MessageBox]::Show("rsi app ate mouse events", "Clipboard Log", [System.Windows.MessageBoxButton]::OK, [System.Windows.MessageBoxImage]::Information, [System.Win
+- ######   - ClipboardChange.rr.notn8.dir\15-notgrep-🎵-hand.selected-aaa.txt.md
+- ###### Nový sešit
+- # Liv Boková Přepis článku o komunikaci
+- ###### ℹ️ Slovplast t 2454 Toilet Cistern: Installation & Repair
+- ###### ℹ️ℹ️ℹ️♾️🅰️⏰ vypnutí automatického mazání aktivity Gemini 251130
+- ###### ℹ️♾️Překlad Syndromu z Vysazení Antidepresiv
+- ###### ℹ️♾️ Pharmaceutical Scandal Notes Analysis
+- ###### ℹ️♾️ Informed Consent for SSRI Antidepressants
+- ###### Jedná se o lékařskou zprávu z Ambulance urgentního příjmu Neurologické kliniky 2. LF UK a FN Motol ze dne 19. 11. 2026.   
+- ###### Bederní páteř: Akutní zhoršení (exacerbace) chronické bolesti bederní páteře (kód M5496), bez známek útlaku nervového kořene (radikulopatie) a bez známek syndromu kaudy.
+- ###### Klouby: Oboustranné bolesti kyčlí a kolen (coxalgie a gonalgie bilat.), u kterých je doporučena ortopedická kontrola.
+- ###### Rehabilitace: Po odeznění akutních obtíží je vhodná rehabilitace.
+- ###### Kontrola při přetrvávání obtíží: Pokud budou potíže trvat déle než 3 týdny, navštivte praktického lékaře nebo ambulantního neurologa (ke zvážení vyšetření bederní páteře na MR či CT).
+- ###### Varovné příznaky (kontrola ihned): Při akutním zhoršení obtíží, objevení svalové slabosti, necitlivosti nebo poruše močení je nutná okamžitá neurologická kontrola.
+  -   - ###### - C:\Users\marti\OneDrive\Desktop\01-joy-260406  20260512  wonder success dopamine opens possibilities happy fun pleasure good feelings útěcha úleva satisfaction  beauty - Shortcut.lnk
+- ######   - Installed apps can send notifications or add items to your menu bar or system tray. You choose permissions for each app, and Team and Enterprise admins can turn app permissions and full access on or off for their organization.
+- ###### openai codex
+  - ###### - Google Antigravity uses two separate sandboxing layers on Windows.
+  - ###### - Commands run in an AppContainer inside a process security environment, which restricts filesystem and network access. Requires Windows 11 24H2 or later with the August 2026 update or later.
+  - ###### - Allowed in sandbox; safe, reversible commands allowed outside
+  - ######  - Run the app against a Linux environment. Connecting relaunches the app into the selected WSL distro.
+- ###### The restore point could not be created for the following reason:
+- # I have installed
+- # I have installed
+  - ###### - How can I test if Claude Desktop or Antigravity runs Electron with ELECTRON_RUN_AS_NODE?
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  

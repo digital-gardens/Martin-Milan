@@ -3863,3 +3863,5 @@ Add-Type -AssemblyName PresentationFramework
 [System.Windows.MessageBox]::Show("Test message", "Clipboard Log")
 [System.Windows.MessageBox]::Show("Test message", "Clipboard Log", [System.Windows.MessageBoxButton]::OK, [System.Windows.MessageBoxImage]::Information, [System.Windows.MessageBoxResult]::OK, [System.Windows.MessageBoxOptions]::DefaultDesktopOnly  )
 [System.Windows.MessageBox]::Show("rsi app ate mouse events", "Clipboard Log", [System.Windows.MessageBoxButton]::OK, [System.Windows.MessageBoxImage]::Information, [System.Windows.MessageBoxResult]::OK, [System.Windows.MessageBoxOptions]::DefaultDesktopOnly  )
+totalcmd C:\Users\marti\AppData\Local\Microsoft\WindowsApps\Claude_pzs8sxrjxfjjc
+pwsh
