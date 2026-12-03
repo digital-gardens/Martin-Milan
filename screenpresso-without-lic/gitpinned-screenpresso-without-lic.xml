@@ -1,7 +1,7 @@
 ﻿<ScreenpressoSettings xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <audioTimeshift>100</audioTimeshift>
   <Version>17</Version>
-  <SeqNum>2396</SeqNum>
+  <SeqNum>2398</SeqNum>
   <CheckForUpdate>false</CheckForUpdate>
   <CheckForBetaReleases>false</CheckForBetaReleases>
   <Fum>false</Fum>
@@ -10,6 +10,7 @@
   <ResizeSettings />
   <DefaultEffects />
   <DefaultResize />
+  <TempFolderScreenShots>C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\9Screenpresso</TempFolderScreenShots>
   <CurrentWorkspaceSettings />
   <CaptureHardwareAcquisition>false</CaptureHardwareAcquisition>
   <VideoCaptureToolbar>true</VideoCaptureToolbar>
@@ -28,7 +29,7 @@
     <Height>959</Height>
   </LastScreenshotRegion>
   <LastVideoRegion xsi:nil="true" />
-  <HistoryCount>50</HistoryCount>
+  <HistoryCount>40</HistoryCount>
   <HistoryHideFilesButNeverDeleteThem>true</HistoryHideFilesButNeverDeleteThem>
   <WorkspaceOrderInverted>true</WorkspaceOrderInverted>
   <WorkspaceWorkspacesExpanded>true</WorkspaceWorkspacesExpanded>
