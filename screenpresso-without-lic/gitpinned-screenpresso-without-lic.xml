@@ -1,7 +1,7 @@
 ﻿<ScreenpressoSettings xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <audioTimeshift>100</audioTimeshift>
   <Version>17</Version>
-  <SeqNum>2398</SeqNum>
+  <SeqNum>2399</SeqNum>
   <CheckForUpdate>false</CheckForUpdate>
   <CheckForBetaReleases>false</CheckForBetaReleases>
   <Fum>false</Fum>
@@ -29,8 +29,7 @@
     <Height>959</Height>
   </LastScreenshotRegion>
   <LastVideoRegion xsi:nil="true" />
-  <HistoryCount>40</HistoryCount>
-  <HistoryHideFilesButNeverDeleteThem>true</HistoryHideFilesButNeverDeleteThem>
+  <HistoryCount>10000</HistoryCount>
   <WorkspaceOrderInverted>true</WorkspaceOrderInverted>
   <WorkspaceWorkspacesExpanded>true</WorkspaceWorkspacesExpanded>
   <WorkspaceFileSystemWatcher>false</WorkspaceFileSystemWatcher>
