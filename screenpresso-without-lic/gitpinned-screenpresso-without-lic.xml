@@ -1,10 +1,11 @@
 ﻿<ScreenpressoSettings xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <audioTimeshift>100</audioTimeshift>
   <Version>17</Version>
-  <SeqNum>2410</SeqNum>
+  <SeqNum>2411</SeqNum>
   <CheckForUpdate>false</CheckForUpdate>
   <CheckForBetaReleases>false</CheckForBetaReleases>
   <Fum>false</Fum>
+  <LanguageForOCR>cs</LanguageForOCR>
   <AndroidBitRate xsi:nil="true" />
   <EffectsSettings />
   <ResizeSettings />
@@ -16,17 +17,17 @@
   <VideoCaptureToolbar>true</VideoCaptureToolbar>
   <LastScreenshotRegion>
     <Location>
-      <X>458</X>
-      <Y>32</Y>
+      <X>0</X>
+      <Y>0</Y>
     </Location>
     <Size>
-      <Width>931</Width>
-      <Height>959</Height>
+      <Width>1920</Width>
+      <Height>1020</Height>
     </Size>
-    <X>458</X>
-    <Y>32</Y>
-    <Width>931</Width>
-    <Height>959</Height>
+    <X>0</X>
+    <Y>0</Y>
+    <Width>1920</Width>
+    <Height>1020</Height>
   </LastScreenshotRegion>
   <LastVideoRegion xsi:nil="true" />
   <HistoryCount>40</HistoryCount>
@@ -82,7 +83,7 @@
   </WorkspaceSize>
   <WorkspaceAlwaysOnTop>false</WorkspaceAlwaysOnTop>
   <SharingHistory />
-  <NumberOfCaptures>1298</NumberOfCaptures>
+  <NumberOfCaptures>1300</NumberOfCaptures>
   <CaptureShortcutKey>RButton ShiftKey Menu B P R Shift Control Alt</CaptureShortcutKey>
   <CaptureShortcutKeyWinModifier>true</CaptureShortcutKeyWinModifier>
   <CaptureShortcutKey2>None</CaptureShortcutKey2>
@@ -106,7 +107,8 @@
     <FolderPath>C:\Users\marti\OneDrive\Obrázky\aaScreenpresso</FolderPath>
   </WorkspaceSettings>
   <EditorDisplay>\\.\DISPLAY1</EditorDisplay>
-  <QuickCaptureWindowVisible>false</QuickCaptureWindowVisible>
+  <GoogleTranslateTargetIdentifier>en</GoogleTranslateTargetIdentifier>
+  <GoogleTranslateTargetDescription>English</GoogleTranslateTargetDescription>
   <QuickCaptureWindowLocation>
     <X>752</X>
     <Y>0</Y>
