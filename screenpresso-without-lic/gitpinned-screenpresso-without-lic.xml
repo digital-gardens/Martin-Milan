@@ -1,7 +1,7 @@
 ﻿<ScreenpressoSettings xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <audioTimeshift>100</audioTimeshift>
   <Version>17</Version>
-  <SeqNum>2420</SeqNum>
+  <SeqNum>2424</SeqNum>
   <CheckForUpdate>false</CheckForUpdate>
   <CheckForBetaReleases>false</CheckForBetaReleases>
   <Fum>false</Fum>
@@ -17,17 +17,17 @@
   <VideoCaptureToolbar>true</VideoCaptureToolbar>
   <LastScreenshotRegion>
     <Location>
-      <X>95</X>
+      <X>0</X>
       <Y>0</Y>
     </Location>
     <Size>
-      <Width>1810</Width>
-      <Height>1020</Height>
+      <Width>1920</Width>
+      <Height>1080</Height>
     </Size>
-    <X>95</X>
+    <X>0</X>
     <Y>0</Y>
-    <Width>1810</Width>
-    <Height>1020</Height>
+    <Width>1920</Width>
+    <Height>1080</Height>
   </LastScreenshotRegion>
   <LastVideoRegion xsi:nil="true" />
   <HistoryCount>40</HistoryCount>
@@ -83,9 +83,14 @@
   </WorkspaceSize>
   <WorkspaceAlwaysOnTop>false</WorkspaceAlwaysOnTop>
   <SharingHistory />
-  <NumberOfCaptures>1307</NumberOfCaptures>
+  <NumberOfCaptures>1318</NumberOfCaptures>
+  <CaptureShortcutKey>MButton Back Clear Space Home Down Snapshot PrintScreen Shift</CaptureShortcutKey>
   <CaptureShortcutKey2>None</CaptureShortcutKey2>
-  <HotKeyScreenshotAllScreens>None</HotKeyScreenshotAllScreens>
+  <HotKeyScreenshotLastRegion>ShiftKey P Control</HotKeyScreenshotLastRegion>
+  <HotKeyScreenshotLastRegionWinModifier>true</HotKeyScreenshotLastRegionWinModifier>
+  <HotKeyScreenshotFullScreen>MButton Back Clear Space Home Down Snapshot PrintScreen Control</HotKeyScreenshotFullScreen>
+  <HotKeyScreenshotAllScreens>LButton A Control</HotKeyScreenshotAllScreens>
+  <HotKeyScreenshotAllScreensWinModifier>true</HotKeyScreenshotAllScreensWinModifier>
   <HotKeyScreenshotDelay>MButton D Control</HotKeyScreenshotDelay>
   <HotKeyScreenshotDelayWinModifier>true</HotKeyScreenshotDelayWinModifier>
   <HotKeyCaptureVideo>RButton MButton XButton2 ShiftKey Menu Capital CapsLock B D F P R T V Control Alt</HotKeyCaptureVideo>
