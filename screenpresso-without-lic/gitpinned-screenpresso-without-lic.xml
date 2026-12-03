@@ -1,7 +1,7 @@
 ﻿<ScreenpressoSettings xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <audioTimeshift>100</audioTimeshift>
   <Version>17</Version>
-  <SeqNum>2395</SeqNum>
+  <SeqNum>2396</SeqNum>
   <CheckForUpdate>false</CheckForUpdate>
   <CheckForBetaReleases>false</CheckForBetaReleases>
   <Fum>false</Fum>
@@ -33,6 +33,7 @@
   <WorkspaceOrderInverted>true</WorkspaceOrderInverted>
   <WorkspaceWorkspacesExpanded>true</WorkspaceWorkspacesExpanded>
   <WorkspaceFileSystemWatcher>false</WorkspaceFileSystemWatcher>
+  <ClipboardContent>ImageAndFilePath</ClipboardContent>
   <ExportEffects />
   <ExportResize />
   <SharingAccounts>
@@ -57,6 +58,7 @@
       <AutoRun>false</AutoRun>
     </SharingAccount>
   </SharingAccounts>
+  <ScreenshotCaptureMouse>true</ScreenshotCaptureMouse>
   <FirstTimeSettings>
     <LicenseAgreed>true</LicenseAgreed>
     <SystrayIconRunningCount>0</SystrayIconRunningCount>
@@ -96,8 +98,11 @@
   <CaptureVideoZoomAlsoUseWinKey>false</CaptureVideoZoomAlsoUseWinKey>
   <CaptureVideoWebcamShortcutKey>None</CaptureVideoWebcamShortcutKey>
   <CaptureVideoWebcamAlsoUseWinKey>false</CaptureVideoWebcamAlsoUseWinKey>
+  <AudioSelectedMicrophoneId>\\?\SWD#MMDEVAPI#{0.0.1.00000000}.{1039b975-5ad6-49ac-8c9d-1af4ce2582d5}#{2eef81be-33fa-4800-9670-1cd474972c3f}</AudioSelectedMicrophoneId>
   <VideoCaptureCursorHightlight>true</VideoCaptureCursorHightlight>
+  <VideoCaptureCursorHightlightClick>true</VideoCaptureCursorHightlightClick>
   <VideoCaptureStopAfterDelay>true</VideoCaptureStopAfterDelay>
+  <VideoCaptureStopAfterDelayValue>2</VideoCaptureStopAfterDelayValue>
   <EditorLastBounds xsi:nil="true" />
   <WorkspaceSettings />
   <WorkspaceSettings>
