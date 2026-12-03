@@ -1,7 +1,7 @@
 ﻿<ScreenpressoSettings xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <audioTimeshift>100</audioTimeshift>
   <Version>17</Version>
-  <SeqNum>2409</SeqNum>
+  <SeqNum>2410</SeqNum>
   <CheckForUpdate>false</CheckForUpdate>
   <CheckForBetaReleases>false</CheckForBetaReleases>
   <Fum>false</Fum>
@@ -83,19 +83,17 @@
   <WorkspaceAlwaysOnTop>false</WorkspaceAlwaysOnTop>
   <SharingHistory />
   <NumberOfCaptures>1298</NumberOfCaptures>
-  <CaptureShortcutKey>LButton ShiftKey ControlKey A P Q Shift Control Alt</CaptureShortcutKey>
+  <CaptureShortcutKey>RButton ShiftKey Menu B P R Shift Control Alt</CaptureShortcutKey>
   <CaptureShortcutKeyWinModifier>true</CaptureShortcutKeyWinModifier>
   <CaptureShortcutKey2>None</CaptureShortcutKey2>
-  <HotKeyScreenshotFullScreen>MButton Back Clear Space Home Down Snapshot PrintScreen Control</HotKeyScreenshotFullScreen>
   <HotKeyScreenshotAllScreens>None</HotKeyScreenshotAllScreens>
   <HotKeyScreenshotDelay>MButton D Shift Control Alt</HotKeyScreenshotDelay>
   <HotKeyScreenshotDelayWinModifier>true</HotKeyScreenshotDelayWinModifier>
   <HotKeyCaptureVideo>RButton MButton XButton2 ShiftKey Menu Capital CapsLock B D F P R T V Shift Control Alt</HotKeyCaptureVideo>
   <HotKeyCaptureVideoWinModifier>true</HotKeyCaptureVideoWinModifier>
-  <HotKeyCaptureVideoRegion>RButton ShiftKey Menu B P R Shift Control Alt</HotKeyCaptureVideoRegion>
+  <HotKeyCaptureVideoRegion>RButton B Shift Control Alt</HotKeyCaptureVideoRegion>
   <HotKeyCaptureVideoRegionWinModifier>true</HotKeyCaptureVideoRegionWinModifier>
-  <HotKeyOpenWorkspace>LButton RButton Cancel MButton XButton1 XButton2 ShiftKey ControlKey Menu Pause Capital CapsLock KanaMode HanguelMode HangulMode JunjaMode A B C D E F G P Q R S T U V W Shift Control Alt</HotKeyOpenWorkspace>
-  <CaptureVideoZoomShortcutKey>RButton Back LineFeed ShiftKey Menu FinalMode B H J P R X Z Shift Control Alt</CaptureVideoZoomShortcutKey>
+  <HotKeyOpenWorkspace>LButton ShiftKey ControlKey A P Q Shift Control Alt</HotKeyOpenWorkspace>
   <AudioSelectedMicrophoneId>\\?\SWD#MMDEVAPI#{0.0.1.00000000}.{1039b975-5ad6-49ac-8c9d-1af4ce2582d5}#{2eef81be-33fa-4800-9670-1cd474972c3f}</AudioSelectedMicrophoneId>
   <VideoCaptureCursorHightlight>true</VideoCaptureCursorHightlight>
   <VideoCaptureCursorHightlightClick>true</VideoCaptureCursorHightlightClick>
