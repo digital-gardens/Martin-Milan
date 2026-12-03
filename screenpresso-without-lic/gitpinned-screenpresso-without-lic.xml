@@ -1,7 +1,7 @@
 ﻿<ScreenpressoSettings xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <audioTimeshift>100</audioTimeshift>
   <Version>17</Version>
-  <SeqNum>2411</SeqNum>
+  <SeqNum>2419</SeqNum>
   <CheckForUpdate>false</CheckForUpdate>
   <CheckForBetaReleases>false</CheckForBetaReleases>
   <Fum>false</Fum>
@@ -17,16 +17,16 @@
   <VideoCaptureToolbar>true</VideoCaptureToolbar>
   <LastScreenshotRegion>
     <Location>
-      <X>0</X>
+      <X>95</X>
       <Y>0</Y>
     </Location>
     <Size>
-      <Width>1920</Width>
+      <Width>1810</Width>
       <Height>1020</Height>
     </Size>
-    <X>0</X>
+    <X>95</X>
     <Y>0</Y>
-    <Width>1920</Width>
+    <Width>1810</Width>
     <Height>1020</Height>
   </LastScreenshotRegion>
   <LastVideoRegion xsi:nil="true" />
@@ -83,18 +83,15 @@
   </WorkspaceSize>
   <WorkspaceAlwaysOnTop>false</WorkspaceAlwaysOnTop>
   <SharingHistory />
-  <NumberOfCaptures>1300</NumberOfCaptures>
-  <CaptureShortcutKey>RButton ShiftKey Menu B P R Shift Control Alt</CaptureShortcutKey>
-  <CaptureShortcutKeyWinModifier>true</CaptureShortcutKeyWinModifier>
+  <NumberOfCaptures>1307</NumberOfCaptures>
   <CaptureShortcutKey2>None</CaptureShortcutKey2>
   <HotKeyScreenshotAllScreens>None</HotKeyScreenshotAllScreens>
-  <HotKeyScreenshotDelay>MButton D Shift Control Alt</HotKeyScreenshotDelay>
+  <HotKeyScreenshotDelay>MButton D Control</HotKeyScreenshotDelay>
   <HotKeyScreenshotDelayWinModifier>true</HotKeyScreenshotDelayWinModifier>
-  <HotKeyCaptureVideo>RButton MButton XButton2 ShiftKey Menu Capital CapsLock B D F P R T V Shift Control Alt</HotKeyCaptureVideo>
+  <HotKeyCaptureVideo>RButton MButton XButton2 ShiftKey Menu Capital CapsLock B D F P R T V Control Alt</HotKeyCaptureVideo>
   <HotKeyCaptureVideoWinModifier>true</HotKeyCaptureVideoWinModifier>
-  <HotKeyCaptureVideoRegion>RButton B Shift Control Alt</HotKeyCaptureVideoRegion>
+  <HotKeyCaptureVideoRegion>RButton ShiftKey Menu B P R Shift Control</HotKeyCaptureVideoRegion>
   <HotKeyCaptureVideoRegionWinModifier>true</HotKeyCaptureVideoRegionWinModifier>
-  <HotKeyOpenWorkspace>LButton ShiftKey ControlKey A P Q Shift Control Alt</HotKeyOpenWorkspace>
   <AudioSelectedMicrophoneId>\\?\SWD#MMDEVAPI#{0.0.1.00000000}.{1039b975-5ad6-49ac-8c9d-1af4ce2582d5}#{2eef81be-33fa-4800-9670-1cd474972c3f}</AudioSelectedMicrophoneId>
   <VideoCaptureCursorHightlight>true</VideoCaptureCursorHightlight>
   <VideoCaptureCursorHightlightClick>true</VideoCaptureCursorHightlightClick>
