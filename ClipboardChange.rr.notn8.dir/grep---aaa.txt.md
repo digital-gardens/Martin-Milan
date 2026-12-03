@@ -1628,3 +1628,6 @@
   - - # doprava ... opět problémy se signalizací ... jak se mám dozvědět čas doručení ... ...  prosím porovnejte s Kosik.cz, Globus.cz  
   - #1137705156
   - # autoit f10
+  - - ###### *C* !Táhněte do háje všichni pryč, chtěl jsem jít do ráje a nemám klíč, jak si tu můžete takhle žrát, ztratil jsem ...
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  

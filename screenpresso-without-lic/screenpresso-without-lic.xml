@@ -1,8 +1,9 @@
 ﻿<ScreenpressoSettings xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <audioTimeshift>100</audioTimeshift>
   <Version>17</Version>
-  <SeqNum>1340</SeqNum>
-  <CheckForUpdate>true</CheckForUpdate>
+  <SeqNum>2395</SeqNum>
+  <CheckForUpdate>false</CheckForUpdate>
+  <CheckForBetaReleases>false</CheckForBetaReleases>
   <Fum>false</Fum>
   <AndroidBitRate xsi:nil="true" />
   <EffectsSettings />
@@ -10,6 +11,7 @@
   <DefaultEffects />
   <DefaultResize />
   <CurrentWorkspaceSettings />
+  <CaptureHardwareAcquisition>false</CaptureHardwareAcquisition>
   <VideoCaptureToolbar>true</VideoCaptureToolbar>
   <LastScreenshotRegion>
     <Location>
@@ -26,7 +28,7 @@
     <Height>959</Height>
   </LastScreenshotRegion>
   <LastVideoRegion xsi:nil="true" />
-  <HistoryCount>10000</HistoryCount>
+  <HistoryCount>50</HistoryCount>
   <HistoryHideFilesButNeverDeleteThem>true</HistoryHideFilesButNeverDeleteThem>
   <WorkspaceOrderInverted>true</WorkspaceOrderInverted>
   <WorkspaceWorkspacesExpanded>true</WorkspaceWorkspacesExpanded>
@@ -64,21 +66,20 @@
   </FirstTimeSettings>
   <CanvasSettings />
   <WorkspaceLocation>
-    <X>1022</X>
-    <Y>424</Y>
+    <X>978</X>
+    <Y>522</Y>
   </WorkspaceLocation>
   <WorkspaceScreenScaleFactor>1.25</WorkspaceScreenScaleFactor>
   <WorkspaceSelectorLocation xsi:nil="true" />
   <WorkspaceSelectorSize xsi:nil="true" />
   <WorkspaceThumbnailSize xsi:nil="true" />
   <WorkspaceSize>
-    <Width>893</Width>
-    <Height>591</Height>
+    <Width>937</Width>
+    <Height>493</Height>
   </WorkspaceSize>
   <WorkspaceAlwaysOnTop>false</WorkspaceAlwaysOnTop>
-  <WorkspaceAutoClose>false</WorkspaceAutoClose>
   <SharingHistory />
-  <NumberOfCaptures>1262</NumberOfCaptures>
+  <NumberOfCaptures>1298</NumberOfCaptures>
   <CaptureShortcutKey>None</CaptureShortcutKey>
   <CaptureShortcutKey2>None</CaptureShortcutKey2>
   <HotKeyScreenshotActiveWindow>None</HotKeyScreenshotActiveWindow>
@@ -100,14 +101,11 @@
   <EditorLastBounds xsi:nil="true" />
   <WorkspaceSettings />
   <WorkspaceSettings>
-    <Name>Blissymbolics,conlangs</Name>
-    <FolderPath>C:\Users\marti\OneDrive\Dokumenty\Blissymbolics,conlangs</FolderPath>
-  </WorkspaceSettings>
-  <WorkspaceSettings>
-    <Name>03-20260716-weighted-lists--PICTURES--------</Name>
-    <FolderPath>C:\Users\marti\OneDrive\Dokumenty\Blissymbolics,conlangs\03-20260716-weighted-lists--PICTURES--------</FolderPath>
+    <Name>aaScreenpresso</Name>
+    <FolderPath>C:\Users\marti\OneDrive\Obrázky\aaScreenpresso</FolderPath>
   </WorkspaceSettings>
   <EditorDisplay>\\.\DISPLAY1</EditorDisplay>
+  <QuickCaptureWindowVisible>false</QuickCaptureWindowVisible>
   <QuickCaptureWindowLocation>
     <X>752</X>
     <Y>0</Y>

@@ -445,6 +445,8 @@ tbody tr:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px;
   showSample();
   setStatus("Example listing. Install the app to browse your own folders.");
 
+
+
   if (!window.claude || !window.claude.use) return;
   window.claude.use("desktop").then(async function (d) {
     desktop = d;
