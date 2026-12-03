@@ -76,6 +76,7 @@ $F12::
 ; #BUG causing ahk error:  something like:  Can't write to file  The process cannot access the file because it is being used by another process.   ....
 ;aaa  when 9.clipb is foreground,  and  the script is running,  and  f12 is pressed,  then 9.clipb is not able to write to the log file,  because the log file is being used by another process.  ?
 ; AA WORKAROUND:  use a temp file, ?
+; AA WORKAROUND:  more workaround(s) are on a5 paper ?
 
 
 ;20261025

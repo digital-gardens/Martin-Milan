@@ -69,6 +69,10 @@ SendMode "Event"
 ; No % signs needed for variables in v2
 SetWorkingDir A_ScriptDir
 
+;20261203
+KeyHistory 500
+KeyHistory 
+
 
 
 ;==============================  ==============================

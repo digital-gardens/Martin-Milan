@@ -1595,3 +1595,36 @@
   - ###### - How can I test if Claude Desktop or Antigravity runs Electron with ELECTRON_RUN_AS_NODE?
 - ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
 - ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - ###### - po clau app 
+- ###### rename v tc
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261201.clipboard_log.rr.n8.txt.md
+  - - ###### C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\15-notgrep-🎵-hand.selected-aaa.txt.md
+  - - ###### C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\Charri Lay\November 26, 2026.md
+- ###### rename v tc
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261201.clipboard_log.rr.n8.txt.md
+  - - ###### C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\15-notgrep-🎵-hand.selected-aaa.txt.md
+  - - ###### C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\Charri Lay\November 26, 2026.md
+- ###### rename v tc
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261201.clipboard_log.rr.n8.txt.md
+  - - ###### C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\15-notgrep-🎵-hand.selected-aaa.txt.md
+  - - ###### C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\Charri Lay\November 26, 2026.md
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\9.bude.new.clipboard_log.rr.n8.txt.md
+- #   - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261202.gemini.kosik.bude.new.clipboard_log.rr.n8.txt.md
+- # prosím zkus najít na rohlik.cz stejný nebo podobný produkt, nebo aspoň kategorie, a dej mi odkaz na něj. Pokud se ti nepodaří najít nic, napiš "nenalezeno".
+  - # techl Chromium Sandbox Research
+  - - # gemini kosik
+  - ###### - kárna a cukrárna
+- ###### za 24,90 Kč
+- ###### za 44,90 Kč
+  -   - - # gemini kosik
+- ###### brčka plastová ohebná   - - ###### brčka plastová ohebná 
+- ###### čaj bez kofeinu
+   - - ###### čaj bez kofeinu
+  - # BEBA EXPERTpro Lactose free 400g
+  - ###### - aplikace selhává ... jsme částečně invalidní ... prosíme: telefonovat minuty předem
+  - - ###### Mám v kapse jeden frank, jsem nejbohatší z bank nad Seinou, mám víc než krupiér a stíny Sacre-Coeur nade mnou. Ref.: ...
+- # doprava ... opět problémy se signalizací ... jak se mám dozvědět přesný čas doručení ... ...  prosím porovnejte s Kosik.cz, Globus.cz
+  - - # doprava ... opět problémy se signalizací ... jak se mám dozvědět čas doručení ... ...  prosím porovnejte s Kosik.cz, Globus.cz  
+  - #1137705156
+  - # autoit f10
