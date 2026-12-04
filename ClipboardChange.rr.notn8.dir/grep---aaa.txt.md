@@ -1628,6 +1628,41 @@
   - - # doprava ... opět problémy se signalizací ... jak se mám dozvědět čas doručení ... ...  prosím porovnejte s Kosik.cz, Globus.cz  
   - #1137705156
   - # autoit f10
+  - ###### - It has been removed from the main installer from v3.3.14.1 as it triggers many AV false positives. You can find an old version here:
+  - ###### - If we give you a direct link to the file (or the zip file which includes it) the site gets flagged as hosting malware (yes really!) - so what you have is a link to the AutoIt archive page and the name of the zip file you need to download from it.
   - - ###### *C* !Táhněte do háje všichni pryč, chtěl jsem jít do ráje a nemám klíč, jak si tu můžete takhle žrát, ztratil jsem ...
+  - ###### - If omitted, the script's main window will be shown, equivalent to selecting the "View->Key history" menu item. Otherwise, specify the maximum number of keyboard and mouse events that can be recorded for display in the window (limit 500). The key history is also reset, but the main window is not show
 - ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
 - ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - ###### - "C:\Users\marti\OneDrive\Dokumenty\00-MM\screen-recorder,steps-recorder\steps-recorder.f8.ps1"
+  - ###### - Avast Mobile Security Pro Yearly (Mobile Security & Antivirus): Opravte platnost karty Visa •••• 0162 nebo použijte jinou platební metodu, aby nedošlo k přerušení služby
+  - ###### - *Pokud je do zařízení přihlášen více než jeden účet, informace o účtu Google v rámci stažených údajů nebudou k dispozici.
+  - ###### - Auto mode is now the default. Claude may act without asking, but Auto mode’s check will block actions it flags as risky. To have Claude ask before acting, set a tool to “Always ask” in connector settings. You can switch to Manual permissions at any time. Learn more.
+  - ###### - Win + PrtScr doesn't have a setting of its own. It always saves a full-screen PNG to Pictures\Screenshots. To make it save somewhere else, right-click the Screenshots folder, choose Properties → Location → Move…, and pick the new folder.
+  - ###### - C:\Users\marti\OneDrive\Dokumenty\00-MM\screenpresso-without-lic\gitpinned-screenpresso-without-lic.xml
+  - ###### -   <HistoryHideFilesButNeverDeleteThem>true</HistoryHideFilesButNeverDeleteThem>
+  - ###### - C:\Users\marti\AppData\Roaming\Learnpulse\Screenpresso
+  - ###### -   <HotKeyScreenshotActiveWindow>LButton RButton Cancel MButton XButton1 XButton2 Back Tab LineFeed Clear Return Enter ShiftKey ControlKey Menu Pause Capital CapsLock KanaMode HanguelMode HangulMode JunjaMode FinalMode HanjaMode KanjiMode Escape IMEConvert IMENonconvert IMEAccept IMEAceept IMEModeCha
+  - ###### -   <CaptureShortcutKey>None</CaptureShortcutKey>
+  - ###### -   <HotKeyScreenshotActiveWindow>None</HotKeyScreenshotActiveWindow>
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - ###### <HotKeyScreenshotActiveWindow>LButton RButton Cancel MButton XButton1 XButton2 Back Tab LineFeed Clear Return Enter ShiftKey ControlKey Menu Pause Capital CapsLock KanaMode HanguelMode HangulMode JunjaMode FinalMode HanjaMode KanjiMode Escape IMEConvert IMENonconvert IMEAccept IMEAceept IMEModeChange Space Prior PageUp Next PageDown End Home Left Up Right Down Select Print Execute Snapshot PrintScreen Insert Delete Help D0 D1 D2 D3 D4 D5 D6 D7 D8 D9 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z LWin RWin Apps Sleep NumPad0 NumPad1 NumPad2 NumPad3 NumPad4 NumPad5 NumPad6 NumPad7 NumPad8 NumPad9 Multiply Add Separator Subtract Decimal Divide F1 F2 F3 F4 F5 F6 F7 F8 F9 F10 F11 F12 F13 F14 F15 F16 F17</
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - # - Delete files or folders in OneDrive
+  - ###### - Get started with Claude Cowork | Claude Help Center
+  - ###### - Informace o službě Konfigurace zařízení Android
+  -   - ###### - Get started with Claude Cowork | Claude Help Center
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ###### Unable to set key shortcuts.  It seems they are already in use by another application.
+  - - ###### Mám v kapse jeden frank, jsem nejbohatší z bank nad Seinou, mám víc než krupiér a stíny Sacre-Coeur nade mnou. Ref.: ...
+  - ###### -   <LanguageForOCR>cs</LanguageForOCR>
+  - #po presso
+  - - ###### Mám v kapse jeden frank, jsem nejbohatší z bank nad Seinou, mám víc než krupiér a stíny Sacre-Coeur nade mnou. Ref.: ...
+  - # screenpresso doesnt work when its settings are opened
+  - # 🟥‼️ℹ️⚠️➡️🔰 screenpresso hotkeys don’t work when its settings window is  opened
+  - # 😮‍💨ℹ️⚠️➡️🔰 💕💢💥🅰️⛔🛑📛❌🚫❗‼️✅#️⃣*️⃣↪️🔴🟥🟠🟧🔺  screenpresso doesnt work when its settings are opened
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\9Screenpresso\2026-12-03_17h36_36.png
+  -   - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\9Screenpresso\2026-12-03_17h36_36.png
+- ###### ssd ... shutdown /l 
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  -   - # screenpresso doesnt work when its settings are opened
