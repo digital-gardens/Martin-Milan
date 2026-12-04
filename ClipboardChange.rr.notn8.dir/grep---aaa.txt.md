@@ -1637,6 +1637,7 @@
   - ###### - "C:\Users\marti\OneDrive\Dokumenty\00-MM\screen-recorder,steps-recorder\steps-recorder.f8.ps1"
   - ###### - Avast Mobile Security Pro Yearly (Mobile Security & Antivirus): Opravte platnost karty Visa •••• 0162 nebo použijte jinou platební metodu, aby nedošlo k přerušení služby
   - ###### - *Pokud je do zařízení přihlášen více než jeden účet, informace o účtu Google v rámci stažených údajů nebudou k dispozici.
+  - ###### - C:\Users\marti\Downloads\steps-recorder.zip 
   - ###### - Auto mode is now the default. Claude may act without asking, but Auto mode’s check will block actions it flags as risky. To have Claude ask before acting, set a tool to “Always ask” in connector settings. You can switch to Manual permissions at any time. Learn more.
   - ###### - Win + PrtScr doesn't have a setting of its own. It always saves a full-screen PNG to Pictures\Screenshots. To make it save somewhere else, right-click the Screenshots folder, choose Properties → Location → Move…, and pick the new folder.
   - ###### - C:\Users\marti\OneDrive\Dokumenty\00-MM\screenpresso-without-lic\gitpinned-screenpresso-without-lic.xml
@@ -1666,3 +1667,45 @@
 - ###### ssd ... shutdown /l 
 - ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
   -   - # screenpresso doesnt work when its settings are opened
+  - - ###### song lyrics.. tum.sa. na..kte za.la za..le 
+  - ###### - C:\Users\marti\Downloads\recorder.zip
+  - ###### - You can explicitly add context to your prompt by typing # followed by the file, folder, or #selection you want to mention, or by selecting Add Context (+ icon) in the chat input to open the context picker. You can also paste stack traces, terminal output, or code snippets directly into the chat inpu
+  - ###### - When the cursor becomes a camera, select anywhere in the window or press Enter to capture the whole window. Drag to capture an area instead. Press Escape to cancel.
+  - ###### - On desktop, draw, add shapes, arrows, or text, and crop any image attached to the chat input. This works for screenshots and for images you paste or drop into chat.
+  - ###### - Select Mark Up (pencil icon) at the end of the image attachment. Alternatively, open the image preview and select Mark Up in its toolbar.
+  - ###### - Run the Browser: Open Integrated Browser command from the Command Palette (Ctrl+Shift+P).
+  - ###### - Control Panel\Hardware and Sound\Devices and Printers
+  - ###### - C:\Users\marti\OneDrive\Desktop\Milan's Galaxy S9 - Shortcut (2).lnk
+  - ###### - C:\Users\marti\OneDrive\Desktop\Milan's Galaxy S9 - Shortcut.lnk
+  - # palette
+  - # hodin
+  - # github c# simple helper app with icon to launch apps
+  - # tiny windows app menu   github
+  - - #TODO 
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - ###### - We collect required diagnostic data to keep your apps secure, up-to-date and performing as expected. Share optional diagnostic and usage data to help us improve. None of this data includes your name, file contents, or information about apps unrelated to Microsoft 365. Adjust settings.
+  - ###### - Enjoy a more personalized Microsoft experience by sharing your activity across products.You can change your preferences in app settings. Learn more about personalization
+  - ###### - Sign in to the updated Copilot app by December 31, 2026 to preserve your eligible chats and content. Content that hasn't been migrated from the previous Copilot experience cannot be migrated after that date.
+  - ###### - You must sign in to the updated Copilot app by December 31, 2026 to ensure your eligible chats and content are migrated from the previous Copilot experience 
+- ###### The file '9.clipboard_log.rr.n8.txt.md' contains one or more unusual line terminator characters, like Line Separator (LS) or Paragraph Separator (PS).
+- ###### It is recommended to remove them from the file. This can be configured via `editor.unusualLineTerminators`.
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - ###### - sticky-notes
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - - #TODO 
+  - - #TODO 
+  - #{Tab}{
+  - #!{space}{
+  -   #!{space}
+  - #!{space}{
+  - #1{
+  - #r     https://www.youtube.com/
+  - #yyyy my #educational meta macro  f9
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - #!{ }        0{
+  - #!{space}        0{
+  - #!{space}        0{

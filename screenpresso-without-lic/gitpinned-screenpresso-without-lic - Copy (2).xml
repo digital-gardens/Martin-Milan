@@ -1,0 +1,112 @@
+﻿<ScreenpressoSettings xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <audioTimeshift>100</audioTimeshift>
+  <Version>17</Version>
+  <SeqNum>2402</SeqNum>
+  <CheckForUpdate>false</CheckForUpdate>
+  <CheckForBetaReleases>false</CheckForBetaReleases>
+  <Fum>false</Fum>
+  <AndroidBitRate xsi:nil="true" />
+  <EffectsSettings />
+  <ResizeSettings />
+  <DefaultEffects />
+  <DefaultResize />
+  <TempFolderScreenShots>C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\9Screenpresso</TempFolderScreenShots>
+  <CurrentWorkspaceSettings />
+  <CaptureHardwareAcquisition>false</CaptureHardwareAcquisition>
+  <VideoCaptureToolbar>true</VideoCaptureToolbar>
+  <LastScreenshotRegion>
+    <Location>
+      <X>458</X>
+      <Y>32</Y>
+    </Location>
+    <Size>
+      <Width>931</Width>
+      <Height>959</Height>
+    </Size>
+    <X>458</X>
+    <Y>32</Y>
+    <Width>931</Width>
+    <Height>959</Height>
+  </LastScreenshotRegion>
+  <LastVideoRegion xsi:nil="true" />
+  <HistoryCount>40</HistoryCount>
+  <HistoryHideFilesButNeverDeleteThem>true</HistoryHideFilesButNeverDeleteThem>
+  <WorkspaceOrderInverted>true</WorkspaceOrderInverted>
+  <WorkspaceWorkspacesExpanded>true</WorkspaceWorkspacesExpanded>
+  <WorkspaceFileSystemWatcher>false</WorkspaceFileSystemWatcher>
+  <ClipboardContent>ImageAndFilePath</ClipboardContent>
+  <ExportEffects />
+  <ExportResize />
+  <SharingAccounts>
+    <SharingAccount xsi:type="ScreenpressoCloudAnonymousAccount">
+      <Guid>adfd192851a7474dae3d3d401bcacf49</Guid>
+      <Identifier>ScreenpressoCloud</Identifier>
+      <AutoRun>false</AutoRun>
+      <SyncLicenseAgreed>false</SyncLicenseAgreed>
+      <NOU>nDRton68+OgnHwbe5XM3IQ==</NOU>
+    </SharingAccount>
+    <SharingAccount xsi:type="EMailAccount">
+      <Guid>0e07883ecb234432a1da0a248d1d7d72</Guid>
+      <Identifier>E-mail:</Identifier>
+      <AutoRun>false</AutoRun>
+      <AttachAsPdf>false</AttachAsPdf>
+    </SharingAccount>
+    <SharingAccount xsi:type="DriveAccount">
+      <AutoRun>false</AutoRun>
+      <GeneratePublicLink>false</GeneratePublicLink>
+    </SharingAccount>
+    <SharingAccount xsi:type="OneDriveAccount">
+      <AutoRun>false</AutoRun>
+    </SharingAccount>
+  </SharingAccounts>
+  <ScreenshotCaptureMouse>true</ScreenshotCaptureMouse>
+  <FirstTimeSettings>
+    <LicenseAgreed>true</LicenseAgreed>
+    <SystrayIconRunningCount>0</SystrayIconRunningCount>
+    <NoWorkspaceEditImage>true</NoWorkspaceEditImage>
+    <NoWorkspaceCaptureTip>true</NoWorkspaceCaptureTip>
+    <NoCheckFramework>true</NoCheckFramework>
+  </FirstTimeSettings>
+  <CanvasSettings />
+  <WorkspaceLocation>
+    <X>978</X>
+    <Y>522</Y>
+  </WorkspaceLocation>
+  <WorkspaceScreenScaleFactor>1.25</WorkspaceScreenScaleFactor>
+  <WorkspaceSelectorLocation xsi:nil="true" />
+  <WorkspaceSelectorSize xsi:nil="true" />
+  <WorkspaceThumbnailSize xsi:nil="true" />
+  <WorkspaceSize>
+    <Width>937</Width>
+    <Height>493</Height>
+  </WorkspaceSize>
+  <WorkspaceAlwaysOnTop>false</WorkspaceAlwaysOnTop>
+  <SharingHistory />
+  <NumberOfCaptures>1298</NumberOfCaptures>
+  <CaptureShortcutKey2>None</CaptureShortcutKey2>
+  <HotKeyScreenshotActiveWindow>LButton RButton Cancel MButton XButton1 XButton2 Back Tab LineFeed Clear Return Enter ShiftKey ControlKey Menu Pause Capital CapsLock KanaMode HanguelMode HangulMode JunjaMode FinalMode HanjaMode KanjiMode Escape IMEConvert IMENonconvert IMEAccept IMEAceept IMEModeChange Space Prior PageUp Next PageDown End Home Left Up Right Down Select Print Execute Snapshot PrintScreen Insert Delete Help D0 D1 D2 D3 D4 D5 D6 D7 D8 D9 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z LWin RWin Apps Sleep NumPad0 NumPad1 NumPad2 NumPad3 NumPad4 NumPad5 NumPad6 NumPad7 NumPad8 NumPad9 Multiply Add Separator Subtract Decimal Divide F1 F2 F3 F4 F5 F6 F7 F8 F9 F10 F11 F12 F13 F14 F15 F16 F17</HotKeyScreenshotActiveWindow>
+  <HotKeyScreenshotAllScreens>None</HotKeyScreenshotAllScreens>
+  <HotKeyScreenshotDelay>LButton RButton Cancel MButton XButton1 XButton2 Back Tab LineFeed Clear Return Enter ShiftKey ControlKey Menu Pause Capital CapsLock KanaMode HanguelMode HangulMode JunjaMode FinalMode HanjaMode KanjiMode Escape IMEConvert IMENonconvert IMEAccept IMEAceept IMEModeChange Space Prior PageUp Next PageDown End Home Left Up Right Down Select Print Execute Snapshot PrintScreen Insert Delete Help D0 D1 D2 D3 D4 D5 D6 D7 D8 D9 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z LWin RWin Apps Sleep NumPad0 NumPad1 NumPad2 NumPad3 NumPad4 NumPad5 NumPad6 NumPad7 NumPad8 NumPad9 Multiply Add Separator Subtract Decimal Divide F1 F2 F3 F4 F5 F6 F7 F8 F9 F10 F11 F12 F13 F14 F15 F16 F17</HotKeyScreenshotDelay>
+  <HotKeyCaptureVideo>LButton RButton Cancel MButton XButton1 XButton2 Back Tab LineFeed Clear Return Enter ShiftKey ControlKey Menu Pause Capital CapsLock KanaMode HanguelMode HangulMode JunjaMode FinalMode HanjaMode KanjiMode Escape IMEConvert IMENonconvert IMEAccept IMEAceept IMEModeChange Space Prior PageUp Next PageDown End Home Left Up Right Down Select Print Execute Snapshot PrintScreen Insert Delete Help D0 D1 D2 D3 D4 D5 D6 D7 D8 D9 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z LWin RWin Apps Sleep NumPad0 NumPad1 NumPad2 NumPad3 NumPad4 NumPad5 NumPad6 NumPad7 NumPad8 NumPad9 Multiply Add Separator Subtract Decimal Divide F1 F2 F3 F4 F5 F6 F7 F8 F9 F10 F11 F12 F13 F14 F15 F16 F17</HotKeyCaptureVideo>
+  <HotKeyCaptureVideoRegion>LButton RButton Cancel MButton XButton1 XButton2 Back Tab LineFeed Clear Return Enter ShiftKey ControlKey Menu Pause Capital CapsLock KanaMode HanguelMode HangulMode JunjaMode FinalMode HanjaMode KanjiMode Escape IMEConvert IMENonconvert IMEAccept IMEAceept IMEModeChange Space Prior PageUp Next PageDown End Home Left Up Right Down Select Print Execute Snapshot PrintScreen Insert Delete Help D0 D1 D2 D3 D4 D5 D6 D7 D8 D9 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z LWin RWin Apps Sleep NumPad0 NumPad1 NumPad2 NumPad3 NumPad4 NumPad5 NumPad6 NumPad7 NumPad8 NumPad9 Multiply Add Separator Subtract Decimal Divide F1 F2 F3 F4 F5 F6 F7 F8 F9 F10 F11 F12 F13 F14 F15 F16 F17</HotKeyCaptureVideoRegion>
+  <HotKeyOpenWorkspace>LButton RButton Cancel MButton XButton1 XButton2 Back Tab LineFeed Clear Return Enter ShiftKey ControlKey Menu Pause Capital CapsLock KanaMode HanguelMode HangulMode JunjaMode FinalMode HanjaMode KanjiMode Escape IMEConvert IMENonconvert IMEAccept IMEAceept IMEModeChange Space Prior PageUp Next PageDown End Home Left Up Right Down Select Print Execute Snapshot PrintScreen Insert Delete Help D0 D1 D2 D3 D4 D5 D6 D7 D8 D9 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z LWin RWin Apps Sleep NumPad0 NumPad1 NumPad2 NumPad3 NumPad4 NumPad5 NumPad6 NumPad7 NumPad8 NumPad9 Multiply Add Separator Subtract Decimal Divide F1 F2 F3 F4 F5 F6 F7 F8 F9 F10 F11 F12 F13 F14 F15 F16 F17</HotKeyOpenWorkspace>
+  <HotKeyOpenWorkspaceWinModifier>false</HotKeyOpenWorkspaceWinModifier>
+  <AudioSelectedMicrophoneId>\\?\SWD#MMDEVAPI#{0.0.1.00000000}.{1039b975-5ad6-49ac-8c9d-1af4ce2582d5}#{2eef81be-33fa-4800-9670-1cd474972c3f}</AudioSelectedMicrophoneId>
+  <VideoCaptureCursorHightlight>true</VideoCaptureCursorHightlight>
+  <VideoCaptureCursorHightlightClick>true</VideoCaptureCursorHightlightClick>
+  <VideoCaptureStopAfterDelay>true</VideoCaptureStopAfterDelay>
+  <VideoCaptureStopAfterDelayValue>2</VideoCaptureStopAfterDelayValue>
+  <EditorLastBounds xsi:nil="true" />
+  <WorkspaceSettings />
+  <WorkspaceSettings>
+    <Name>aaScreenpresso</Name>
+    <FolderPath>C:\Users\marti\OneDrive\Obrázky\aaScreenpresso</FolderPath>
+  </WorkspaceSettings>
+  <EditorDisplay>\\.\DISPLAY1</EditorDisplay>
+  <QuickCaptureWindowVisible>false</QuickCaptureWindowVisible>
+  <QuickCaptureWindowLocation>
+    <X>752</X>
+    <Y>0</Y>
+  </QuickCaptureWindowLocation>
+  <QuickViewSize xsi:nil="true" />
+</ScreenpressoSettings>

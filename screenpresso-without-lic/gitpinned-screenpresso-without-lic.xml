@@ -1,7 +1,7 @@
 ﻿<ScreenpressoSettings xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
   <audioTimeshift>100</audioTimeshift>
   <Version>17</Version>
-  <SeqNum>2424</SeqNum>
+  <SeqNum>2436</SeqNum>
   <CheckForUpdate>false</CheckForUpdate>
   <CheckForBetaReleases>false</CheckForBetaReleases>
   <Fum>false</Fum>
@@ -17,17 +17,17 @@
   <VideoCaptureToolbar>true</VideoCaptureToolbar>
   <LastScreenshotRegion>
     <Location>
-      <X>0</X>
-      <Y>0</Y>
+      <X>1614</X>
+      <Y>970</Y>
     </Location>
     <Size>
-      <Width>1920</Width>
-      <Height>1080</Height>
+      <Width>282</Width>
+      <Height>73</Height>
     </Size>
-    <X>0</X>
-    <Y>0</Y>
-    <Width>1920</Width>
-    <Height>1080</Height>
+    <X>1614</X>
+    <Y>970</Y>
+    <Width>282</Width>
+    <Height>73</Height>
   </LastScreenshotRegion>
   <LastVideoRegion xsi:nil="true" />
   <HistoryCount>40</HistoryCount>
@@ -83,21 +83,16 @@
   </WorkspaceSize>
   <WorkspaceAlwaysOnTop>false</WorkspaceAlwaysOnTop>
   <SharingHistory />
-  <NumberOfCaptures>1318</NumberOfCaptures>
+  <NumberOfCaptures>1326</NumberOfCaptures>
   <CaptureShortcutKey>MButton Back Clear Space Home Down Snapshot PrintScreen Shift</CaptureShortcutKey>
   <CaptureShortcutKey2>None</CaptureShortcutKey2>
-  <HotKeyScreenshotLastRegion>ShiftKey P Control</HotKeyScreenshotLastRegion>
-  <HotKeyScreenshotLastRegionWinModifier>true</HotKeyScreenshotLastRegionWinModifier>
+  <HotKeyScreenshotLastRegion>None</HotKeyScreenshotLastRegion>
   <HotKeyScreenshotFullScreen>MButton Back Clear Space Home Down Snapshot PrintScreen Control</HotKeyScreenshotFullScreen>
-  <HotKeyScreenshotAllScreens>LButton A Control</HotKeyScreenshotAllScreens>
-  <HotKeyScreenshotAllScreensWinModifier>true</HotKeyScreenshotAllScreensWinModifier>
-  <HotKeyScreenshotDelay>MButton D Control</HotKeyScreenshotDelay>
-  <HotKeyScreenshotDelayWinModifier>true</HotKeyScreenshotDelayWinModifier>
-  <HotKeyCaptureVideo>RButton MButton XButton2 ShiftKey Menu Capital CapsLock B D F P R T V Control Alt</HotKeyCaptureVideo>
-  <HotKeyCaptureVideoWinModifier>true</HotKeyCaptureVideoWinModifier>
-  <HotKeyCaptureVideoRegion>RButton ShiftKey Menu B P R Shift Control</HotKeyCaptureVideoRegion>
-  <HotKeyCaptureVideoRegionWinModifier>true</HotKeyCaptureVideoRegionWinModifier>
-  <HotKeyOpenWorkspace>LButton RButton Cancel MButton XButton1 XButton2 ShiftKey ControlKey Menu Pause Capital CapsLock KanaMode HanguelMode HangulMode JunjaMode A B C D E F G P Q R S T U V W Control</HotKeyOpenWorkspace>
+  <HotKeyScreenshotAllScreens>None</HotKeyScreenshotAllScreens>
+  <HotKeyCaptureVideo>None</HotKeyCaptureVideo>
+  <HotKeyCaptureVideoRegion>None</HotKeyCaptureVideoRegion>
+  <HotKeyOpenWorkspace>None</HotKeyOpenWorkspace>
+  <HotKeyOpenWorkspaceWinModifier>false</HotKeyOpenWorkspaceWinModifier>
   <AudioSelectedMicrophoneId>\\?\SWD#MMDEVAPI#{0.0.1.00000000}.{1039b975-5ad6-49ac-8c9d-1af4ce2582d5}#{2eef81be-33fa-4800-9670-1cd474972c3f}</AudioSelectedMicrophoneId>
   <VideoCaptureCursorHightlight>true</VideoCaptureCursorHightlight>
   <VideoCaptureCursorHightlightClick>true</VideoCaptureCursorHightlightClick>
