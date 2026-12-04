@@ -1,4 +1,7 @@
 
+C:\Users\marti\OneDrive\Dokumenty\00-MM\openai.com\openai.com-api--billing--vs--chatgpt.com-----24bm.f8.md
+
+
 # API spend limits 20261204
 
 
@@ -24,10 +27,12 @@ Subject: API spend limits
 
 >// https://platform.openai.com/settings/organization/limits
 
-20261204 23:27 I have set the hard limit to $10.00 at both of my accounts
+
+- # 20261204 23:27 I have set the hard limit to $10.00 at both of my accounts
 >// https://platform.openai.com/settings/organization/limits
  (in the browser profile of MB, and , for safety, also in the browser profile of MN)
 
+---
 
 
 

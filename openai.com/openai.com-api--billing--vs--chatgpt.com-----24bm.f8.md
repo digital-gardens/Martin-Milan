@@ -1,8 +1,10 @@
 
-# 20260509  dr. Praško   dekatastrofizace?
-pro každou? (i malou?) transakci
-existuje potvrzování na mobilu
-- #TODO  experiment - #TODO 
+
+
+
+  - 
+  -   - # 20260509  dr. Praško   dekatastrofizace?
+  - pro každou? (i malou?) transakci  nnn- existuje potvrzování na mobilu?   - -   experiment - #FAILED
 
  20260509-ChatGPT.com-vs-openai.com
 
