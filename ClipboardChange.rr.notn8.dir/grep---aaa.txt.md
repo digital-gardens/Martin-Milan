@@ -1709,3 +1709,10 @@
   - #!{ }        0{
   - #!{space}        0{
   - #!{space}        0{
+  - ###### -   <HotKeyCaptureVideo>None</HotKeyCaptureVideo>   DEL IN GUI 
+  -   - ###### -   <HotKeyCaptureVideo>None</HotKeyCaptureVideo>   DEL IN GUI 
+  - ###### - Toggle Screen Reader Accessibility Mode
+  -   - ###### - Toggle Screen Reader Accessibility Mode
+  -   #my #educational meta macro  f9
+  - - ###### 20261204 https://platform.openai.com/settings/organization/billing/overview
+  - # 20261204 https://platform.openai.com/settings/organization/billing/overview

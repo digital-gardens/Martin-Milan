@@ -698,6 +698,7 @@
 	},
 	"markdown.math.enabled": false,
 	"chat.math.enabled": false,
+	"editor.accessibilitySupport": "off",
 
 
 
