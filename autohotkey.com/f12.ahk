@@ -78,10 +78,12 @@ $F12::
 ; AA WORKAROUND:  use a temp file, ?
 ; AA WORKAROUND:  more workaround(s) are on a5 paper ?
 
+;20261204
+	;Send "#!{Space}"  ; v2: quoted string
 
 ;20261025
 	Send "#{Tab}"  ; v2: quoted string
-	;Send, !{Tab}
+	;Send "!{Tab}"
 	Sleep 460  ; v2: no comma after command name
 
 	;Send, ^v
