@@ -4,8 +4,8 @@ C:\Users\marti\OneDrive\Dokumenty\00-MM\openai.com\openai.com-api--billing--vs--
 
 # API spend limits 20261204
 
-
-Thank you very much for your warning
+💛
+Thank you 🎵 very much for your warning
 I will investigate the issue 
 
  https://platform.openai.com/settings/organization/billing/overview
@@ -21,7 +21,8 @@ Subject: API spend limits
 
 >You can now set a hard monthly spend limit in the API Platform. Once your organization reaches the limit you choose, API traffic will stop until you increase the limit or the next monthly billing cycle begins.
 
->This gives you an added safety net against unexpected usage, whether you’re testing something new, scaling an application, or want extra protection in case traffic runs higher than planned.
+>This gives you an added safety net against unexpected usage, whether you’re testing something new, scaling an application, or want extra protection in case traffic runs higher than planned. 
+// 🎵
 
 >Spend alerts are still available if you want to monitor usage without interrupting traffic. Use alerts to keep an eye on spend, and hard spend limits when you want to set a cap.
 
