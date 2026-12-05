@@ -1,0 +1,164 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Folder Lens</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<script type="application/json" id="claude-artifacts-manifest">{"permissions": ["full-access"]}</script>
+<style>
+/* Layout: one working window — toolbar and path on top, a sortable file table filling the rest, a status line at the foot. */
+:root {
+  --bg: #f3f5f8;
+  --panel: #ffffff;
+  --fg: #141a24;
+  --muted: #4a5568;
+  --line: #d3dae4;
+  --accent: #1d5fd1;
+  --accent-soft: #e3ecfb;
+  --folder: #c98a12;
+  --sel: #d6e4fb;
+  --warn: #9a3412;
+  --font-body: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", Consolas, "Cascadia Mono", monospace;
+  --scale: 1;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #11151c; --panel: #181e27; --fg: #e9edf3; --muted: #a8b3c3; --line: #2c3542;
+  --accent: #7fb0ff; --accent-soft: #1f2d45; --folder: #f0b545; --sel: #263a5c; --warn: #fdba74;
+  color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #11151c; --panel: #181e27; --fg: #e9edf3; --muted: #a8b3c3; --line: #2c3542;
+  --accent: #7fb0ff; --accent-soft: #1f2d45; --folder: #f0b545; --sel: #263a5c; --warn: #fdba74;
+  color-scheme: dark }
+
+html, body { height: 100%; }
+body {
+  background: var(--bg); color: var(--fg);
+  font-family: var(--font-body); font-size: calc(16px * var(--scale)); line-height: 1.45;
+}
+.app {
+  height: 100%; display: flex; flex-direction: column; gap: 10px;
+  padding-block: 12px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  box-sizing: border-box;
+}
+button, input { font: inherit; color: inherit; }
+button {
+  background: var(--panel); border: 1px solid var(--line); border-radius: 6px;
+  padding: 6px 12px; cursor: pointer; min-height: 2.4em;
+}
+button:hover:not(:disabled) { border-color: var(--accent); }
+button:disabled { opacity: .45; cursor: default; }
+button.primary { background: var(--accent); color: var(--panel); border-color: var(--accent); font-weight: 700; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+.bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.bar .grow { flex: 1 1 260px; min-width: 0; }
+.path {
+  width: 100%; box-sizing: border-box; min-height: 2.4em;
+  font-family: var(--font-mono); font-size: .92em;
+  background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px;
+}
+.filter { flex: 0 1 200px; min-width: 120px; background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; min-height: 2.4em; box-sizing: border-box; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.crumbs { display: flex; flex-wrap: wrap; gap: 2px; align-items: center; font-size: .95em; min-width: 0; }
+.crumbs button { border: 0; background: none; padding: 2px 6px; min-height: 0; color: var(--accent); }
+.crumbs button[aria-current] { color: var(--fg); font-weight: 700; }
+.crumbs .sep { color: var(--muted); }
+
+.notice {
+  background: var(--accent-soft); border-radius: 8px; padding: 10px 14px;
+  display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+}
+.notice p { margin: 0; flex: 1 1 280px; min-width: 0; }
+.notice.err { background: transparent; border: 2px solid var(--warn); }
+
+.summary { display: flex; flex-wrap: wrap; gap: 6px 18px; color: var(--muted); font-size: .95em; }
+.summary b { color: var(--fg); font-variant-numeric: tabular-nums; }
+
+.tablewrap { flex: 1 1 auto; min-height: 0; overflow: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
+table { width: 100%; border-collapse: collapse; }
+thead th {
+  position: sticky; top: 0; background: var(--panel); z-index: 1;
+  text-align: left; font-weight: 700; border-bottom: 2px solid var(--line); padding: 0;
+}
+thead th button { width: 100%; text-align: inherit; border: 0; border-radius: 0; background: none; padding: 8px 12px; font-weight: 700; }
+thead th.num, td.num { text-align: right; }
+td { padding: 7px 12px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+td.name { white-space: normal; word-break: break-word; min-width: 12em; }
+td.num, td.date { font-family: var(--font-mono); font-size: .9em; font-variant-numeric: tabular-nums; }
+td.kind { color: var(--muted); }
+tbody tr { cursor: default; }
+tbody tr:hover { background: var(--accent-soft); }
+tbody tr[aria-selected="true"] { background: var(--sel); }
+tbody tr:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+.nm { display: inline-flex; align-items: center; gap: 10px; }
+.ic { flex: none; width: 1.15em; height: .95em; border-radius: 2px; position: relative; }
+.ic.dir { background: var(--folder); border-radius: 1px 3px 2px 2px; }
+.ic.dir::before { content: ""; position: absolute; left: 0; top: -.18em; width: .5em; height: .25em; background: var(--folder); border-radius: 2px 2px 0 0; }
+.ic.file { width: .85em; height: 1.05em; border: 2px solid var(--muted); border-radius: 2px; box-sizing: border-box; }
+.ic.link { border-style: dashed; }
+.measuring { color: var(--muted); font-style: italic; }
+.empty { padding: 32px 16px; text-align: center; color: var(--muted); }
+
+.status { color: var(--muted); font-size: .9em; min-height: 1.4em; }
+.tag { display: inline-block; font-size: .8em; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; padding: 2px 8px; border-radius: 99px; background: var(--folder); color: #1a1205; }
+
+@media (max-width: 560px) { td.kind, th.kind { display: none; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+
+
+
+
+w
+
+<div class="app">
+  <div class="bar" role="toolbar" aria-label="Navigation">
+    <button id="btn-back" aria-label="Back" title="Back (Alt+Left)">← Back</button>
+    <button id="btn-up" aria-label="Up one folder" title="Up one folder (Backspace)">↑ Up</button>
+    <button id="btn-refresh" title="Refresh (F5)">Refresh</button>
+    <div class="grow">
+      <label class="sr" for="path">Folder path</label>
+      <input id="path" class="path" spellcheck="false" autocomplete="off" value="C:\Users\marti\OneDrive\Dokumenty\Downloads2">
+    </div>
+    <button id="btn-go" class="primary">Open folder</button>
+  </div>
+
+  <div class="bar">
+    <nav class="crumbs grow" id="crumbs" aria-label="Folder path parts"></nav>
+    <label class="sr" for="filter">Filter by name</label>
+    <input id="filter" class="filter" type="search" placeholder="Filter by name" autocomplete="off">
+    <button id="btn-measure" title="Add up the size of every folder shown">Measure folders</button>
+    <button id="btn-open" disabled>Open</button>
+    <button id="btn-reveal" disabled>Show in Explorer</button>
+    <button id="btn-smaller" aria-label="Smaller text">A−</button>
+    <button id="btn-bigger" aria-label="Larger text">A+</button>
+  </div>
+
+  <div id="notice" class="notice" hidden></div>
+
+  <div class="summary" id="summary" aria-live="polite"></div>
+
+  <div class="tablewrap">
+    <table aria-label="Folder contents" aria-rowcount="-1">
+      <thead><tr>
+        <th scope="col" aria-sort="ascending" data-key="name"><button data-key="name">Name</button></th>
+        <th scope="col" class="kind" data-key="kind"><button data-key="kind">Type</button></th>
+        <th scope="col" class="num" data-key="size"><button data-key="size">Size</button></th>
+        <th scope="col" data-key="mtime"><button data-key="mtime">Modified</button></th>
+      </tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+
+  <div class="status" id="status" role="status" aria-live="polite"></div>
+</div>
+
+qqqqqqqqqqqqqqqqqqqqqqqq
+
+</body></html>
