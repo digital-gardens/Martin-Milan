@@ -323,6 +323,340 @@
   - # .....Starting is the hardest step. The first action must be obvious, small, and doable now.
   - - ## .partial category of Aristotelian terms and 4 types of Aristotelian propositions?
   - - # tit
+- # #q    autohotkey  reload 
+- #    3.    tasks run;  git commit;  copy 11c3  00   ;  - # vscode ^a delete lines 130- ;  tasks run;  git commit 
+- # linksystem namesystem @  aa        a.lang.comp
+- # 5.  ..rr ....repeatSpace .mk .new .space .dir and maybe  .edge
+  - ## 6.  ..HODINOVY ,  .fold all .unfold all
+- ## .logs .langs
+- # ..dopamine 
+- # #hashtags  ....dotwords .dotphrases 
+- # 12.  .mydfs .arrows .morphisms
+- ## - // .sep ----
+- ## - // .sep --------
+- ## - // .sep ----------------
+- ## - // .sep --------------------------------
+- # .reload f9  #q     auto{
+  - ## ###    w w      ℹ️ #aaaaa *G*, ve 3/4 rytmu: 155 bpm 1. Máš, má .ovečko, dávno spát, už píseň ptáků končí Kvůli nám přestal vítr vát, jen můra ...
+- # #aaaaaa #yyyyy #rrrrr herec Miroslav Hanuš řekl v rozhovoru .. to .....nevystavíte popelnici, kdo nezažil, neuvěří  #mmmmmap
+- # - // .sep ----------------------------------------------------------------
+- # meta .maybe fix maybe won't 
+- # bug test@example.com
+- # bug .La Woodchuck Chuck
+- # bug .n8
+- # bug  .r8
+  - ###### -  #aaa Capo I., *G*, 80 bpm 1. .Až si zejtra ráno řeknu zase Jednou provždy dost Právem se mi budeš tiše smát Jak omluvit si ...
+- # #bug BOM is  why is this line not grepped
+- # .log based info system, thought stream ?
+- # - // .sep ----
+- ###### file:///C:\Users\marti\OneDrive\Dokumenty\eev-f8\TODO.f8.md
+- ###### "C:\Users\marti\OneDrive\Dokumenty\01 napoveda.f5.cmd"
+- ###### ; ok .Penízky ukryl jsem do hlíny pod dubem,
+- ###### code   "C:\Users\marti\OneDrive\OnClipboardChange-251012"
+- ###### .A stal jsem presne tam co t�ta st�val
+- ###### .TODO 04-KDE-MAS-HLAVNI-NAPOVEDU.f8.md
+- ## 
+- ## 
+- ## bug why not empty headings
+- ## ****
+- # no previous cut here ---------
+- #  VERSION2 #aa reload  ----------------  
+  - - #  VERSION2 #aa reload  ----------------  
+  - # .....Starting is the hardest step. The first action must be obvious, small, and doable now.
+  - - ## .partial category of Aristotelian terms and 4 types of Aristotelian propositions?
+  - - # title: "Řidiči .LIFTAGO, UBER & BOLT (NE: pravidla, vulgarity a brblající taxikáři) | Ahoj, mam otazecku jak resite .cekani na klienta"
+  - - ## #bug InlineTextBox "toto stane? Upozorňuji, že od prvního .BAN nemám jedinou nepřijmutou zakázku."
+- ## #todo songs in 20260925 C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20260925-2.clipboard_log.rr.n8.txt.md
+- # 20260925 cut here ---------
+  -   - - #  VERSION2 #aa reload  ----------------  
+  - # #aaaaaa #yyyyy #rrrrr herec Miroslav Hanuš řekl v rozhovoru .. to .....nevystavíte popelnici, kdo nezažil, neuvěří #mmmmmap
+- #  VERSION2 #aa reload  ----------------  
+- #  VERSION2 #aa reload 0710 ----------------  
+- #  VERSION2 #aa reload 0710 ----------------  
+  - - #  #aaa Capo I., *G*, 80 bpm 1. .Až si zejtra ráno řeknu zase Jednou provždy dost Právem se mi budeš tiše smát Jak omluvit si ...
+  -   - - # title: "Řidiči .LIFTAGO, UBER & BOLT (NE: pravidla, vulgarity a brblající taxikáři) | Ahoj, mam otazecku jak resite .cekani na klienta"
+- # gemini notebook 
+  - - # stepwise formalization of a sentence 20260922
+  -   - - # stepwise formalization of a sentence 20260922
+  - ## - Kaarel Kaljurand’s 2007 doctoral dissertation explores **Attempto Controlled English (ACE)** as a user-friendly bridge for the **Semantic Web**. While formal languages like **OWL** and **SWRL** are mathematically precise, their steep learning curve and complex syntax often alienate domain experts wh
+- ## how to set cutom instructions against 'wall of text' in Gemini Notebook?
+- # Gemini Notebook.. 20260922
+- ## what are gemini-apps
+  - ## - Notebooks are a way to organize your projects in Gemini Apps in a dedicated, focused space. 
+- ##   Notebooks use both Gemini Apps and Gemini Notebook
+ - ## and .share & .sync info .between .both products
+  - - ## # help Gemini Notebook help
+  - - ## # tuneConfigure Chat
+  - - ## # help Gemini Notebook help
+  - #todo edit "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" "%OneDrive%\Dokumenty\00-MM\011-POMOC.publ.dir\011-02-HODINOVY.txt.md.html" 011-POMOC 02-HODINOVY
+  - #todo edit "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" "%OneDrive%\Dokumenty\00-MM\011-POMOC.publ.dir\011-02-HODINOVY.txt.md.html" 011-POMOC 02-HODINOVY
+  - - ## [![Gemini Notebook Logo](https://www.gstatic.com/tailwind/_/static/branding/v6/dark_mode/icon.svg)](/)
+- ## [![Gemini Notebook Logo](https://www.gstatic.com/tailwind/_/static/branding/v6/dark_mode/icon.svg)](/)
+- # # tuneConfigure Chat
+- ## # help Gemini Notebook help
+ - ###### ## Contents
+- ## #bug no spaces    pdf edge-without-glsp 1.1 .SemanticWeblanguages .    . . . . . . . . . . . . . . . . . . . . . . . . 10
+- ## edge-with-glasp ok
+- # adobe 925
+- # yy annot 
+- # Contents
+- ## adobe vs ahk 
+  - ## - complexity. Traditionally, controlled natural languages fall into two major types: those
+  - - ## #bug no spaces    pdf edge-without-glsp 1.1 .SemanticWeblanguages .    . . . . . . . . . . . . . . . . . . . . . . . . 10
+  - ## - Discourse Representation Structures (DRS) — a syntactic variant of first-order logic
+- # moved from 924  
+- ## ACE content words are nouns, proper names, and verbs. Content words can be sim-ple (‘code’), or compound with hyphen (‘zip-code’)
+- #quirk .quirk   .q   dash     space eol SOMETIMES makes a extra H2 heading , and there are also some extra h1 headings   .q
+  - ## - Chapter 3
+- ## Similarly, the ACE sentence “Every dog hates a cat.” which has the DRS-
+  - ## -  zapnout VoLTE a Volání přes Wi-Fi (Wi-Fi Calling / VoWiFi)  // Vodafone, Samsung Galaxy A50, Android 11
+  - ## - jen pro úplnost.. právě jsem zapnul  VoLTE a Volání přes Wi-Fi (Wi-Fi Calling / VoWiFi)  // Vodafone, Samsung Galaxy A50, Android 11
+  - ## -  pro úplnost.. https://www.vodafone.cz/muj/sluzby Wi-Fi volání a VoLTE už bylo aktivní ..ok....dnes jsme obojí zapnuli i na mobilu. ....
+  - ## - This Wikipedia entry provides a comprehensive overview of the **concept map**, a visual tool designed to illustrate **interconnected relationships** between various ideas through nodes and descriptive links. Rooted in **constructivist learning theory** and pioneered by Joseph D. Novak, the text expl
+- # let's consider the following sentence
+  - - # let's consider the following sentence
+- ## top level classes and subclasses of dbo: 
+- ## rdfs Resource
+- ## owl:Thing
+- ## owl:Class
+- ## owl:NamedIndividual
+- ## owl:DatatypeProperty
+-   ## owl:ObjectProperty
+- ## owl:AnnotationProperty
+- ## owl:Ontology
+- ## owl:Restriction 
+  - - ## top level classes and subclasses of dbo: 
+  - - #.begin 
+  - - #.begin 
+  - - #.begin 
+  - - ## top level classes and subclasses of dbo
+- #  VERSION2 #aa reload 0710 ----------------  
+  - #bug a line lost in conversion from html to markdown, but it is in the original HTML version of the spec. 
+  - - # .log based info system, thought stream ?
+  - - #  linksystem   namesystem @        w.lang.comp
+  - - #  linksystem   namesystem @      yyyy          w.lang.comp
+  - - # linksystem namesystem @  aa        w.lang.comp
+  -   - - # linksystem namesystem @  aa        w.lang.comp
+  - - # linksystem namesystem @  aa        a.lang.comp
+  - - # linksystem namesystem @  aa        a.lang.comp
+- ## mk 1 md file   - a.03.ALL.rr\
+  - # 
+  - # a.math.category-theory.4 20260525 see w.cat
+  - # a.math.Category_theory
+  - - # linksystem namesystem @  aa        a.lang.comp
+  - - # 5.  ..rr ....repeatSpace .mk .new .space .dir and maybe  .edge
+  -   - ## 6.  ..HODINOVY ,  .fold all .unfold all
+  - - # ..dopamine 
+  - - # #hashtags  ....dotwords .dotphrases 
+  - - # 12.  .mydfs .arrows .morphisms
+- # linksystem namesystem @  aa        a.lang.comp
+- # 5.  ..rr ....repeatSpace .mk .new .space .dir and maybe  .edge
+  - ## 6.  ..HODINOVY ,  .fold all .unfold all
+- ## .logs .langs
+- # ..dopamine 
+- # #hashtags  ....dotwords .dotphrases 
+- # 12.  .mydfs .arrows .morphisms
+  -   - ## ###    w w      ℹ️ #aaaaa *G*, ve 3/4 rytmu: 155 bpm 1. Máš, má .ovečko, dávno spát, už píseň ptáků končí Kvůli nám přestal vítr vát, jen můra ...
+- # #aaaaaa #yyyyy #rrrrr herec Miroslav Hanuš řekl v rozhovoru .. to .....nevystavíte popelnici, kdo nezažil, neuvěří  #mmmmmap
+  - - # #aaaaaa #yyyyy #rrrrr herec Miroslav Hanuš řekl v rozhovoru .. to .....nevystavíte popelnici, kdo nezažil, neuvěří  #mmmmmap
+  -   - ###### -  #aaa Capo I., *G*, 80 bpm 1. .Až si zejtra ráno řeknu zase Jednou provždy dost Právem se mi budeš tiše smát Jak omluvit si ...
+  - - ## #todo songs in 20260925 C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20260925-2.clipboard_log.rr.n8.txt.md
+- #   - Patterson, 2017: Knowledge representation in .bicategories of relations (arxiv)
+  - # - Fong & Spivak, 2019: Graphical regular logic (arxiv, nCat Cafe ) 20260928
+  - ## - We would read the right cell as “There exists a person 
+  - # - neural logic with logarithmic addition as tropical semiring ??????????? 20260928-logics
+  - ## - ReLU Networks as Tropical Rational Functions: Feedforward neural networks with Rectified Linear Unit (ReLU) activations perform piecewise-linear operations equivalent to tropical rational maps and max-polynomials.
+  - ## - max min fuzzy logic wiki
+- #  VERSION2 #aa reload 0710 ----------------  
+- # psycho #bug hour of fear // not necessary 
+  - # - ## #todo   #test   .rr    Dokumenty 0111 w w @ - #  
+  - # - ## #todo   #test   .rr   clipb  w w @ - #
+  - # - ## #todo   #test   .rr   clipb  w w @ - #
+  -   -   - ###### -  #aaa Capo I., *G*, 80 bpm 1. .Až si zejtra ráno řeknu zase Jednou provždy dost Právem se mi budeš tiše smát Jak omluvit si ...
+  -   - - ## #todo songs in 20260925 C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20260925-2.clipboard_log.rr.n8.txt.md
+  - - # psycho #bug hour of fear // not necessary 
+  - ## - Pavelka logic (often called Rational Pavelka Logic or RPL) is a mathematical fuzzy logic that extends the infinitely-valued Łukasiewicz logic by adding explicit truth constants for rational numbers.
+  - ## - Samsung Galaxy S25 FE SM-
+- #  VERSION2 #aa reload 0710 ----------------  
+  - #todo reform  for the phrases to be google-searchable .. are they?
+  -  # a..linksystem-in-comp   a..namesystem @  aa        
+  - # a..categories-of-my-own  
+  - # phrase-modeling-in-logic 
+  - # a.03.ALL.rr
+  - - # #todo reform  for the phrases to be google-searchable .. are they?
+  - # phrase-modeling-in-logic 
+  - # a..categories-in-math   a.math.Category_theory
+  - # a..categories-in-math   a.math.Category_theory
+  - ## a..categories-in-math   
+  - ## - # a..categories-in-math   
+  - # 48-kg-in-health
+  - ## - C:\Users\marti\OneDrive\Dokumenty\00-MM\a..categories-in-math
+  - # #bug ~~ not-font @  probably copied a monospace unicode trick .. Ancestor  - 𝙰𝚗𝚌𝚎𝚜𝚝𝚘𝚛 - 𝚂𝚒𝚜𝚝𝚎𝚛 Sister
+- ##   - timeline of many-valued     logics 20260928
+  -   - - # stepwise formalization of a sentence 20260922
+- ###### iframe frame
+- #  VERSION2 #aa reload 0710 ----------------  
+  - ###### - tar-exe\c\Users\marti\OneDrive\Dokumenty\AutoHotkey.ahk
+- # ###### test ..outline .q  .quirks ..wall of text contains a ..dash at the start of a line
+  - # ###### test ..outline .q  .quirks ..wall of text contains a ..dash at the start of a line
+  - - ## krámek pod věží,
+  - - # ###### test ..outline .q  .quirks ..wall of text contains a ..dash at the start of a line
+  - ###### - [ newbies ]---< cite >---[ oldies ]
+  - ###### - Česká republika Múúú Šunková pěna
+  - ###### - 777606335   - 6040222/0800 (viz námi zaslané oznámení ke změně). Jako variabilní symbol i nadále používejte číslo Vaší pojistné smlouvy. Stávající bankovní účty však ...
+  - ###### - tok: – This list previously included the Toki Pona Wikipedia, which was locked in 2004, officially closed in 2008, and deleted - ###### in 2010 due to the lack of a valid ISO language code. After moving to Wikicities (later Wikia, then Fandom) and thence to https://wikipesija.org, it returned to Wikimedia se
+- ###### how to cut the clipboard log into smaller files 
+- ######   - The notion of institution was created by Joseph Goguen and Rod Burstall in the late 1970s, in order to deal with the "population explosion among the logical systems used in computer science". The notion attempts to "formalize the informal" concept of logical system.[1]
+  - ###### - Examples of institutions
+- #  VERSION2 #aa reload 0710 ----------------  
+- #  meta .how to .remember.. 20261002 .Log? .Ded? a .bicategory of .logics?  of institutions? .2-.rig of logics???
+  -   - - ## krámek pod věží,
+- #  //// links for M.M. .. file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\
+- #  meta .how to .remember.. 20261002 .Log? .Ded? a .bicategory of .logics?  of institutions? .2-.rig of logics???
+  -   - - ## krámek pod věží,
+  - - ###### how to cut the clipboard log into smaller files 
+  - - ######   - -algebra.7 Both Goguen’s papers maintain a non-technical facet with a plethora of practical   examples that make clear the width of the author’s scope, ranging from engineering considerations to semantical analysis; and yet both papers read as cornerstones in the philosophy of vagueness
+- ###### how to cut the clipboard log into smaller files 
+- ###### then fork once more before highlighting? ^a ^c ^n 
+- ###### then merge back? -  
+- # 202
+  - - ###### then merge back? -  #warn
+  - - ###### then merge back? -  
+  - - ###### // firstly, I am trying to understand some sentences from the Wikipedia article  ... 
+- ###### > They absolutely have to be below it, or in a completely different branch.
+- ###### let's construct an entire category
+- ###### I hope, that now, with the bicategory of logics
+- ###### how to cut the clipboard log into smaller files 
+- ###### then fork differently before highlighting ^a ^c ^n 
+- ###### .notn8
+- ###### then link back - 
+  - - # how to cut the clipboard log into smaller files 
+  - - ###### how to cut the clipboard log into smaller files 
+  - - ###### .notn8
+- ###### then link back -  #warn
+  - - ###### then fork differently before highlighting ^a ^c ^n 
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+  - - #   - Patterson, 2017: Knowledge representation in .bicategories of relations (arxiv)
+  -   - # - ReLU Networks as Tropical Rational Functions: Feedforward neural networks with Rectified Linear Unit (ReLU) activations perform piecewise-linear operations equivalent to tropical rational maps and max-polynomials.  ?
+  -   - # - ReLU Networks as Tropical Rational Functions: Feedforward neural networks with Rectified Linear Unit (ReLU) activations perform piecewise-linear operations equivalent to tropical rational maps and max-polynomials.  ? 20260928
+  - - ###### logic\20260928 
+  - # a..phrase-modeling-in-logic.###### logic\20260928
+  - # meta .how to .remember.. 20261002 .Log? .Ded? a .bicategory of .logics?  of institutions? .2-.rig of logics???
+  - - ###### .repeatSpace .rr  
+  - - # file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\
+  - - #  //// links for M.M. .. file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\
+- ###### advanced search
+- ###### copy to another file 
+- ##
+  - - ###### backlinks - ######  file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\a..03..topic-system..itself\a.03.ALL.URIs.rr.md
+  - - ###### backlinks - ######  file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\a..03..topic-system..itself\a.03.ALL.URIs.rr.md
+  - - ###### backlinks - ######  file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\a..03..topic-system..itself\a.03.ALL.URIs.rr.md
+  - - ###### C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\0.clipboard_log.rr.n8.txt.md 
+  - - ###### copy to another file 
+  - - ###### .repeatSpace .rrr  ⚠️❕💚🎵ℹ️⏰🆘🆕⬆️▶️🟢➡️🔰🙏❤️🙇
+  - - #  //// links for M.M. .. file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\
+  - - ###### C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\0.clipboard_log.rr.n8.txt.md 
+  -  - ######  file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\a..03..topic-system..itself\   a.03.ALL.URIs.rr.md
+  -  - ######  file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\a..03..topic-system..itself\a.03.ALL.URIs.rr.md
+- ###### backlink file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir/
+- ###### .repeatSpace .rrr  ⚠️❕💚🎵ℹ️⏰🆘🆕⬆️▶️🟢➡️🔰🙏❤️🙇
+  - - ###### .repeatSpace .rrr  ⚠️❕💚🎵ℹ️⏰🆘🆕⬆️▶️🟢➡️🔰🙏❤️🙇
+- ###### C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\0.clipboard_log.rr.n8.txt.md 
+- ###### C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\0.clipboard_log.rr.n8.txt.md 
+- # how to cut the clipboard log into smaller files 
+- ###### then fork differently before highlighting ^a ^c ^n 
+- ###### .notn8
+- ###### then link back -  #warn
+  - - # autohotkey  VERSION2 #aa reload 0710 ----------------  
+  - - #  //// links for M.M. .. file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\
+- ###### advanced search
+  - - #  //// links for M.M. .. file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\
+  - - ###### file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\00044-SCRIPTS\
+  - - ###### bug testlaifrtest 
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+- # 08-2034-SMYSL.rr  successor to 260101
+- ## Y-2034 
+- ## 08-PLAN-2034 
+- ###### .rrr .repeatSpace 
+- ###### connect with
+ - ###### 4 08-2034 rrr memory
+- ###### papirova pamětová pomůcka
+- ###### but 0455 03 anti fragile Dr Praško naučit se zdravě riskovat 
+- ######      .      ▶️➡️
+- ###### 🧠
+  - - ###### 🧠
+  - # Anti-Akrasia Technique: Structured Procrastination
+- ######      .      ▶️➡️
+- ###### Stop showing Login dialog automatically? Please confirm if you really want to WinSCP stop showing Login dialog automatically on startup and when the last session is closed.
+- ###### If you change your mind later, you can revert this in Preferences on Environment > Window page.
+- ###### To open the Login dialog manually, go to Tabs > New Tab [> Remote Tab] or use corresponding toolbar button.
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+  - #title: Cats
+  - #cd "C:\Users\marti\OneDrive\11c3aaaa\00clippi\Clippings"
+  - # Due to timeouts, it is necessary to explicitly limit the depth.
+  - ###### - file: \\Jirka\d\Jirka\Fleška ADATA32GB\ADATA32GB\Archiv\ashampoo_burning_studio_9_9.21_sm.exe
+  - ###### - Learn about Microsoft threat actor names
+  - ###### - .repeatSpace
+- ###### source: "https://www.wikidata.org/wiki/Q116698014"
+  - ###### - .repeatSpace\03 Gemini (chatbot) – Wikipedie.md
+  - ###### -                  Strucny navod pro pouziti programu gnuplot 
+  - ###### - http://www.root.cz/clanky/gnuplot-seznamte-se/
+  - ###### - https://github.com/digital-gardens/Martin-Milan/blob/main/11LAN00/Jirka/K/JBdocu/Visual%20Studio%202008/Projects/011-POMOC-repeatSpace-bez-solutio/GnuplotNnavodNew.txt
+- ###### Přehled od AI ..Pojem definiční sešit v souvislosti se jménem RNDr. Zdeňka Lauschmanna (známého a oblíbeného učitele matematiky na Arcibiskupském gymnáziu v Praze) referuje o specifickém sešitu či studijním materiálu určeném výhradně k zápisu a učení matematických definic, vět a důkazů.
+- #   - V dobrém vzpomínám   na věrného 
+  - ###### - November 6, 2013
+- # Domnívám se, ¾e vítìzství Neklasických logik je tøeba pøipisovat zejména do jmu, ¾e se jedná o nìcovýjimeèného, neobvyklého a zvlá¹tního. Zatímco geometrii øe¹itelé dobøe zna jí ze støední ¹koly a vidí v níþp ouzeÿ suchopárnou matematiku (aè tøeba velmi krásnou a elegantní), název þneklasické logikyÿ slibujenìco zcela nového a neotøelého. Mo¾ná zde svou 
+- ###### e svou roli hra jí i velká o èekávání vùèi lozo i tak typická ustudentù, kteøí je¹tì nemìli mo¾nost se s 
+  - ###### - 1.8.10
+  - ###### - Version: 1.121.0 (system setup)
+- ###### Commit f6cfa2ea2403534de03f069bdf160d06451ed282
+- ###### Date: 2026-05-19T11:51:53+02:00
+  - ###### - Tedy ^ nemusí být extenzionální spojka. - na to, ¾e v této logice nemusí pravdivostní hodnota A ^ B záviset pouze na pravdivostních hodnotách   - výrokù A, B.22
+  - ###### - Intelligent internet search technology customized for seniors. Big buttons, big text, and so simple to navigate the net. Pre-loaded with 9 pages of rich text senior content including Family, Shopping, Music, Movies, Health. The content is 100% customizable and purposely designed to be easily modifie
+  - ###### - alzheimer
+  - ###### - 20261008
+  -   - ###### - Intelligent internet search technology customized for seniors. Big buttons, big text, and so simple to navigate the net. Pre-loaded with 9 pages of rich text senior content including Family, Shopping, Music, Movies, Health. The content is 100% customizable and purposely designed to be e
+- ###### ms store is in a loop. .almost done  .respnt - OneNote is your digital notebook for capturing and organizing everything across your devices. Jot down your ideas, keep track of classroom and meeting notes, clip from the web, or make a to-do list, as well as draw and sketch your ideas. OneNote is the place for all of your notes!
+- ###### [  .]  365 installing background 3%  
+- ###### please stay online while Microsoft 365 
+- ######  set settww  settings 55% update bandwidth  .respnt
+  - # - https://www.madinamerica.com/2025/04/akathisia-after-a-five-year-taper-chained-to-an-antidepressant-forever/ 
+- # Family Notebook 
+  - ###### - 1101m [ ^] sync-ikona  
+- ###### pokus-mb Milan.repeatSpace ... ale https://www.onenote.com/stickynotes?isEdgeHub=true je jiny  
+  - ######  - Todo? Office Lens 
+  - ###### - MAIL URL ms-outlook: FUNGUJE V CHROME  
+- ###### jb vstudio se me zeptal, zda reload
+- ###### vsc vidi
+  - ###### - .shared.repeatSpace
+  - ###### - file:///C:\Users\marti\OneDrive\Shortcuts\Visual Studio 2008\Projects\011-POMOC-repeatSpace-bez-solutio\04-Milan-TextFile12.txt 
+  -   - ###### - .shared.repeatSpace
+- ###### Jak najit.. pomoc, napoveda
+- ###### obrazek?
+  - ###### - YouTube Music přidat.. písnička česká 
+  - ###### - https://music.youtube.com/playlist?list=PLC789494F36B89775
+- ###### .repeatSpace.písně.txt.písní   - - ###### .repeatSpace.písně.txt.písní 
+- ###### .repeatSpace.písně.txt
+  - - ###### .repeatSpace.písně.txt
+  - - ###### .repeatSpace.písně.txt
+  - ###### - C:\Users\marti\OneDrive\Dokumenty\00-MM\02-.rrr-.repeatSpace---SMALL-FILES\02.SMYSL...spread..shared.repeatSpace..písně.txt---dir
+  - # .repeat.lyrics.Space , namesystem 
+  - # po office app
+  - # slash-commands myUntitled
+- ###### **Microsoft Loop** slash-commands myUntitled
+  - # - 7 slides clippi Workspace 80
+- # "C:\Users\marti\OneDrive\Dokumenty\Summaries-of-Clippings\input"
+  - ### Slide 1: Origins
+- ###### * Lucie reformed again in 2018
+- ###### Related song: Wanastowi Vjecy – *Sbírka zvadlejch růží* (or The Beatles – *Come Together*)
+  - # Gemini Encountered an Error
+  - ###### - 7 slides clippi Workspace 80
+- ###### "C:\Users\marti\OneDrive\Dokumenty\Summaries-of-Clippings\input"
+- # math and computer notation (x R y) 
+- ######   - Bertrand Russell and Alfred North Whitehead championed this exact format.
+  - ###### - They explicitly wanted the math to read like a natural language sentence.
+- ## autohotkey VERSION2.. #aa reloaded  -------2367---------  
+- ## autohotkey VERSION2.. #aa reloaded  -------4438---------  
 - #    𝄆 repeatSpace 𝄇
 - #    ||: repeatSpace :||
 - # // ℹ️ℹ️🆘⚠️ User really should TURN OFF .rrr.AUTO-CLICK .rrr IN RSIGUARD 20261017

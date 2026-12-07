@@ -39,6 +39,37 @@
 - #  VERSION2 #aa reload  ----------------  
   - - #  VERSION2 #aa reload  ----------------  
   -   - - #  VERSION2 #aa reload  ----------------  
+- ## - // .sep --------
+- ## - // .sep ----------------
+- ## - // .sep --------------------------------
+  - ## ###    w w      ℹ️ #aaaaa *G*, ve 3/4 rytmu: 155 bpm 1. Máš, má .ovečko, dávno spát, už píseň ptáků končí Kvůli nám přestal vítr vát, jen můra ...
+- # - // .sep ----------------------------------------------------------------
+- # no previous cut here ---------
+- #  VERSION2 #aa reload  ----------------  
+  - - #  VERSION2 #aa reload  ----------------  
+- # 20260925 cut here ---------
+  -   - - #  VERSION2 #aa reload  ----------------  
+- #  VERSION2 #aa reload  ----------------  
+- #  VERSION2 #aa reload 0710 ----------------  
+- #  VERSION2 #aa reload 0710 ----------------  
+  - ## -  pro úplnost.. https://www.vodafone.cz/muj/sluzby Wi-Fi volání a VoLTE už bylo aktivní ..ok....dnes jsme obojí zapnuli i na mobilu. ....
+- #  VERSION2 #aa reload 0710 ----------------  
+  -   - ## ###    w w      ℹ️ #aaaaa *G*, ve 3/4 rytmu: 155 bpm 1. Máš, má .ovečko, dávno spát, už píseň ptáků končí Kvůli nám přestal vítr vát, jen můra ...
+- #  VERSION2 #aa reload 0710 ----------------  
+  - # - ## #todo   #test   .rr   clipb  w w @ - #
+  - # - ## #todo   #test   .rr   clipb  w w @ - #
+- #  VERSION2 #aa reload 0710 ----------------  
+- ##   - timeline of many-valued     logics 20260928
+- #  VERSION2 #aa reload 0710 ----------------  
+- #  VERSION2 #aa reload 0710 ----------------  
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+  - - # autohotkey  VERSION2 #aa reload 0710 ----------------  
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+- ######  set settww  settings 55% update bandwidth  .respnt
+  - ###### - C:\Users\marti\OneDrive\Dokumenty\00-MM\02-.rrr-.repeatSpace---SMALL-FILES\02.SMYSL...spread..shared.repeatSpace..písně.txt---dir
+- ## autohotkey VERSION2.. #aa reloaded  -------2367---------  
+- ## autohotkey VERSION2.. #aa reloaded  -------4438---------  
   - - ## autohotkey VERSION2.. #aa reloaded  ----------------  
   - - ## autohotkey VERSION2.. #aa reloaded  ----------------  
   -   - # .ddb.ddr  ttdttg .repeat.lyrics.Space , namesystem 
