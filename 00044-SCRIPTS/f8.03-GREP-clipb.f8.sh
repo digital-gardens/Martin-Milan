@@ -77,9 +77,11 @@ grep -E '^ {1}[^ ]' v1 |wc
 grep -E '^[^ ]' v1 |wc
  >v1a
 
+
 grep -o -E '[^ ].*' v1  >v2
 grep -o -E '[^- ].*' v1  >v3
 grep -o -E '[^- "].*' v1  >v4
+
 grep -o -E '[^-+*   "].*' v1  >v5
 
 grep -E '^#' v5  >v5b
@@ -87,9 +89,12 @@ grep -E '^#' v5  >v5b
 
 grep -o -E '[^-+* #  "].*' v1  >v7
 
+grep -o -E '\w.*' v1  >v75
+grep  -E '^"?\w+[:]' v75 >v7c
+#  | tr 'A-Z' 'a-z' | sort -u | wc
 
-
-#grep  -E  -i       --no-filename      '^ *[-] [- ]*[#]+'
+grep  -E  -i       --no-filename      '^ *[-] [- ]*[#]'   v1  >v7b0
+grep -o -E '\w.*' v7b0  >v7b
 
 
 
@@ -99,8 +104,12 @@ wc v3
 wc v4
 wc v5
 wc v5b
+wc v7b0
+wc v7b
 
 wc v7
+wc v75
+wc v7c
 
 
 cp v1  v9
@@ -108,6 +117,11 @@ cp v2  v9
 cp v3  v9
 cp v4  v9
 cp v7  v9
+
+cat v7b v7c  >v7bc
+wc v7bc
+tr 'A-Z' 'a-z' <v7bc  >v9
+
 
 sort -u v9  |wc
  #
@@ -134,7 +148,6 @@ cut -c 1 v9  | sort -u  | tr -d '\n'  | code -
 
 cut -c 1 v9  | sort | uniq -c |code -
 
-|code -
 cut -c 1-2 v9  | sort | uniq -c| sort -n -r | head -n 100 | code -
 
 cut -c 1-3 v9  | tr 'A-Z' 'a-z' | sort | uniq -c | sort -n -r | head -n 240 | code -
@@ -145,6 +158,14 @@ grep  -E '^"?\w+[:]' v9  | tr 'A-Z' 'a-z' | sort -u | wc
 grep -o -E '^"?\w+[:]' v9  | tr 'A-Z' 'a-z' | sort | uniq -c | sort -n -r | head -n 220 |wc
 grep -o -E '^"?\w+[:]' v9  | tr 'A-Z' 'a-z' | sort | uniq -c | sort -n -r | head -n 220 |code -
 
+cut -c 1-5 v9  | tr 'A-Z' 'a-z' | sort | uniq -c | sort -n -r | head -n 220 |code -
+cut -c 1-6 v9  | tr 'A-Z' 'a-z' | sort | uniq -c | sort -n -r | head -n 220 |code -
+cut -c 1-7 v9  | tr 'A-Z' 'a-z' | sort | uniq -c | sort -n -r | head -n 220 |code -
+cut -c 1-8 v9  | tr 'A-Z' 'a-z' | sort | uniq -c | sort -n -r | head -n 220 |code -
+cut -c 1-9 v9  | tr 'A-Z' 'a-z' | sort | uniq -c | sort -n -r | head -n 220 |code -
+
+sort -u v9  |wc
+sort -u v9  >u1.txt
 
 code -
 ##cut -c 1-3 v9  | sort | uniq  --ignore-case -c| sort -n -r |code -
