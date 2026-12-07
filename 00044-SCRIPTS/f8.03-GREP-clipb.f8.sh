@@ -64,18 +64,38 @@ cp c1  c9
 grep -v -E  '^ *- -' c9  >v1
 wc v1
 
+grep -E '^ {6,}[^ ]' v1 |wc
+grep -E '^ {5}[^ ]' v1 |wc
+grep -E '^ {4}[^ ]' v1 |wc
+grep -E '^ {3}[^ ]' v1 |wc
+grep -E '^ {2}[^ ]' v1 |wc
+grep -E '^ {1}[^ ]' v1 |wc
+grep -E '^[^ ]' v1 |wc
+ >v1a
+
 grep -o -E '[^ ].*' v1  >v2
 grep -o -E '[^- ].*' v1  >v3
 grep -o -E '[^- "].*' v1  >v4
+grep -o -E '[^-+*   "].*' v1  >v5
+
+grep -E '^#' v5  >v5b
+##grep -E '^#' v1  >v5b
+
+grep -o -E '[^-+* #  "].*' v1  >v7
 wc v2
 wc v3
 wc v4
+wc v5
+wc v5b
+
+wc v7
 
 
 cp v1  v9
 cp v2  v9
 cp v3  v9
 cp v4  v9
+cp v7  v9
 
 sort -u v9  |wc
  #
@@ -107,6 +127,9 @@ cut -c 1-2 v9  | sort | uniq -c| sort -n -r | head -n 100 | code -
 cut -c 1-3 v9  | tr 'A-Z' 'a-z' | sort | uniq -c | sort -n -r | head -n 240 | code -
 cut -c 1-4 v9  | tr 'A-Z' 'a-z' | sort | uniq -c | sort -n -r | head -n 220 |code -
 
+grep  -E '^"?\w+[:]' v9  | tr 'A-Z' 'a-z' | sort -u | wc
+ | uniq -c | sort -n -r | head -n 220 |wc
+grep -o -E '^"?\w+[:]' v9  | tr 'A-Z' 'a-z' | sort | uniq -c | sort -n -r | head -n 220 |wc
 grep -o -E '^"?\w+[:]' v9  | tr 'A-Z' 'a-z' | sort | uniq -c | sort -n -r | head -n 220 |code -
 
 
