@@ -4,6 +4,7 @@ exit
 
 pwsh
 bash
+export LC_ALL=C
 
 
 
@@ -56,12 +57,15 @@ echo   *.clipboard_log.*
 
 pwsh
 bash
+export LC_ALL=C
+
 cat          *.clipboard_log.* >c1
 wc  c1
 cp c1  c9
 
 #grep -v ''   - - #
-grep -v -E  '^ *- -' c9  >v1
+grep -v -E -i '^ *- -|@|bok|laif' c9  >v1
+- ###### grep -v -E  '^ *- -' c9  >v1
 wc v1
 
 grep -E '^ {6,}[^ ]' v1 |wc
@@ -82,6 +86,14 @@ grep -E '^#' v5  >v5b
 ##grep -E '^#' v1  >v5b
 
 grep -o -E '[^-+* #  "].*' v1  >v7
+
+
+
+#grep  -E  -i       --no-filename      '^ *[-] [- ]*[#]+'
+
+
+
+
 wc v2
 wc v3
 wc v4
@@ -118,6 +130,7 @@ cut -c 1 v9  | sort -u  | tr -d '\n'  | code -
  all ascii
 #!"#$
 %
+#	 !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
 
 cut -c 1 v9  | sort | uniq -c |code -
 
