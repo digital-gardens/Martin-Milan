@@ -1,0 +1,105 @@
+
+
+exit
+
+pwsh
+bash
+
+
+
+# - ## #todo   #test   .rr   clipb  w w @ - #
+
+#ls
+echo 'C:\Users\marti\OneDrive\Dokumenty\00-MM\00044-SCRIPTS\03-GREP-clipb.f5.sh'
+echo backgnd sh  task without output is very slow?
+echo echo no help
+echo keep fg?
+
+
+pwd
+#echo cd  "C:\Users\marti\OneDrive\Dokumenty\...."
+#cd  "C:\Users\marti\OneDrive\Dokumenty"
+
+cd "C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir"  #\0.clipboard_log.rr.n8.txt.md"
+pwd
+
+
+#ls
+#sleep 5
+ # exit
+
+
+
+
+# will be scheduled to run in the foreground, so that the output can be seen in the terminal window
+
+#yy
+#echo echo -- grep --version
+#grep --help
+
+#nn --velke-i ... -I ... hard to debug
+
+#ls "0111--~1"
+#ls "0111--songs--music--lyrics----písně--texty"
+
+# yyy  grep    --no-filename   because markdown formatting is broken with filenames in the output
+# yy  debug: -L   ...  --files-without-match
+
+# '^ *[-+*#]+ .{0,10}[-+*#]+'  debug  -o   +
+#   '^ *[-] +[#]+'
+#   '^ *[-] [- ]*[#]+'
+# 20260925 edited
+# 0.clipboard_log.rr.n8.txt.md   "C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\0.clipboard_log.rr.n8.txt.md"
+# 20261027 *.clipboard_log.*
+echo   *.clipboard_log.*
+
+
+pwsh
+bash
+cat          *.clipboard_log.* >c1
+wc  c1
+cp c1  c9
+
+#grep -v ''   - - #
+grep -v -E  '^ *- -' c9  >v1
+wc v1
+cp v1  v9
+
+sort -u v9  |wc
+ #
+
+grep  -E  -i       --no-filename      '^ *[-] [- ]*[#]+'         *.clipboard_log.*           	 >"C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\grep---aaa.txt.md"
+
+#20261017 1020     '[btktddkx][- btkt dkddk x *_. ]{6,}|[-o]{8,}'
+grep  -E  -i       --no-filename                                           '[|wbtktddkx][-|w   btkt dkddk x _. ]{5,}|[-o]{8,}'                  "C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\grep---aaa.txt.md"     >"C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\grep-aaa---grep-ddk---.txt.md"
+
+
+
+   #  | sed -E 's/^( *[-] +)[#]{6,}/\1/'  |  sed -E 's/^( *[-] +)(.{0,10}[#]a{5})/\1 ### \2/'
+
+#grep         -R -E   -i       --no-filename   '^ *[-+*#]+ .{0,10}[-+*#]+'        "0111--~1"     | sed -E 's/^( *[-] +)[#]{6,}/\1/'  |  sed -E 's/^( *[-] +)(.{0,10}[#]a{5})/\1 ### \2/'  >"C:\Users\marti\OneDrive\Dokumenty\00-MM\0111--songs--music--lyrics----písně--texty\grep---aaa.txt.md"
+
+
+# file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\0111--songs--music--lyrics----písně--texty\0004   0111 weigh high    20260813.md
+
+
+#filename
+#grep         -R -E   -i       '^ *[-+*#]+ .{0,10}[#][-+*#a]* '        "0111--~1"   | sed -E 's/^/- /'   >"C:\Users\marti\OneDrive\Dokumenty\00-MM\0111--songs--music--lyrics----písně--texty\grep--hhaa---filename.txt.md"
+
+#was commented out already
+#grep         -R -E   -i       '^ *[-+*#]+ .{0,10}[-+*#]+'        "0111--~1"     | sed -E 's/^( *[-] +)[#]{6,}/\1/'  |  sed -E 's/^( *[-] +)(.{0,10}[#]a{5})/\1 ### \2/'  >"C:\Users\marti\OneDrive\Dokumenty\00-MM\0111--songs--music--lyrics----písně--texty\grep--hhaa---filename.txt.md"
+
+
+
+
+
+
+echo sleep 3
+echo sleep 7
+sleep 7 # 3
+#sleep 5
+
+
+#echo read x
+#read x
+

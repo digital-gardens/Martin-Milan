@@ -14143,3 +14143,4 @@ get-process -name msedge | select-object -expandproperty commandline | clip
 mkdir skill-md---okf-bundle---related
 bash
 totalcmd C:\Users\marti\AppData\Local\Microsoft\WindowsApps\Claude_pzs8sxrjxfjjc
+bash
