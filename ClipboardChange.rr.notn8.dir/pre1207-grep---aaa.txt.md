@@ -1,0 +1,1850 @@
+- # quirk.. this  goes first? in grep
+  - - #  //// links for M.M. .. file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\
+  - - #  //// links for M.M. .. file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\
+  - - ###### file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\00044-SCRIPTS\03-GREP-clipb.f5.sh
+- ## 20260929 new era   a.music.cs   a..czech.music
+- #  //// links for M.M. .. file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\
+- ##### - #aaa Bmp 130 1. sloka Dávám sbohem všem břehům proklatejm který v drápech má ďábel sám, bílou přídí šalupa My Grave míří ...
+- #### - ℹ️ #aaaa #zpívám  capo2 Na dlani jednu z tvých řas, do tmy se koukám, hraju si písničky tvý, co jsem ti psal, je skoro půlnoc a z ...
+- ### - ℹ️ #aaaaa *G*, ve 3/4 rytmu: 155 bpm 1. Máš, má ovečko, dávno spát, už píseň ptáků končí Kvůli nám přestal vítr vát, jen můra ...
+- #### Bmp 100 1. Když mě brali za vojáka, stříhali mě dohola, já vypadal jsem jako blbec, jak ti všichni doko la, la, la, ... 
+- # .rrr  .repeatSpace .rrr  💚🎵ℹ️⏰🆘🆕⬆️▶️🟢➡️⚠️❕  🔰🙏❤️🙇 
+- # .rrr  .repeatSpace .rrr  💚🎵ℹ️⏰🆘🆕⬆️▶️🟢➡️⚠️❕  🔰🙏❤️🙇 
+- #   |dK- | rhythm ?  Dům U vycházejícího slunce 4693 x
+- ## Daněk Wabi - Rosa na kolejích 4575 x
+- # Nohavica Jaromír - Dokud se zpívá 3471 x
+- ### [Hana Zagorová - Můj čas - text](https://www.karaoketexty.cz/texty-pisni/zagorova-hana/muj-cas-4217)  
+- ### [Můj čas - 1984 - 3:21](http://zagorovahana.cz/modules.php?name=Reviews&rop=showcontent&id=547)  
+- ### [Petr Kotvald a Stanislav Hložek - Můj čas - text](https://www.karaoketexty.cz/texty-pisni/petr-kotvald-a-stanislav-hlozek/muj-cas-464043)  
+- ### [Hložek Stanislav - Můj čas (zo seriálu Sanitka) \[text a...](https://www.yousongs.cz/pisen/15211-Hlozek-Stanislav-Muj-cas-\(zo-serialu-Sanitka\).aspx?utm_source=&utm_medium=&utm_campaign=)  
+- ### [Hana Zagorová: Můj čas - text piesne, videoklip, mp3](https://hudba.zoznam.sk/hana-zagorova/piesen/muj-cas/)  
+-  ### # ℹ️ #aaaaa yyyy //// písně pomáhají dýchat  
+-  ### # #aaaaaa #yyyyy #rrrrr herec Miroslav Hanuš řekl v rozhovoru .. to nevystavíte popelnici, kdo nezažil, neuvěří  #mmmmmap  
+- # Spirituál Kvintet - Chci sluncem být (až se k nám právo vrátí) #aaaaa
+- #### #aaa Z rozmlácenýho kostela v krabici s kusem mýdla přinesl jsem si anděla, polámali mu křídla, díval se na mě oddaně, já ...  
+- # #aaa *Ami*, 65 bpm 1. Spatřil jsem kometu, oblohou letěla Chtěl jsem jí zazpívat, ona mi zmizela Zmizela  #aaa jako laň u lesa ...  
+- ##### #aaa Na kolejích stála, za uchem květ, vlasy trávou zavázaný, s kytarou na zádech, strun už jen pět, hezký oči uplakaný. ...  
+-  #aaa V zahradě za cihlovou zídkou, popsanou v slavných výročích, sedává na podzim na trávě před besídkou děvčátko s ...  
+- # #aaa Capo I., *G*, 80 bpm 1. Až si zejtra ráno řeknu zase Jednou provždy dost Právem se mi budeš tiše smát Jak omluvit si ...  
+-  #aaa : Víno máš a markytánku, dlouhá noc se pro-hý-ří. Víno máš a chvilku spánku, díky, dí-ky, ver-bí-ři. 1. Dříve než ...  
+-  #aaa Když Sever válčí s Jihem a zem jde do války na polích místo bavlny teď rostou bodláky. Ve stínu u silnice vidím z ...  
+-  #aaa Když máš srdce zjihlé, Když máš potíže, tak dej cihlu k cihle, těsto do díže. Upeč třeba chleba, postav třeba zeď, ...  
+- # #aaa První    Předchozí  1 - 2 - 3 - 4 - 5 - 6  Další    Poslední   
+-  - #aa [Please Please Me](https://www.karaoketexty.cz/texty-pisni/beatles-the/please-please-me-3242) 17 851  
+- ### [Hana Zagorová - Můj čas - text](https://www.karaoketexty.cz/texty-pisni/zagorova-hana/muj-cas-4217)  
+- ### [Můj čas - 1984 - 3:21](http://zagorovahana.cz/modules.php?name=Reviews&rop=showcontent&id=547)  
+- ### [Petr Kotvald a Stanislav Hložek - Můj čas - text](https://www.karaoketexty.cz/texty-pisni/petr-kotvald-a-stanislav-hlozek/muj-cas-464043)  
+- ### [Hložek Stanislav - Můj čas (zo seriálu Sanitka) \[text a...](https://www.yousongs.cz/pisen/15211-Hlozek-Stanislav-Muj-cas-\(zo-serialu-Sanitka\).aspx?utm_source=&utm_medium=&utm_campaign=)  
+- ### [Hana Zagorová: Můj čas - text piesne, videoklip, mp3](https://hudba.zoznam.sk/hana-zagorova/piesen/muj-cas/)  
+- # --------------oči má 
+- # **Otevírací a ordinační dobu si vždy ověřte na webu lékaře nebo po telefonu.**
+-  ### 👵 Domácí zdravotní péče a pečovatelská služba
+-  ### Pohotovost
+-  ## MUDr. Radmila Krausová
+- # aaa 
+- # *C* Flétna: Kolik mám ještě dní, než přijde poslední, jak dlouho budu zpívat a hrát, kolik je na zemi cest, ...
+- # Kolik je smutného když mraky černé jdou lidem nad hlavou smutnou dálavou já slyšel příběh, který velkou pravdu měl ...
+- # *G*, bpm 138 Z kraje týdne málo jsem ti vhod ve středu pak ztrácíš ke 
+- # Šel včera městem m###### už a šel po hlavní třídě, šel včera městem muž a já ho z okna viděl, na flétnu chorál hrál, znělo ...
+- # And I try, oh my god do I try  
+- # stál jsem a hleděl jsem, hleděl jsem nahoru,  
+- ## aaa Enables emoji support for workspaces, allowing users to pick an emoji as the workspace icon. – Mac, Windows, Linux
+- ### Enables the ability to switch between workspaces within a single browser window, without needing to open a new window for each workspace. – Mac, Windows, Linux
+- ## aaa Enable the ability to pin workspaces for quick access. Pinned workspaces will appear in the browser frame and at the top of the menu. – Mac, Windows, Linux
+- ###  Allows Windows to show open Microsoft Edge tabs in OS experiences like Alt + Tab, pinned sites, and more. – Windows
+- ## edge://settings/ai . – Mac, Windows, Linux
+- #### Enables on device AI model to log and save debug messages that can be shown in the internals page. – Mac, Windows, Linux, Android
+- ### Enables Copilot explanations for error messages in the DevTools Console. – Mac, Windows, Linux
+- ### Enables using Copilot in the Microsoft Edge Sidebar to explain HTML elements and CSS styles. – Mac, Windows, Linux
+- #### Enables privacy mitigations for the heavy ad intervention. Disabling this makes the intervention deterministic. Defaults to enabled. – Mac, Windows, Linux, Android
+- ### Enables the Web Machine Learning Neural Network (WebNN) API. Spec at https://www.w3.org/TR/webnn/ – Mac, Windows, Linux, Android
+- ##### Enables the three-party verifier/holder/issuer identity model. – Mac, Windows, Linux, Android
+- #### Enables opening links from the browser in an installed PWA. Currently under reimplementation. – Mac, Windows, Linux
+- ### Enables the protocol monitor panel, which displays the DevTools Protocol (CDP) traffic between DevTools and the browser. – Mac, Windows, Linux, Android
+- ## Security
+- ## Simplicity
+- ## Speed
+- ## Sustainability
+- ## Option 1
+- ## Option 2
+- ## Upgrade your PCs and Macs to ChromeOS Flex
+- ## ChromeOS Flex Help
+- - - - # gh\_martin12333
+- ### [Hana Zagorová - Můj čas - text](https://www.karaoketexty.cz/texty-pisni/zagorova-hana/muj-cas-4217)
+- ### [Můj čas - 1984 - 3:21](http://zagorovahana.cz/modules.php?name=Reviews&rop=showcontent&id=547)
+- ### [Petr Kotvald a Stanislav Hložek - Můj čas - text](https://www.karaoketexty.cz/texty-pisni/petr-kotvald-a-stanislav-hlozek/muj-cas-464043)
+- ### [Hložek Stanislav - Můj čas (zo seriálu Sanitka) \[text a...](https://www.yousongs.cz/pisen/15211-Hlozek-Stanislav-Muj-cas-\(zo-serialu-Sanitka\).aspx?utm_source=&utm_medium=&utm_campaign=)
+- ### [Hana Zagorová: Můj čas - text piesne, videoklip, mp3](https://hudba.zoznam.sk/hana-zagorova/piesen/muj-cas/)
+- ### [Hana Zagorová - Můj čas - text](https://www.karaoketexty.cz/texty-pisni/zagorova-hana/muj-cas-4217)
+- ### [Můj čas - 1984 - 3:21](http://zagorovahana.cz/modules.php?name=Reviews&rop=showcontent&id=547)
+- ### [Petr Kotvald a Stanislav Hložek - Můj čas - text](https://www.karaoketexty.cz/texty-pisni/petr-kotvald-a-stanislav-hlozek/muj-cas-464043)
+- ### [Hložek Stanislav - Můj čas (zo seriálu Sanitka) \[text a...](https://www.yousongs.cz/pisen/15211-Hlozek-Stanislav-Muj-cas-\(zo-serialu-Sanitka\).aspx?utm_source=&utm_medium=&utm_campaign=)
+- ### [Hana Zagorová: Můj čas - text piesne, videoklip, mp3](https://hudba.zoznam.sk/hana-zagorova/piesen/muj-cas/)
+- #    𝄆 repeatSpace 𝄇
+- #    ||: repeatSpace :||
+- # // ℹ️ℹ️🆘⚠️ User really should TURN OFF .rrr.AUTO-CLICK .rrr IN RSIGUARD 20261017
+- # // ℹ️ℹ️⚠️ IF .rrr OSU RUNS, OTHER APPS ARE SLOWED DOWN on my computer  
+- # // ℹ️ℹ️🆘⚠️ User really should TURN OFF .rrr .AUTO-CLICK .rrr IN RSIGUARD 20261017
+- # // ℹ️ℹ️⚠️ IF .rrr OSU RUNS, OTHER APPS ARE SLOWED DOWN on my computer  
+- ###### this is linked from  
+- #  //// links for M.M. .. file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\
+- ###### file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\15-notgrep--hand.selected-aaa.txt.md
+- # on splitting the clipboard log into the old and new parts
+- ###### CLOSE OSU 
+  - - ###### CLOSE OSU 
+  - - # #bug BOM is  why is this line not grepped
+- ###### this is linked from  
+- #  //// links for M.M. .. file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\
+- # on splitting the clipboard log into th
+  - - ## autohotkey VERSION2.. #aa reloaded  ----------------  
+- # file:///C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\2026-10-04.clipboard_log.rr.n8.txt.md
+  - - #  meta .how to .remember.. 20261002 .Log? .Ded? a .bicategory of .logics?  of institutions? .2-.rig of logics???
+  -   -   - - ## krámek pod věží,
+  -   - - ###### // firstly, I am trying to understand some sentences from the Wikipedia article  ... 
+  -   - - #   - Patterson, 2017: Knowledge representation in .bicategories of relations (arxiv)
+  -   - - ###### bug testlaifrtest 
+  - - # 08-2034-SMYSL.rr  successor to 260101
+  - - ## Y-2034 
+  - - ## 08-PLAN-2034 
+  - - ###### .rrr .repeatSpace 
+  - - ###### papirova pamětová pomůcka
+  - - ###### but 0455 03 anti fragile Dr Praško naučit se zdravě riskovat 
+  -   - # Anti-Akrasia Technique: Structured Procrastination
+  - - #   - V dobrém vzpomínám   na věrného 
+  -   - ###### - November 6, 2013
+  - - # Domnívám se, ¾e vítìzství Neklasických logik je tøeba pøipisovat zejména do jmu, ¾e se jedná o nìcovýjimeèného, neobvyklého a zvlá¹tního. Zatímco geometrii øe¹itelé dobøe zna jí ze støední ¹koly a vidí v níþp ouzeÿ suchopárnou matematiku (aè tøeba velmi krásnou a elegantní), název þneklasické lo
+  -   - # - https://www.madinamerica.com/2025/04/akathisia-after-a-five-year-taper-chained-to-an-antidepressant-forever/ 
+  - - # Family Notebook 
+  -   - ###### - 1101m [ ^] sync-ikona  
+  - - ###### pokus-mb Milan.repeatSpace ... ale https://www.onenote.com/stickynotes?isEdgeHub=true je jiny  
+  -   - ###### - MAIL URL ms-outlook: FUNGUJE V CHROME  
+  -   - ######  - Todo? Office Lens 
+  - - ###### jb vstudio se me zeptal, zda reload
+  - - ###### vsc vidi
+  -   - ###### - file:///C:\Users\marti\OneDrive\Shortcuts\Visual Studio 2008\Projects\011-POMOC-repeatSpace-bez-solutio\04-Milan-TextFile12.txt 
+  -   - ###### - YouTube Music přidat.. písnička česká 
+  - - ###### .repeatSpace.písně.txt.písní   - - ###### .repeatSpace.písně.txt.písní 
+  - - ###### **Microsoft Loop** slash-commands myUntitled
+  -   - # - 7 slides clippi Workspace 80
+  - - # "C:\Users\marti\OneDrive\Dokumenty\Summaries-of-Clippings\input"
+  - - # math and computer notation (x R y) 
+  - - ## autohotkey VERSION2.. #aa reloaded  ----------------  
+  -   - # .ddb.ddr  ttdttg .repeat.lyrics.Space , namesystem 
+  -   - ###### - Queen – We Will Rock You - B B K – B B K –
+  -   - ###### - (This is a waltz, so you count in threes).   - B - t - t - B - t - t -
+  -   - ###### - The White Stripes – Seven Nation Army   - B - B - B - B -
+  - - ######   - Hodnocení e-mailu zubaři - Google Gemini
+  -   - # Alergen č. 7 (Mléko – laktóza) musí být podle zákona vždy vyznačen u konkrétního jídla na tabuli nebo v tištěném lístku v bistru.
+  -   - ###### - Computer scientists have since demonstrated that many programming design patterns are just ad-hoc, informal implementations of Category Theory concepts
+  -   - # top of wiki Topic Classifications
+- #  //// links for M.M. .. file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\
+- #  meta .how to .remember.. 20261002 .Log? .Ded? a .bicategory of .logics?  of institutions? .2-.rig of logics???
+  - - ###### please try to extract some entities?
+  -   - # hh pre upd clau
+  -   - # Claude Cowork and chat are now one Claude | Claude by Anthropic
+  - - ###### icon General reference
+- #  //// links for M.M. .. file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\
+- #  meta .how to .remember.. 20261002 .Log? .Ded? a .bicategory of .logics?  of institutions? .2-.rig of logics???
+  - - ###### icon Technology and applied sciences
+  -  - ###### Main topic classifications (34 C)
+- #  //// links for M.M. .. file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\
+- #  meta .how to .remember.. 20261002 .Log? .Ded? a .bicategory of .logics?  of institutions? .2-.rig of logics???
+- #  //// links for M.M. .. file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\
+- #  meta .how to .remember.. 20261002 .Log? .Ded? a .bicategory of .logics?  of institutions? .2-.rig of logics???
+  -  - ###### Health (36 C, 30 P)
+  -  - ###### Information (29 C, 41 P)
+  -  - ###### Knowledge (14 C, 54 P)
+  -   - ###### - Psychiatric survivors movement
+  -   - # - Each beatboxer can produce a very large number of unique sounds, but there are three distinct linguistic categories of sound within beatboxing. Ejectives are the strong puffs of air from the voice box that give intensity to percussive sounds. The "p", "t", and "k" sounds can all be made into
+  - - ######   - Ale k věci.Sobota večer cca 18hod, šturmuju na zakázce - v pondělí odevzdávám - pro neznalé: normální malej živnostník v zámečnictví.A jak na potvoru jsem chyt žhavou šponu pod brejlema do oka.V 8 už jsem neviděl a začal hledat pomoc. Telefon na nejbližší oční
+  -   - ###### - C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\notgrep--hand.selected-aaa.txt.md
+  -   - ###### - file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\notgrep--hand.selected-aaa.txt.md
+  -   - # Right to Disconnect .moral.right Beginner Beatboxing
+  - - ###### title: "Právo na odpočinek a volný čas – Wikipedie"
+  - - ###### title: "Why Is Rest an Ethical Responsibility? 🌙"
+  - - ###### title: "Join the online pen tapping community. Read pen tapping forums, and watch pen tapping videos for ideas. Make yourself familiar with the sound of pen tapping, and try to copy beat patterns that you like. Search YouTube for \"pen tap\" or \"pen beats\". You'll encounter a number of pe
+  -   - ###### - Clippings\pravo na unavu.md
+  - - # # jak si vytvořit osobní informační systém v papírové podobě ... 
+  - - ###### který z předmětů na gymnáziu je nejblíže k tomu, aby se člověk naučil si vytvořit osobní informační systém v papírové podobě?
+  -   - ###### - PKM (Personal Knowledge Management): Specifically focuses on how you take notes, store ideas, and link thoughts together (e.g., using the Zettelkasten method or Commonplace Books).
+  -   - ###### - John Locke byl jednou z nejvýznamnějších osobností v oblasti poznámek a indexování. Jeho názor, že paměť je křehká, ho přinutil vidět v systému commonplace způsob, jak problém s pamětí řešit.[1] Jeho metoda byla vlivná díky její flexibilitě a účinnému stylu organizace.
+  -   - ###### - Spočívala v tom, že všechny nadpisy použité v deníku byly vypsány na úplném začátku a seřazeny podle počátečních souhlásek a samohlásek.[7] Byly také opatřeny čísly stránek, na kterých se jednotlivá témata nacházela.[7] Tím bylo zamezeno plýtvání stránkami, když byla témata příliš krátk
+  -   - # - Druhá rovina nesouvisí s programováním, ale spíš s tím, čemu učitelé říkají informatické myšlení. Je to schopnost pracovat s problémem a umět se na něj podívat nějakým kreativním způsobem. Neztratit hlavu před problémem, před kterým třeba stojím poprvé a vůbec nevím, jak dotyčná věc funguje,
+- #  //// links for M.M. .. file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\
+- #  meta .how to .remember.. 20261002 .Log? .Ded? a .bicategory of .logics?  of institutions? .2-.rig of logics???
+  - - ###### title: ",,Informatické myšlení nesouvisí jen s počítači, ale s přístupem k životu a řešením problémů.\" (2.část)"
+  -   - ###### - V nejširším slova smyslu to znamená myslet jako informatik. Umět najít problém, dobře ho analyzovat, najít různé způsoby řešení a vybrat z nich ten nejlepší nebo nejúčinnější pro danou situaci. Následně umět zrealizovat vybrané řešení. Tedy celá tato škála. Postupům řešení, které použív
+  -   - ###### - http://192.168.1.1/
+  - - ######   - http://10.0.0.138/ (Block Set 1)
+  -   - # http://www.asusrouter.com/Main_Login.asp
+  -   - - #### Hop trop - Tři kříže 15142 x
+  - - # osu, the windows game client app, problems
+  -   - ###### - It can also happen if Windows Firewall is blocking the game from the internet. ??
+  -   - ###### - S|----o-------o---|----o-------o---|----o-------o---|   - Back In The Ussr Drums  - Song uses 4/4 and 2/4
+  -   - ###### - https://vkamolov.github.io/obsidian-drum-notation/ - SD | ----o-------o---
+  - - # ahk error .. reload button in the error message box 
+  - - ## autohotkey VERSION2.. #aa reloaded  ----------------  
+  -   - # Shortcut key reference
+  - - ###### Binary file 0111--~1/Peter Lambert - osu! tutorial (peppy) [Gameplay basics]/obsidian-drum-notation-codex-reliable-practice.zip matches
+  - - ###### - **Strawberry Fields Forever** (mapper: vito\_palmito, Graveyard)
+- ###### *********************************   COPIED BACK FROM OTHERNUMVERWW.clipboard_log.rr.n8.txt.md   *******[ btkt dkddk  ]{4,7}[^ btkt dkddk  ]**************************
+  - # .ddb.ddr  ttdttg .repeat.lyrics.Space , namesystem 
+  - ###### - • T (nebo ti/ta) – Hi-hat (činel) nebo lehký úder paličky.
+  - ###### - • G (nebo ka/ke) – Rytmický buben (virbl / snare drum) nebo okraj bubnu (rimshot), případně hlubší přechodový buben (tom).
+  - ###### - • D (nebo du/don) – Basový buben (kopák / bass drum), který udává hluboký důraz.
+  - ###### - • G (nebo ka/ke) – Rytmický buben (virbl / snare drum) nebo okraj bubnu (rimshot), případně hlubší přechodový buben (tom).
+  - ###### - While the most common standard is B-t-K-t (B for kick, t for hi-hat, K for snare), custom strings using D (for an unvoiced tongue kick or 'du' bass) and G (for a throat bass or a 'ga' click/snare) are widely shared on platforms like the
+  - ###### - • Khafif Rhythms Archive: Websites like Jas's Middle Eastern Rhythms document hundreds of traditional patterns using string notations (such as D-D-T-T-D-T). In some variations of this notation, G is used to represent a Grab or a muted slap.
+  - ###### - • Tek (T): The high-pitched slap on the rim. // tttttttt
+  - ###### - • Dum (D): The deep bass stroke in the center of the drum. // dddddddd
+  - ###### - (551) Rhythm Syllables Kodaly, Ta Ti Ti Explained! - YouTube
+- ###### | B - t - | K - t - | B - t - | K - t - |
+- ###### | B - t - | K - - - | B - B - | K - t - |
+- # Gemini ...  beatbox patterns for very well known songs?
+  - ###### - Queen – We Will Rock You - B B K – B B K –    unicode b b k -    
+  - ###### - (This is a waltz, so you count in threes).   - B - t - t - B - t - t -
+  - ###### - The White Stripes – Seven Nation Army   - B - B - B - B -
+  - ###### - If you want to practice your waltz timing, try beatboxing along to "Norwegian Wood" by The Beatles.
+  - ###### - Yellow Submarine  - B - t - B - K - ???
+  - ###### - Lucy in the Sky with Diamonds   - B - t - t - B - t - t - ?
+  - ######  - Let It Be    - B - t - K - t - ???
+  - ###### - Penny Lane   - B - K - B - K -???
+  - ###### - Twist and Shout   - B - t t K - t t???
+  - ###### - In My Life nnno  ... is nneither   B - t - K - t -  nnor   - B B t - K - t - ... it is closer to K-t-K-t-K-t----- 
+  - ###### - Dancing Queen   - B - t - K - t t ???
+  - ###### - Waterloo   - B - t t K - t t ???
+  - ###### - Take A Chance On Me  ??  - B - B - B - B -   - (This is called playing "four on the floor").
+  - ###### - Mamma Mia   - B - t - K - t - ??
+- ######   - Hodnocení e-mailu zubaři - Google Gemini
+  - # seznam alergenů domestique.cz - Hledat Googlem
+  - # Alergen č. 7 (Mléko – laktóza) musí být podle zákona vždy vyznačen u konkrétního jídla na tabuli nebo v tištěném lístku v bistru.
+  -   - # Alergen č. 7 (Mléko – laktóza) musí být podle zákona vždy vyznačen u konkrétního jídla na tabuli nebo v tištěném lístku v bistru.
+  -   - ###### - They explicitly wanted the math to read like a natural language sentence.
+- ###### --- 
+- ###### wikis 
+  - # could it have anything in common with category theory
+- ######   - Category Theory: It is often called the "mathematics of relationships". It states that you cannot understand an object by looking inside it; you understand it by looking at its morphisms (arrows)—how it connects, maps, or transforms into other objects.
+  - ###### - Computer scientists have since demonstrated that many programming design patterns are just ad-hoc, informal implementations of Category Theory concepts
+- ###### meta meta #
+  - ###### - In logic, the logical form of a statement is a precisely specified semantic version of that statement in a formal system. Informally, the logical form attempts to formalize a possibly ambiguous statement into a statement with a precise, unambiguous logical interpretation with respect to a formal sys
+  - ###### - For example, everyone loves someone.
+- ###### source: "https://en.wikipedia.org/wiki/Logic_translation"
+- ###### title: "mass–energy equivalence"
+  - # top of wiki Topic Classifications
+  - # who uses markdown to represent a knowledge graph
+  - ###### - The second is an entity graph. A note titled 'Marie Curie' containing the sentence 'Marie discovered polonium with her husband Pierre at the University of Paris' is, structurally, one node and zero edges in a page-link graph. As an entity graph it is four typed nodes (Marie Curie as Person, Pierre C
+  - ###### - The core insight: your text editor already has a protocol for structured document access. The Language Server Protocol gives you completions, go-to-definition, references, and code actions. IWE implements LSP for Markdown knowledge bases.
+  - ###### - Inclusion links: structure without folders 
+  - ###### - When a link appears on its own line, it defines structure: “Photography” becomes the parent of the linked documents. Unlike folder hierarchies, a document can have multiple parents:
+  - ###### - Inclusion links: Multiple parents, explicit ordering, .annotations alongside links.
+  -   - # Alergen č. 7 (Mléko – laktóza) musí být podle zákona vždy vyznačen u konkrétního jídla na tabuli nebo v tištěném lístku v bistru.
+  - - ######   - Category Theory: It is often called the "mathematics of relationships". It states that you cannot understand an object by looking inside it; you understand it by looking at its morphisms (arrows)—how it connects, maps, or transforms into other objects.
+  -   - ###### - Computer scientists have since demonstrated that many programming design patterns are just ad-hoc, informal implementations of Category Theory concepts
+- # ? can you extract a knowledge graph from this text:
+  -   -   - # Alergen č. 7 (Mléko – laktóza) musí být podle zákona vždy vyznačen u konkrétního jídla na tabuli nebo v tištěném lístku v bistru.
+  - ###### - [Alergen č. 7] — is defined as —> [Mléko / laktóza]
+  -   - ###### - Computer scientists have since demonstrated that many programming design patterns are just ad-hoc, informal implementations of Category Theory concepts
+  -   - - ######   - Category Theory: It is often called the "mathematics of relationships". It states that you cannot understand an object by looking inside it; you understand it by looking at its morphisms (arrows)—how it connects, maps, or transforms into other objects.
+  -   - - ######   - Category Theory: It is often called the "mathematics of relationships". It states that you cannot understand an object by looking inside it; you understand it by looking at its morphisms (arrows)—how it connects, ma
+  - ###### O[Object] -- is understood via --> M[Morphisms]
+    -   -   - ###### - Computer scientists have since demonstrated that many programming design patterns are just ad-hoc, informal implementations of Category Theory concepts
+  -   - ###### - Computer scientists have since demonstrated that many programming design patterns are just ad-hoc, informal implementations of Category Theory concepts
+  - ###### - .repeatSpace\
+- ###### please try to extract some entities?
+  - # hh pre upd clau
+  - # Claude Cowork and chat are now one Claude | Claude by Anthropic
+  - # Photography
+- ###### title: "Markdown knowledge graph for humans and agents"
+  - # - Example conceptual diagram
+  - # - Knowledge graph
+- # icon General reference
+- ###### icon Culture and the arts
+ - ###### icon  Health and fitness
+- ###### icon Human activities
+- ###### icon Mathematics and logic
+ - ###### icon  People and self
+- ###### icon Society and social sciences
+- ###### icon Technology and applied sciences
+ - # Main topic classifications (34 C)
+- ######  Academic disciplines (17 C, 58 P)
+ - ###### Health (36 C, 30 P)
+ - ###### Information (29 C, 41 P)
+ - ###### Knowledge (14 C, 54 P)
+ - ###### Language (33 C, 58 P)
+ - ###### Mathematics (26 C, 7 P)
+ - ###### Technology (43 C, 43 P)
+  - ###### - Transhumanism – international intellectual and cultural movement that affirms the possibility and desirability of fundamentally transforming the human condition by developing and making widely available technologies to eliminate aging and to greatly enhance human intellectual, physical, and psycholo
+  - ###### - Psychiatric survivors movement
+  - # - Each beatboxer can produce a very large number of unique sounds, but there are three distinct linguistic categories of sound within beatboxing. Ejectives are the strong puffs of air from the voice box that give intensity to percussive sounds. The "p", "t", and "k" sounds can all be made into ejectiv
+  - ###### - Nebyly nalezeny žádné výsledky pro "b - k - b b k -" beatbox.
+  - # "b - k - b b k -" beatbox
+- ###### There is no official beatboxing alphabet but this  - d or dm- toms    dddddd
+  - # file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\notgrep--hand.selected-aaa.txt.md
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+- ######   - Ale k věci.Sobota večer cca 18hod, šturmuju na zakázce - v pondělí odevzdávám - pro neznalé: normální malej živnostník v zámečnictví.A jak na potvoru jsem chyt žhavou šponu pod brejlema do oka.V 8 už jsem neviděl a začal hledat pomoc. Telefon na nejbližší oční
+  - ###### - file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\notgrep--hand.selected-aaa.txt.md
+  - ###### - Important: On Pixel phone, some of these steps work only on Android 11 and up. Learn how to check your Android version.
+- ######   - 𝄆 B - t - K - t - B B t - K - t - 𝄇
+- ######   - Understand that there are many sounds to master. To get started, you should master the three basic sounds of beatboxing: the basic kick drum {b}, the hi-hat {t}, and the K snare drum {K}. Practice combining the sounds into an 8-beat rhythm like this: { b t k t / b t k t } or { b t k t / b b k t }. M
+- ######   - S |----|K---|----|K---||----|K---|----|K---|
+   - ###### H |--T-|--T-|--T-|--T-||----|----|----|----|
+    - ###### B |B---|----|B---|----||B---|----|B---|----|
+     - ###### V |----|----|----|----||--W-|--W-|--W-|--W-| W = Vocalized "What?"
+  - # oh really??? - When it says D, do a quick double bass kick. ??? why not Dum
+  -   - # "b - k - b b k -" beatbox
+  - # "d - k - d d k -" beatbox
+  - ###### - In addwition to singing words, some a cappella singers also emulate instrumentation by reproducing instrumental sounds with their vocal cords and mouth, often pitched using specialised pitch pipes. One of the earliest 20th century practitioners of this method were The Mills Brothers.[101] More recent
+  - ###### - A cappella groups such as Five o-clock Shadow, The House Jacks, Rockapella, Overboard, SoVoSo, -   Transit and Naturally 7 are well known for further advancing the art and its popularity.
+  - # .moral.right
+  - ###### - Po skončení v práci máte morální právo na odpočinek, regeneraci a volný čas, což vyvažuje váš výdej energie a podporuje psychickou i fyzickou pohodu.
+  - # Right to Disconnect .moral.right Beginner Beatboxing
+  - # Right to Disconnect  Beginner Beatboxing .moral.right
+  - # Right to Disconnect  Beatboxing .moral.right
+  - ###### - • Burnout Prevention: Clear boundaries between professional and personal life allow the brain to fully recharge.
+  - #  Beatboxing  pravo na unavu Right to Disconnect.moral.right
+- ###### title: "Right to rest and leisure"
+- ###### title: "Právo na odpočinek a volný čas – Wikipedie"
+- ###### title: "Why Is Rest an Ethical Responsibility? 🌙"
+- # title: "Join the online pen tapping community. Read pen tapping forums, and watch pen tapping videos for ideas. Make yourself familiar with the sound of pen tapping, and try to copy beat patterns that you like. Search YouTube for \"pen tap\" or \"pen beats\". You'll encounter a number of people
+  - ###### - Clippings\pravo na unavu.md
+- ###### a..právo.na.únavu   4    .rrr
+- ######   - a vůbec nikdo už mu neupírá právo na únavu.“
+  - # Non-lexical vocables in music - Wikipedia
+- # # jak si vytvořit osobní informační systém v papírové podobě ... 
+- ###### který z předmětů na gymnáziu je nejblíže k tomu, aby se člověk naučil si vytvořit osobní informační systém v papírové podobě?
+  - ###### - ###### - Na gymnáziu má k tomuto tématu nejblíže předmět Informatika (případně v moderní verzi .Informatické myšlení), konkrétně jeho tematické celky zaměřené na informační systémy, správu dat a modelování reality.
+  - ###### - • Základy společenských věd (ZSV) / Psychologie: Pokud se v rámci ZSV dostanete k tématům jako psychologie učení, kognitivní věda nebo time-management, získáte představu o tom, jak funguje lidská paměť, pozornost a jak předcházet zahlcení.
+  - ###### - • Český jazyk a literatura (Sloh): Učí vás práci s textem, výpisky, konspekty a strukturování myšlenek, což přímo využijete při psaní poznámek (např. metoda Cornell nebo Zettelkasten).
+  - ###### - • Struktura dat: Učíte se, jak informace rozdělit do tabulek, kategorií a jak mezi nimi vytvářet vazby. V papírovém světě je to princip, jak propojit roční přehled, měsíční plán, denní záznamy a tematické poznámky.
+  - ###### - Analog Productivity / Paper-Based Systems: The community term for choosing paper over digital tools.
+  - ###### - PKM (Personal Knowledge Management): Specifically focuses on how you take notes, store ideas, and link thoughts together (e.g., using the Zettelkasten method or Commonplace Books).
+  - ###### - Termín "commonplace" se vztahuje k historii lidské každodennosti a znamená nestrukturované zapisování individuálně zajímavých nebo důležitých informací do formy osobních deníků. V takto komponovaných knihách se objevují různé recepty, básně, dopisy, přání a nebo modlitby. Tento termín se také vztahu
+  - ###### - John Locke byl jednou z nejvýznamnějších osobností v oblasti poznámek a indexování. Jeho názor, že paměť je křehká, ho přinutil vidět v systému commonplace způsob, jak problém s pamětí řešit.[1] Jeho metoda byla vlivná díky její flexibilitě a účinnému stylu organizace.
+  - ###### - Spočívala v tom, že všechny nadpisy použité v deníku byly vypsány na úplném začátku a seřazeny podle počátečních souhlásek a samohlásek.[7] Byly také opatřeny čísly stránek, na kterých se jednotlivá témata nacházela.[7] Tím bylo zamezeno plýtvání stránkami, když byla témata příliš krátká, a nedostat
+  - # - Druhá rovina nesouvisí s programováním, ale spíš s tím, čemu učitelé říkají informatické myšlení. Je to schopnost pracovat s problémem a umět se na něj podívat nějakým kreativním způsobem. Neztratit hlavu před problémem, před kterým třeba stojím poprvé a vůbec nevím, jak dotyčná věc funguje, nebo př
+- ###### title: ",,Informatické myšlení nesouvisí jen s počítači, ale s přístupem k životu a řešením problémů.\" (2.část)"
+- ###### !--
+  - ###### - David Ondřich, vystudovaný astrofyzik, jehož prací i radostí je programování. Vede na základní škole v Srbsku u Karlštejna programovací kroužek pro děti, o který je velký zájem. Nejraději k výuce programování u dětí používá obyčejnou tužku a papír. Organizuje společně s Hankou Šandovou v březnu již 
+  - ###### - Jedna z mých nejoblíbenějších pomůcek je v poslední době právě tužka a papír nebo fixa a tabule. Už ve druhé třídě jsou děti dost chytré a mají dost zkušeností, abychom si mohli ukazovat třeba reprezentaci čísel. Jak funguje sčítání, odčítání, násobení a jakým způsobem s čísly pracuje počítač. Občas
+  - ###### - V nejširším slova smyslu to znamená myslet jako informatik. Umět najít problém, dobře ho analyzovat, najít různé způsoby řešení a vybrat z nich ten nejlepší nebo nejúčinnější pro danou situaci. Následně umět zrealizovat vybrané řešení. Tedy celá tato škála. Postupům řešení, které používáte, se říká 
+  - ###### - Právě. Většina úloh je vymyšlená tak, že to co účastníci odevzdávají, není jen program, ale mnohem důležitější je povídání o něm. Umět popsat, jakým způsobem jsem úlohu vyřešil a přesvědčit - ###### čtenáře, že to funguje. To často není samozřejmost. Takže součástí je i uvažování o tom řešení a rozmýšlení, p
+  - ###### - http://192.168.1.1/
+- ######   - http://10.0.0.138/ (Block Set 1)
+  - # http://www.asusrouter.com/Main_Login.asp
+- ###### ahk_exe GetHelp.exe
+  - ###### - Její archiv obsahuje více než tisíc úloh, které sestavovali odborníci z mnoha zemí; ty byly odladěny v mezinárodním recenzním procesu, vybrány pro české školy a poté otestovány na desetitisících žáků, soutěžících v národních kolech soutěže.
+  - # Orientace ve schématu, v grafu (+řešení) | Wakelet
+  - # Orientace ve schématu, v grafu (+řešení) | Wakelet
+  - ###### - Řešení krizí: Rozbor nečekané překážky na menší kroky namísto paniky z celkového problému. 
+  - ###### - Podpora čtenářské samostatnosti (Mentor)
+  - ###### - person[hasSon=>man].
+  - - #### Hop trop - Tři kříže 15142 x
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+- ######   - a..knowledge-graph 4 a
+  - ###### - "d - k - d d k -" drum
+  - # - http://repeater.asus.com/index.asp
+  - ###### - RP-N12 Wireless-N300 Range Extender - Quick Internet Setup
+  - # nnn Note: The client list automatically scans clients connected to the network subnet. Some routers and switchs may consider the scanning as suspicious activity and cause the RP-N12 to disconnect. Consider disabling client list if you are experiencing this disconnections.
+  - ###### - http://repeater.asus.com/index.asp
+  -   - ###### - http://repeater.asus.com/index.asp
+  - ###### - "d - k - ddk "
+  - ###### - osu drum pattern
+  - ###### - Velké notes (Big notes): Větší kroužky, kde zmáčknete obě odpovídající klávesy najednou pro více bodů.
+  - ###### - • Kat (Modrá): Úder na okraj bubnu (z a v na standardní klávesnici).
+  - ###### - • Don (Červená): Úder do středu bubnu (x a c na standardní klávesnici).
+  - ###### - • 1/2 rytmy: Standardní střídání nebo jednoduché sekvence (např. don-don-kat-kat), které odpovídají běžnému rytmu bicích.
+  - ###### - • Don (Červená): Úder do středu bubnu (x a c na standardní klávesnici). nnn   d f ?  f g ? j k ?
+  - ###### - • Kat (Modrá): Úder na okraj bubnu (z a v na standardní klávesnici).
+  - ###### - • 1/2 rytmy: Standardní střídání nebo jednoduché sekvence (např. don-don-kat-kat), které odpovídají běžnému rytmu bicích.
+  - ###### - Antivirus False Positives: Some antivirus programs (like Windows Defender, Norton, or Malwarebytes) occasionally flag the game client or its installer as a Trojan or spyware. These alerts are almost always false positives.
+  - ###### - Community Trust: According to security checkers like Scamadviser, the domain has a high trust score and a massive, legitimate player base. 
+  - ###### - Beatmaps and Songs: Maps downloaded directly from the official website are checked and safe. Be cautious if you download custom beatmaps from unverified third-party file-sharing links.
+  - ###### - "don kat don don kat"
+  -   - # - Note: The client list automatically scans clients connected to the network subnet. Some routers and switchs may consider the scanning as suspicious activity and cause the RP-N12 to disconnect. Consider disabling client list if you are experiencing this disconnections.
+- ###### title: "osu beatles - Hledat Googlem"
+- ###### source: "https://osu.ppy.sh/wiki/en/Music_theory"
+  - ###### - The downbeat is the impulse that occurs at the beginning of a bar in measured music. Its name is derived from the downward stroke of the director or conductor's baton on the first beat of each measure. It frequently carries the strongest accent of the rhythmic cycle.
+- ######   - The official and proper way to pronounce it is "ossss," not "oh-sue." There are several interviews where peppy/Dean Herbert (the game creator) pronounced it as "ossss."
+  - ###### - Kukuřičná krupice (84 %), kukuřičná vláknina (13,7 %), jedlá sůl s jódem (jedlá sůl, jodičnan draselný), kmín. Může obsahovat stopy obilovin obsahujících lepek, mléka a výrobků z něj, sóji, arašídů a lískových ořechů
+  - ###### - Lehká křupavá svačinka bohatá na vlákninu, pukáno v extra virgin olivovém oleji, se špetkou soli pro lahodnou chuť. 
+  - # - https://github.com/ppy/osu/                     releases   #release-2026.921.0-lazer  - ###### RESTORE POINT
+- ###### it  auto downloaded the newest version    
+  - # youtube stats for nerds  as a network diagnostic test 
+  - ###### - • If dropped frames spike without the buffer health dropping, the issue is local hardware/GPU bottleneck (e.g., weak CPU, browser acceleration disabled, or background efficiency modes limiting your browser).
+  - ###### - If dropped frames coincide with a dying buffer, the issue is network throughput.
+  - ###### - Diagnostic use: Older hardware may struggle to hardware-decode modern codecs like AV1, causing high CPU usage and stuttering, whereas modern codecs deliver better quality at lower bitrates.
+- ######   - account settings‬ · dashboard‬ | ‭osu!‬
+- # osu, the windows game client app, problems
+- # osu, the windows game client app, problems
+- # osu, the windows game client app, problems
+  - ###### - In a web browser, go to osu.ppy.sh/beatmapsets/3756 (“Peter Lambert – osu! tutorial”).
+  - # - It can also happen if Windows Firewall is blocking the game from the internet. ??
+- # rhythm "10101010" 
+  - ###### - The 4-on-the-Floor Pulse: On a standard 8-step grid spanning one measure of 4/4 time, each 1 lands exactly on the main downbeats (1, 2, 3, 4). This creates a steady, metronome-like foundation.
+- ###### music rhythm "10201020" 
+  - - ###### music rhythm "10201020" 
+  - - ###### music rhythm "10201120"
+- ###### Beat	1	and	2	and	3	and	4	and
+- ###### Instrument	🥁 Kick		💥 Snare		🥁 Kick	🥁 Kick	💥 Snare
+  - ###### - • Rock & Pop Staples: This is one of the most common drum variations in acoustic drumming. You hear it in classic rock tracks (like Queen's "We Will Rock You" feel) and modern pop music.
+  - ###### - Drum grid (Electronic Music Wiki)
+  - ###### - rhythm game taiko
+  - ###### - Žlutý pruh (Drumroll): Hráč musí do bubnu bušit co nejrychleji jakýmikoliv údery (libovolné střídání 🔴 a 🔵), aby nahrál extra body.
+  - ###### - Balónek (Balloon note): Na obrazovce se objeví číslo a hráč musí stisknout 🔴 (Don) přesně tolikrát, dokud balónek nepraskne.
+  - ###### - Zajímá vás, jak si vyzkoušet Taiko simulátor přímo v prohlížeči nebo přes komunitní modifikace jako osu!taiko?
+  - ###### - osu!taiko is my favorite rhythm game. At some point I was about to enter the top 100, but had to slow down due to health problems across the entire body. Nonetheless, I have a fairly deep understanding of the game. In this article, I'd like to introduce the possible challenges in judging difficulty 
+- ######   - The phrasing of the Rolling Stones' song "Satisfaction" is a good example of syncopation.[6] It is derived here from its theoretic unsyncopated form, a repeated trochee (¯ ˘ ¯ ˘). A backbeat transformation is applied to "I" and "can't", and then a before-the-beat transformation is applied to "can't"
+  - ###### - Kritérium kvality: Do této verze byly vybrány pouze skladby v režimu Ranked s obtížností Insane, které mají alespoň 200 oblíbených položek (favorites) a obsahují komplexnější časové body (timing points) vzdálené od sebe minimálně 5 sekund, což zaručuje vysokou přesnost lidských anotací.
+  - ###### - S|----o-------o---|----o-------o---|----o-------o---|   - Back In The Ussr Drums  - Song uses 4/4 and 2/4
+  - ###### - https://vkamolov.github.io/obsidian-drum-notation/ - SD | ----o-------o---
+  - ###### - BD | o-------o-o-----
+- ###### I would like to see the tablature
+- ###### I would like to see the tablature
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+- # ahk error .. reload button in the error message box 
+  - # haRD-day
+  - - ###### osu   rhythm
+  - # Shortcut key reference
+  - ###### - | `F10` | Toggle   /enablement? of/    all mouse buttons (except for the mouse wheel, which is always enabled). |
+  - ###### - | `Shift` + `F1` | Open [osu!status](https://twitter.com/osustatus) on your web browser. (Only when a connection error appears.) |
+  - ## Song select
+  - ###### - | `Ctrl` + `F4` or `Ctrl` + `-` | Decrease the osu!mania scroll speed (while in osu!mania mode). |
+  - ###### - **Note:** Target practice (osu!), 1K and 2K (osu!mania), Co-op (osu!mania), and Mirror (osu!mania) do not have shortcuts.
+  - ## Beatmap editor
+  - ###### - | `Shift` + `Left Arrow` or `Shift` + `Right Arrow` | Skip through the song at 4x speed. |
+  - ###### - | `Ctrl` + `B` | Add a bookmark at the current timestamp. |
+  - ###### - | `Ctrl` + `Up/Down Arrow` | Increase/decrease the playback speed by 25%. |
+  - - #### You might think that `dkkdkkdkkdkk` has the same difficulty as `kddkddkddkdd`. Wrong! In osu!taiko, `k` is generally used for accentuation, which means `k` is much less used off-beat. That means `kddkdd` is much more frequent than `dkkdkk`, so I play it less frequently, making it harder to hi
+- ##
+- ##
+- #### You might think that `dkkdkkdkkdkk` has the same difficulty as `kddkddkddkdd`. Wrong! In osu!taiko, `k` is generally used for accentuation, which means `k` is much less used off-beat. That means `kddkdd` is much more frequent than `dkkdkk`, so I play it less frequently, making it harder to hit. Once again, my experience makes it a non-issue in most cases - but when I face further reading challenges I'll cover next, it *can* cause problems.
+- ###### Binary file 0111--~1/Peter Lambert - osu! tutorial (peppy) [Gameplay basics]/obsidian-drum-notation-codex-reliable-practice.zip matches
+- ###### - **Come Together** (mapper: sstari)
+- ###### - **Yellow Submarine** (mapper: Superpenguin226)
+- ###### - **Strawberry Fields Forever** (mapper: vito\_palmito, Graveyard)
+- ###### -  Bmp 97 Capo D-0 C-2 G-7 1. Déšť ti, holka, smáčel vlasy, smáčel vlasy z tvých očí zbyl prázdnej kruh, kde je ...  
+  - ###### - Tags: english pop rock respirte fsjallink mismagius blue dragon john lennon paul mccartney george harrison ringo starr days
+  -   - # hh pre upd clau
+  -   - # Claude Cowork and chat are now one Claude | Claude by Anthropic
+  - - #  //// links for M.M. .. file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+- # *********************************end of    COPIED BACK FROM OTHERNUMBERWW.clipboard_log.rr.n8.txt.md   ************************[ btkt dkddk  ]{4,7}[^ btkt dkddk  ]  *********
+  - - # file:///C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\2026-10-04.clipboard_log.rr.n8.txt.md
+  - - ###### file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\15-notgrep--hand.selected-aaa.txt.md
+- # google keep  windows clipboard history
+  - ###### - blog ....... You CAN live well with dementia. In this blog, I document my journey into dementia and show how I cope day-to-day with the challenges of ...
+- ###### edge settings search 
+  - ###### - Worst case scenario? Your frozen pipes burst, leaving you with a massive plumbing bill and potential water damage.
+  - ###### - Můžete také koupit speciální ventily vybavené systémem s nuceným přivzdušňováním. Jakmile se použijí, ventil se vyprázdní a nezůstane v něm žádná voda, která by mohla zamrznout. Pomáhají i chrániče kohoutků. Ty ostatně můžete pořád ještě rychle pořídit teď.
+- ###### +~20SClose your eyes for a few seconds and breathe.
+- ###### Then I had a flash of genius. I remembered an interview with Dr. Stuart Shipko on Mad in America. In the interview he said he would not open taper centers because too many people could not come off antidepressants. I found his phone number on Google and left him a message. He phoned back within the hour.
+  - ###### - https://keep.google.com/#NOTE/1TIhxfb2IC1hRY0OD1Vyu230VZItghA_ZQiOMHn7LwUOrhYJ2e7yF5TMx_NEyzgI
+  - # - Desires #250831 ... Life is purposeful. Death is optional God is technological Love is essential ..Flancia. ..Write. Speak. Tell. Let's build a network, a mosaic. Not for revolutions, but for resonance. For the moment when someone reads your words and can finally say: "Yes. That's me.".... so much t
+  - ###### - názvy albums Google photos #AAAAa Aaaa aaa albums # sensitive words schránka clipboard #PINNED  google-photos-250318.md https://photos.google.com/
+  - ###### - karta •••• platebni  #bankovnictví #Karty 
+  - ###### - #AAAAa Aaaa EMAILY.txt, e-maily nejnovější verze 241.8, KONTAKTY, nová telefonní čísla, telefony, rodná čísla, NONSHADOW,  #emergency
+  - ###### - https://keep.google.com/#NOTE/1Ast_a0ulo7BX3vXWSbgnXlHWnuCXqykLdikkF7aC2yYDNx5ENfcHP3_RKttayw
+  - # 
+- ###### Table A.1 COMPARISON OF COCAINE WITH TODAY’S ANTIDEPRESSANTS
+  - ###### - /context
+- # Claude Cowork experiment 1  
+- # //  ⚠️ User really should TURN OFF AUTO-CLICK IN RSIGUARD 
+- # I am now analyzing and learning *.osu files
+- ###### I am trying to understand a bit of music rhythm theory
+- ###### firstly, can you see my osu app screen
+- ###### the correspondence
+- ###### I am planning to setting
+- ###### they become 1 bookmark
+- ###### or because I set the 1/2 1/4 control  to 1/1
+  -   -   - # hh pre upd clau
+  -   -   - # Claude Cowork and chat are now one Claude | Claude by Anthropic
+  - ###### - Claude will take control of your screen, mouse, and keyboard to work in the apps you approve. You’ll approve each app, but not confirm each step Claude performs.
+  - ###### - Close anything sensitive. Claude can see your screen.
+  - - # Claude Cowork experiment 1  
+  -   - ###### - Close anything sensitive. Claude can see your screen.
+- # // User really should TURN OFF AUTO-CLICK IN RSIGUARD 
+  - - # // User really should TURN OFF AUTO-CLICK IN RSIGUARD 
+  - - # // ⚠️ User really should TURN OFF AUTO-CLICK IN RSIGUARD 
+  - - # // ⚠️ User really should TURN OFF AUTO-CLICK IN RSIGUARD 
+  - - #  //// links for M.M. .. file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\
+  - - # // ⚠️ User really should TURN OFF AUTO-CLICK IN RSIGUARD 20261017
+  - # - Normal is a standard osu! map with 249 hit objects. The “edited” version has 237, and you changed it aaa  to BeatDivisor: 1, which means notes snap to whole beats only.
+  - ###### - A good first rhythm lesson is in the [TimingPoints] section. The second number on each line is the length of one beat in milliseconds, so 60000 ÷ that number gives the tempo in BPM:
+  - ###### - The 4 after the beat length means 4 beats per bar (4/4 time).
+  - ###### - To open the map we want, leave the editor and go to play (song select). Pick A Hard Day’s Night → Normal, and make sure the osu! ruleset (the first circle icon at the top) is selected, not mania. Then open it in the editor, either with Ctrl+E or from the right-click / ⋯ menu on the difficulty → Edit
+  - ###### - Your RSIGuard popup says only 1 minute until a rest break, so there’s no rush. Paste the next screenshot whenever you’re back.
+- # // ℹ️ℹ️🆘⚠️ User really should TURN OFF .rrr.AUTO-CLICK .rrr IN RSIGUARD 20261017
+- # // ℹ️ℹ️⚠️ IF .rrr OSU RUNS, OTHER APPS ARE SLOWED DOWN on my computer  
+  - - ###### .repeatSpace .rrr  ⚠️❕💚🎵ℹ️⏰🆘🆕⬆️▶️🟢➡️🔰🙏❤️🙇
+- # // ℹ️ℹ️🆘⚠️ User really should TURN OFF .rrr.AUTO-CLICK .rrr IN RSIGUARD 20261017
+- # // ℹ️ℹ️⚠️ IF .rrr OSU RUNS, OTHER APPS ARE SLOWED DOWN on my computer  
+- # // ℹ️ℹ️🆘⚠️ User really should TURN OFF .rrr.AUTO-CLICK .rrr IN RSIGUARD 20261017
+- # // ℹ️ℹ️⚠️ IF .rrr OSU RUNS, OTHER APPS ARE SLOWED DOWN on my computer  
+  - - # // ℹ️ℹ️🆘⚠️ User really should TURN OFF .rrr.AUTO-CLICK .rrr IN RSIGUARD 20261017
+  - # lyrics in markdown at github
+  - # lyrics in markdown at github
+  - ###### - [Eb]May, a possi[D#]bility\
+  - ###### - [CΔ913]So, — I'd [C6]like to see Bra[Fmaj9]zil . . . . .[F6(9)]\
+  - ###### - Perhaps it's not beautiful, but to my eyes it's legible and more informative. You could even play/perform from it, if needed, and it makes it easy to spot alignment errors. LyriChord uses periods to provide an obvious indication of where the beats (and chords) fall, also providing a sense of when ch
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+  - ###### - The beginning and end of a repeated phrase can be indicated using the colon :, with the number of colons indicating the number of additional repeats. In the example below, the first line is played a total of three times (continuing with the bird theme... excerpt from Rockin Robin, by Leon René under
+  - # lyrics in vscode
+  -  # czech | x-x-x-x-x-x-x-x-
+- ###### ```drums
+- ###### HH | x-x-x-x-x-x-x-x-
+- ###### SD | ----o-------o---
+- ###### BD | o-------o-o-----
+- ###### ```
+  - # Drum Notation Format
+  - # Drum Notation Format
+  - ###### - Rymovac.cz – Vyhledávač rýmů a nástroj k rýmování básní
+  - ###### - A 2009 report published by McAfee found that, in terms of potential exposure to malware, lyrics-related searches and searches containing the word "free" are the most likely to have risky results from search engines, both in terms of average risk of all results, and maximum risk of any result.[17]
+  - ###### - In the International Phonetic Alphabet (IPA), the full stop ⟨.⟩ marks syllable breaks, as in the word "astronomical" ⟨/ˌæs.trə.ˈnɒm.ɪk.əl/⟩.
+  - ###### - In practice, however, IPA transcription is typically divided into words by spaces, and often these spaces are also understood to be syllable breaks. In addition, the stress mark ⟨ˈ⟩ is placed immediately before a stressed syllable, and when the stressed syllable is in the middle of a word, in practi
+  - ###### - After eating sevenTEEN, PICKLES did not scare him
+  - - ###### classification of simple rhythm patterns 
+  - - ###### classification of simple rhythm patterns 
+  - - ###### 𝅗 ♪ ♭ 𝆒 ♪ 𝅗 𝄋 𝄞 ♭ 𝆑 ♪ 𝄊
+  - - ###### ★ ☼ ☼ * ○ ♥ ○ * * ♥ ♫ ♀ ♂ ♫ ♥ * * ♥ ♦ ► ♫ ◄ ♥ * * ♥ ☺ ▬ ♥ ☺ ♥ ▬ ☺ ♥ * * ♥ ♥ ▬ ♠ ♥
+  - - ###### ★ ☼ ☼ * ○ ♥ ○ * * ♥ ♫ ♀ ♂ ♫ ♥ * * ♥ ♦ ► ♫ ◄ ♥ * * ♥ ☺ ▬ ♥ ☺ ♥ ▬ ☺ ♥ * * ♥ ♥ ▬ ♠ ♥
+  - - ###### rhythm "10101010" 
+  -   - - ###### classification of simple rhythm patterns 
+  - - ###### rhythmic patterns
+  -   - - ###### classification of simple rhythm patterns 
+  - - ###### rytmohrátky 
+  - - ###### rytmogramy
+  -   - - ###### classification of simple rhythm patterns 
+  - ###### - • Dvojdobé metr (Duple meter): Opakující se vzor s těžkou dobou (přízvukem) a slabou dobou (např. 2/4 nebo 4/4 takt: silná – slabá nebo silná – slabá – středně silná – slabá).
+  - ###### - • Trojdobé metr (Triple meter): Vzor se třemi dobami v taktu, kde první doba je silná a následující dvě slabé (např. 3/4 takt: silná – slabá – slabá, typické pro valčík).
+  - ###### - Simple Duple (2/4 time): Two beats per measure, dividing into pairs of eighth notes (Strong – weak).
+  - ###### - • Simple Triple (3/4 time): Three beats per measure, typical for a waltz (Strong – weak – weak).
+  - ###### - • Syncopated: Patterns where the accent is shifted from the strong beat to a weak beat or an "off-beat," creating rhythmic tension.
+  - ###### - Music and rhythm are rooted in every known culture. What parent does not use rhythmic rocking to soothe a crying baby? The repetitive sounds and silences that comprise rhythmic patterns make dancing possible, aid in the memory and reproduction of music, and facilitate group singing, playing, or drum
+  - ###### - Rhythm for Health
+  - ###### - First mentioned by the American Medical Association in 1914, music therapy was put to work helping wounded World War I soldiers recover from their injuries, including what we now call traumatic brain injury. Rhythm-based therapy has a growing status in recovery from concussion and other brain injuri
+  - ###### - Disorders such as Parkinson’s disease, for example. After all, walking is a rhythm. Numerous studies have found that other disorders that involve movement, such as aphasia, stuttering, 
+- ####   difficulty with respiration, swallowing, and speaking, respond to music therapy.
+  - ###### - Nina Kraus, a neuroscientist who has done pathbreaking research on sound and hearing for more than 30 years, is Hugh Knowles Professor of Neurobiology, Communication Sciences, and Otolaryngology at Northwestern University. She is the author of “Of Sound Mind: How Our Brain Constructs a Meaningful So
+- ###### restart ms ~~ input experience 
+ - ###### enumeration of simple rhythm patterns
+  -  - ###### enumeration of simple rhythm patterns
+  - # enumeration of simple rhythm patterns
+- # discrete mathematics and simple rhythm patterns over Z2, Z3, Z4
+- # discrete mathematics and simple rhythm patterns 
+- ###### EDIT: periodic, not harmonic
+- ###### in Z3, the periodic sequence 0, 1, 0, -1,     0, 1, 0, -1, ...
+- ## Z2
+- ### 1
+- ### 10
+- ### 1100
+- ### 111000
+- ## Z3
+- ## Z4
+  - - ### 1
+  - - # discrete mathematics and simple rhythm patterns over Z2, Z3, Z4
+  - - ### 10
+  - - ### 1100
+  - ###### - Writing these words now may not seem profound, but at the time, I felt like I’d come across the Holy Grail. A few weeks later, and quite by chance, I learned that a friend of mine actually knew Harrison, who as it turned out, lived less than two miles from my house. My friend felt sure that this ico
+- ###### source: "https://davidaldridge.wordpress.com/tag/rhythm-pattern-theory/"
+  - ###### - We parted cordially, and I drove home in a state of bliss. I’d finally found not only someone who understand what I was doing but who had explored it in a similar way and had given me his blessing of sorts to carry on the work. A year later, I moved to Washington D.C. to use the Library of Congress 
+- # discrete mathematics and simple rhythm patterns over Z2, Z3, Z4
+- ## Z2
+- ### 1
+- ### 10
+- ### 1100
+- ### 111000
+  - ###### - examples of songs for some patterns
+  - ###### - starting with the simplest ... 1 ... 1111 ... White Stripes
+  - ###### - 🎶 These endless, radiating digital frequencies bring to mind "Across the Universe" by The Beatles. 📻📡
+  - ### examples of songs for 2121
+  - - # discrete mathematics and simple rhythm patterns over Z2, Z3, Z4
+  - - # discrete mathematics and simple rhythm patterns 
+  - ###### - • Four-on-the-floor (Basic House Beat): [1, 0, 1, 0, 1, 0, 1, 0] (Hitting exactly on the quarter notes).
+- ###### rhythm	n	k	pattern	notable works
+- ###### Rock beat	4	2	x.x.
+- ###### Four on the floor	4	4	xxxx	I Feel Love
+  - ###### - In a simple notation, these three sounds are represented by three letters: D, T, and K. When capitalized, the beat is emphasized, and when lower-case, it is played less emphatically.[1] These basic sounds can be combined with other sounds:
+- ###### source: "https://en.wikipedia.org/wiki/Dumbek_rhythms"
+  - ###### - The following lines from The Beatles' "Lucy in the Sky with Diamonds" demonstrate this, the scansion being:
+  - ###### - 1 & 2 & 3 & 4 & D-D---T-D---T---
+  - ###### - Capitals represent stressed beats. Dum (D) is the dominant hand on the middle of the drum, Tek (T) either the dominant or the non-dominant hand on the rim of the drum. Ka (k) is usually the non-dominant hand on the rim of the drum.
+  - ###### - D-T---T-D---T---
+  - ###### - D-T---T-D---T---
+- ######   [DT-TD-T-] of the
+  - ###### - D-D-__T-D-__T-__| [MIDI]basic form
+  - ###### - D-T-__D-D-__T-__| [MIDI]
+  - ###### - D--T--T-D-__T-__| [MIDI]
+  - ###### - repeatSpace
+  - # (what I call a repeatSpace)
+  - ###### - // my biological memory is ... hard to change
+  - # (what I call a repeatSpace)
+  - # todo .. alternative names for the concept
+- ###### repeatSpace() {
+  - ###### head -c $1 < /dev/zero | tr '\0' ' '
+  - ## 2. Settings (header)
+- # // ℹ️ℹ️🆘⚠️ User really should TURN OFF .rrr.AUTO-CLICK .rrr IN RSIGUARD 20261017
+- # // ℹ️ℹ️⚠️ IF .rrr OSU RUNS, OTHER APPS ARE SLOWED DOWN on my computer  
+  -   - ###### - S|----o-------o---|----o-------o---|----o-------o---|   - Back In The Ussr Drums  - Song uses 4/4 and 2/4    my d d d d d d k
+  -   - ###### - https://vkamolov.github.io/obsidian-drum-notation/ - SD | ----o-------o---
+  - - ## autohotkey VERSION2.. #aa reloaded  -------2367---------  
+  - - ## autohotkey VERSION2.. #aa reloaded  -------4438---------  
+  - # .ddb.ddr  ttdttg .repeat.lyrics.Space , namesystem 
+  - # rhythm t-t-d-t-t-g
+- ###### copy of  - - ###### *********************************   COPIED BACK FROM OTHERNUMVERWW.clipboard_log.rr.n8.txt.md   *********************************
+  - # (what I call a repeatSpace)
+  - - # .rrr  .repeatSpace .rrr  💚🎵ℹ️⏰🆘🆕⬆️▶️🟢➡️⚠️❕  🔰🙏❤️🙇 
+  - ###### - grep -o  -Ei  --no-filename '[btktddkx][- btkt dkddk x *_. ]{6,}|[-o]{8,}' *lipboa*     |sort -u >"C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\grep-d-k-ddk-20261017.txt.md"
+  - - ## autohotkey VERSION2.. #aa reloaded  ----------------  
+  - - ###### --- 
+- # 2026-10-20  20:26:00  end of w w -------------------------------  - HH | x-x-x-x-x-x-x-x-
+  - - ######   - 𝄆 B - t - K - t - B B t - K - t - 𝄇
+  -   - ###### - • Tek (T): The high-pitched slap on the rim. // tttttttt
+  -   - ###### - • Dum (D): The deep bass stroke in the center of the drum. // dddddddd
+  - ###### - Např. hihihi, chachacha, hohoho (při smíchu), křup, chrup (při jídle), lalala, nanana (při zpívání), fuk (při foukání), fí (při dýchání).
+  - ###### - • Buben (hluboký úder): bum, pam, pum, bác
+  - ###### - Note hits / strokes: Letters or symbols like x, o, or * show when an instrument is played.
+  - ###### - Rrests / silence: Dashes (-), dots (.), or empty spaces show sustained notes or rests.
+  - ###### - write |, ||, |:, :|, :|:, |]
+  - ###### - "On a dark desert highway"
+  - ###### - | Yes-ter-day -- | -- | -- -- All my | trou-bles seemed so | far -- a-way | --
+  - ###### - | Yes-ter-day -- | -- | -- -- All my | trou-bles seemed so | far a- <| way
+  - # - 12. 2. 2017 — To make "Da", you need to hold your pen horizontally above the table, then drop it vertically straight down to make the whole surface of the pen ...
+  - ###### - The Click/Tap is the tapping of the tip of the pen. The Snare/Slap is just slapping the pen down. Beat 1: 1222 322 12 123 222.
+  - ###### - • 1 (Bass / Thud): A low-pitched hit using the palm, wrist, or flat part of the pen/hand against the table.
+  - ###### - • 2 (Hi-Hat / Click / Tap): A sharp, high-pitched tap using the tip or side of the pen.
+  - ###### - • 3 (Snare / Slap): A sharper or louder slap using multiple fingers or the body of the pen.
+  - ###### - • T / S / B NotationAlternative: Often written as T (Tap), S (Smack), and B (Boom).
+  - ###### - Pen beat charts look like a string of digits someone typed by mistake: 1 2 3 0 1 3 2 0. Once you know which number belongs to which stroke and how the rows line up against the beat, that string becomes a groove you can play within ten minutes. This guide covers the conventions most charts follow, ho
+  - ###### - Most charts use numbers from 1 to 6. In the common convention, 1 and 2 are the two ends of the pen — the nib and the cap — 3 is the barrel laid flat against the desk for a duller, broader thud, and 4 to 6 cover hand sounds such as a finger tap, a knuckle rap or the heel of the palm. A zero means sil
+  - ###### - The catch is that this is a convention, not a law. Different players assign the numbers slightly differently, and plenty of charts only use 1, 2 and 3. Before you play a single note, read the key printed at the top. If there is no key, work it out by sound: play each number once and listen to what i
+- ###### source: "https://www.penbeat.co.uk/how-to-read-pen-beat-notation-and-tab/"
+- ###### Beat 1: 123112131
+  - ###### - I will write patterns as two lines. The top line is the count, the bottom line is what you play. T means tap, K means knock, and a dash means leave the slot empty and let the sound breathe.
+  - ###### - Count: 1 & 2 & 3 & 4 & — Play: K – T – K – T –
+  -   - - ######   - 𝄆 B - t - K - t - B B t - K - t - 𝄇
+  - - #    𝄆 repeatSpace 𝄇
+  - - #    ||: repeatSpace :||
+  -   -   - - ## krámek pod věží,
+  - - # ||: repeatSpace :||
+  - - ###### b or bm- bass drum
+  - - ###### k- standard snare
+  - - ###### t or ts- closed hi-hat
+  - - ###### d or dm- toms
+  -   -   - - ## krámek pod věží,
+  - ###########
+  - ###### - This beat is used in hits like Billie Jean (Michael Jackson), We Will Rock You (Queen), and Seven Nation Army (The White Stripes).
+  - ###### - Bass Drum → Bottom line
+  - ###### - Snare Drum → Middle space
+  - ###### - Hi-Hat → Top space (with an “x” notehead)
+  - - ###### [ |o] Enable all tasks History
+  - # 0111.ddk.rrr
+  - # 0111.ddk.rrr
+  - - # ||: .repeatSpace // .0111.ddk.rrr 🎵 :||
+  - - # .0111.ddk.rrr 
+  - - # .0111.ddk.rrr 
+  - - # .0111.rr 
+  - - # ||: .repeatSpace // .0111.ddk.rrr 🎵 :||
+  - # Rhythm language
+- ###### https://osu.ppy.sh/users/40670162
+- ###### https://chat.google.com/u/0/app/chat/AAAAgQfY7nw
+- ###### https://melokai.com/pricing
+- ###### dokumenty 
+  - # github rhythm language
+  - # online encyclopedia of w
+  - # encyclopedia of rhy
+  - # encyclopedia of beat
+  - # encyclopedia of drum
+  - # encyclopedia of drum patterns
+  - # encyclopedia of drum patterns - Hledat Googlem
+  - # encyclopedia of drum patterns
+  - # encyclopedia of beat patterns
+  - # encyclopedia of rhythm patterns
+  - # encyclopedia of beatbox patterns
+  - # wiki of drum patterns
+  - # (608) The Voice- MB14 Beatbox Gangsta's Paradise - YouTube
+  - # (608) The Voice- MB14 Beatbox Gangsta's Paradise - YouTube
+  - # MB14 Beatbox 20261024
+  - # MB14 Beatbox 20261024 - Saved
+  - # MB14 Beatbox 20261024 - Saved
+  - - ###### lemon demon
+  - - ###### lemon demon
+  - - ###### dassin 
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+  - - ###### kde koupit mp3 hudbu
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+  - # Audacity (audio editor) - Wikipedia
+  - ###### - In May 2021, after the project was acquired by Muse Group,[57] there was a draft proposal to add opt-in telemetry to the code to record application usage. Some users responded negatively, with accusations of turning Audacity into spyware.[58] The company reversed course, falling back to error/crash 
+- ######   - Epic! This thing also opens songs from modarchive, so there are thousands of tracks to listen too...
+- ###### title: "Drumbit – Online Drum Machine (drumbit.app)"
+  - ###### - https://drumbit.club/ (Block Set 1)
+  - ###### - because that article is deleted, and so no info about the company or all the things related to muse group, muse hub, tenacity, etc. is written down somewhere, i just had to waste 1 hour combing thru various websites to find out that:
+- ######   Společnost je dnes oficiálně registrována v Limassolu na Kypru (jako MuseCY Holdings Ltd.) a funguje jako 
+  - ###### - • Ultimate Guitar (akordy a tabulatury)
+- ######   - • MuseScore (otevřený software pro zápis not)
+  - ###### - In musical notation, a bar (or measure) is a segment of music bounded by vertical lines, known as bar lines (or barlines), usually indicating one or more recurring beats. The length of the bar, measured by the number of note values it contains, is normally indicated by the time signature.
+  - ###### - Takt je v notaci hudby část grafického záznamu omezená dvěma taktovými čarami. Bývá uveden na počátku skladby nebo její části v podobě zlomku, který má v čitateli udán souhrnný počet délek not (dvě, tři, šest apod.) a ve jmenovateli jejich druh (čtvrťové, osminové apod.). Např. 3/4 znamená, že jeden
+  - ###### - pattern (nebo zkomoleně patterna, z angl. pattern, český ekvivalent vzor se nepoužívá) – přibližně odpovídá notovému listu, je to část skladby, která může být použita vícekrát. Patterna se skládá ze sloupců (každý odpovídá jednomu tracku) a řádků. Každý řádek odpovídá základnímu časovému intervalu, 
+  - ###### - • MAZTR Free Online Audio Waveform Viewer: A simple, account-free tool where you drop or upload an MP3 file to view its classic amplitude waveform and play the track.
+  - - ###### web app to show waveform mp3
+  - - ###### "web" app to show waveform mp3 site:github.com
+  - - ###### "web" app to show waveform mp3 site:github.com - Hledat Googlem
+- ######   - Drop in a track and the Beat Finder pinpoints every beat position — perfect for DJs, editors, remixers, and dance choreographers. Get a downloadable list of beat timestamps and a BPM readout in one pass, without ever uploading your audio.
+  - ###### - No app install, no signup. Any recent Chrome, Edge, Firefox, or Safari can run the Beat Finder, on desktop or tablet. Your audio file never leaves your device.
+- ######   - p-code https://codepen.io/inafact/pen/vYNZgMx   - Basics · 441Hz sine wave · 11025Hz square wave · Can use decimal · 882Hz saw wave, 0.5sec · White noise (P-Code is error-free!) · Silence · Repeating.
+  - - ###### "p-code"   rhythm machine patterns  github
+- ######   - AudioMass is a free, open source, web-based Audio and Waveform Editor.
+  - ###### - Please keep in mind that most key shortcuts rely on the Shift + key combo. (eg Shift+Z for undo, Shift+C copy, Shift+X cut... etc )
+- ######   - Ok so the Bandlab app is a cloud-based interface that allows you to use your browser to create a multi-track recording. This is cool because you can use it to record music with people on the internet or your bandmates in distant locations. In my experience, this was fun but not very effective in cre
+  - ###### -  MAZTR Free Online Audio Waveform Viewer
+  - ###### -  1 MP3 Stem Per Day
+  - ###### - Pokud hledáte specializovanou webovou aplikaci pro ruční určování a klikání beatů (tzv. manual beat finhding / tap tempo / marker placing) s přehledným vykreslením MP3 křivky, nejlepší možností je využít bezplatné online editory, které běží přímo v prohlížeči.
+  - ###### - "web" app to show waveform mp3 for manual beat finding
+  - ###### - Proč se hodí: Umožňuje nahrát MP3, přibližovat (zoomovat) a posouvat vlnový průběh (waveform) s vysokou přesností. Můžete ručně vkládat značky (markers / trackers) pro rychlé skoky na konkrétní beaty a využít vizuální mřížku pro přesné určení rytmu.
+  - ###### - Every tool here runs 100% in your browser.
+  - ###### - https://www.cuty.ai/music-tool/beat-finder
+  - ###### - The PWA/offline mode is underrated. Just stored it locally and now I have a full audio editor that works without internet, lives in a tab, and doesn't ask me to update. This is what the web platform was supposed to feel like.
+  - ###### - Think of it a bit like vector vs pixel editing. OpenDAW is vectors (music info), audiomass is pixels (music data)
+  - ###### - - You can right click or press M to add markers (makes it easier to highlight sections of a track, especially when working with longer audio tracks)
+  - ###### - - Offline/PWA support: Help > store offline version, will open a new page that will trigger a service worker that will make the site work offline as well.
+  - ###### - edge://apps/details/vscode.dev/jhdpafkbedbgckdnecbbppbpboebapeb
+  - # question edge://apps/installed ... are they installed in some directory?
+  - # vscode.dev,cve,vscode-web
+  - ###### - -  [osu!taiko](https://web.archive.org/web/20260729133258/https://osu.ppy.sh/users/8321579) is my favorite rhythm game. At some point I was about to enter the top 100, but had to slow down due to health problems across the entire body. Nonetheless, I have a fairly deep understanding of the game. In 
+- ###### --------------------------
+- ###### //// unrelated song beatboxing   ||: b k bbk :||    
+- # 20261024 dotres .. mk payment 1025
+- ######   - tech.la.bo.1024
+- ###### €18 EUR / 
+  - ###### - george.csas.cz 
+  - ###### - https://keep.google.com/u/0/#NOTE/1R0ummVwDXKNwI1nIhGMEFFlsiU8sWsSY6KbH0bPklKXY4ZWJuTTxp2M6wsDnGw
+- ###### C:\Users\marti\OneDrive\Dokumenty\00-MM\1804\george.csas.cz.f8.md 
+  - ###### - ////// Na jeden    - Ilona Csakova
+  - ###### ///// - C:\Users\marti\OneDrive\Dokumenty\0111--songs--music--lyrics----písně--texty\a..CD-ripped..mp3.dir\disk---d\Users\milanlocal\Music\KMT_T05.WMA
+  - ###### ///// - D:\Users\milanlocal\Music\sdb1\cd\10-Tam, gde svetel den.mp3
+  - ###### - https://claude.ai/upgrade/pro?interval=monthly
+  - # jestli clipboard copy cislo karty,  asi po kouskach, prostredek asi jen na papirek
+  - # na chvili vypnu edge clipbo manager, pak zase zapnu 
+  - # a vymazu z win+v a clipboard_log
+  - ###### - Jste odhlášeni z George | Česká spořitelna
+- ######   - https://docs.google.com/spreadsheets/d/1-IIqBvij_4vELmGXX5NdMYHyTG9rMe6Q/edit?gid=957535911#gid=957535911
+  - ###### - https://docs.google.com/spreadsheets/d/1Tqira1UYGtQw-zgQg-gej31LEuKy0Cz1/edit?gid=921269384#gid=921269384
+  - ###### - Your subscription will auto-renew on 11/25/2026. You will be charged €18.00/month + tax.
+  - ###### - VIRT-oneK-MARTIN •••• 4373
+- ###### https://one.google.com/explore-plan/gemini-advanced?utm_source=gemini&utm_medium=web&utm_campaign=sidenav_evo&g1_landing_page=65
+- # O vaše členství Google One se stará správce vašeho tarifu, Milan Bok.
+  - #  ///george virtualni karta 
+  - # from:(Claude OR Anthropic) 
+- # 20261025 rano ... zaplatil, zbyva napsat zpravu, ze je zaplaceno  
+- ###### // některé řádky mi pomáhá doplňovat AI ve vscode
+- ###### v tomto desetiletí peníze pro mne nejsou problém, ale spíše čas a duševní energie. A také zdraví, které se pomalu zhoršuje
+- ###### při mojí neuróze 
+- ###### každá drobnost je středně těžká až těžká zátěž, která se sčítá a může vést k vyčerpání. Je důležité si uvědomit, že není možné zvládnout vše najednou, a je vhodné si stanovit priority a rozdělit úkoly na menší kroky.  
+- ###### proč mám strach, když už hlavní práce je hotová? Protože mozek se stále snaží hledat další hrozby a úkoly, i když už nejsou aktuální? 
+- ###### //// unrelated song lyrics: ... proč nemám strach ... 💚🎵 -- bliss
+- ###### // 13 hodin od léku Mirtazapine, 26 hodin od léku venlafaxine ... // Simple time tracker  na mobile
+  - - # //// https://bezpecnost.csas.cz/ssp_idm/linked-accounts  20260510  dr. Praško   dekatastrofizace 
+  - - ###### //// unrelated song beatboxing   ||: b k bbk :||    
+  - - ###### // některé řádky mi pomáhá dokončovat a doplňovat AI ve vscode
+  - - ###### // některé řádky mi pomáhá dokončovat a doplňovat AI ve vscode
+  - - # 20261024 dotres .. mk payment 1025
+  - - ###### každá drobnost je středně těžká až těžká zátěž, která se sčítá a může vést k vyčerpání. Je důležité si uvědomit, že není možné zvládnout vše najednou, a je vhodné si stanovit priority a rozdělit úkoly na menší kroky.  
+  - - ###### //// unrelated song lyrics: ... proč nemám strach ... 💚🎵 -- bliss
+- ###### ////  3 hodiny od léku venlafaxine
+- ###### // kopíruji z mého clipboard_log, proto ten zvláštní markup na začátku řádků, vysvětlím později
+- ###### až teď mě napadlo 
+- # ℹ️  přecházet na jiné AI raději **postupně** ,  pomalu, spojitě, srovnávat
+- ###### btw, které dvojice editor + AI jsi používala ?
+- ###### já zatím jen VSCode + defaultní .. GH-copilot
+- ###### pomalu mohu  přecházet na 1 nebo více z  vscode + gemini, antigravity+gemini, vscode+claude 
+- ###### // mimochodem, jestli se  nepletu, gh-copilot v 2026 většinou možná volá >Claude ?
+  - ###### - poslal jsem malý dotaz do Google chat. nespěchá to 💚
+- # možná jsem tam měl napsat @ ? 
+- ###### where.exe git*| clip
+ - ###### where.exe copil*| clip
+  - ###### - prostred  restore point
+  - ###### - Cannot find GitHub Copilot CLI (https://docs.github.com/en/copilot/how-tos/set-up/install-copilot-cli)
+- ###### afraid of 202605 supply chain poisoning 
+     - ###### antigravity-ide  C:\Users\marti\OneDrive\Dokumenty\00-MM
+  - # f8  f1 runSelectedText 20261025
+- ###### I need to run some AI from terminal 
+- ###### how can i update pwsh 
+   - - ###### how can i update pwsh 
+- ######   - Once the installation finishes, restart your terminal.
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+- ###### https://github.com/PowerShell/DSC/releases
+- ###### ms store / powershell-LTS
+  - ## autohotkey VERSION2.. #aa reloaded  ----------------  
+  - ###### - po store ps lts
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+ - ###### C:\Users\marti\AppData\Roaming\Antigravity\bin\agy-node.cmd
+- ###### is it possible to have a AI conversation chat thread in a terminal 
+- ###### what about antigravity-cli ??
+  - ###### - Select-String -Path "C:\Users\marti\.gemini\antigravity\brain\cddf99fb-eaed-4ff7-8a24-3f00213e03be\.system_generated\steps\33\content.md" -Pattern "winget|npm|curl|iwr|install|powershell" -Context 1,2 | Select-Object -First 30 | Format-List
+ - ###### irm https://antigravity.google/cli/install.ps1 | iex
+- ###### reboot helped 
+  - ###### - irm https://claude.ai/install.ps1 | iex
+  - - ###### cmd /c dir .c* 
+           - ###### cmd /c dir     /od
+  - ###### - ai-f8\CUsersmartiAppDataLocalagybinagy.exe.txt
+  - ###### - po clau po agy
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+  - ###### - @ triggers path suggestions
+  - ###### - Use ! at the start of your prompt to run terminal commands directly
+  - ###### - Type ? to get help and list all slash commands
+  - ###### - Yank/copy selected text
+  - ###### - The installation utility downloads the binary to ~/.local/bin (or C:\Users\<username>\AppData\Local\agy\bin), but your shell’s active $PATH environment doesn’t index this directory.
+  - # - Commands run in an AppContainer inside a process security environment, which restricts filesystem and network access. Requires Windows 11 24H2 or later with the August 2026 update or later.
+- # 20261025 experiments with F8 = runSelectedText in my IDE ... sending selected text to AI tools via command line
+- ## agy f8 works 💚  ℹ️ my INS works
+- ###### can I get a .md file with  our conversation history
+- ###### how can I copy the screen as text 
+- ###### I hope, that our conversation 
+  -   - ###### • Copy entire terminal output: Press Ctrl+Shift+P → run Terminal: Select All → press Ctrl+C.
+  -   - ###### • "Copy the last response / conversation to clipboard" — and I can pipe it straight into Set-Clipboard so you just press Ctrl+V in your
+- #TODO 
+  - - ###### pomalu mohu  přecházet na 1 nebo více z  vscode + gemini, antigravity+gemini, vscode+claude 
+  - - ###### // kopíruji z mého clipboard_log, proto ten zvláštní markup na začátku řádků, vysvětlím později
+  - - ###### ////  12? hodiny od léku venlafaxine
+  -   - - ###### //// unrelated song lyrics: ... proč nemám strach ... 💚🎵 -- bliss
+  -   - - ###### každá drobnost je středně těžká až těžká zátěž, která se sčítá a může vést k vyčerpání. Je důležité si uvědomit, že není možné zvládnout vše najednou, a je vhodné si stanovit priority a rozdělit úkoly na menší kroky.  
+  -   - - ###### // některé řádky mi pomáhá dokončovat a doplňovat AI ve vscode
+  -   - - ###### //// unrelated song beatboxing   ||: b k bbk :||    
+  -   - - # //// https://bezpecnost.csas.cz/ssp_idm/linked-accounts  20260510  dr. Praško   dekatastrofizace 
+  - - ###### //// unrelated song lyrics: ... proč nemám strach ... 💚🎵 -- bliss
+  - - # proč mám strach, když už hlavní práce je hotová? Protože mozek se stále snaží hledat další hrozby a úkoly, i když už nejsou aktuální? 
+  -   - ###### - -  [osu!taiko](https://web.archive.org/web/20260729133258/https://osu.ppy.sh/users/8321579) is my favorite rhythm game. At some point I was about to enter the top 100, but had to slow down due to health problems across the entire body. Nonetheless, I have a fairly deep understanding of 
+  -   - ###### - -  [osu!taiko](https://web.archive.org/web/20260729133258/https://osu.ppy.sh/users/8321579) is my favorite rhythm game. At some point I was about to enter the top 100, but had to slow down due to health problems across the entire body. Nonetheless, I have a fairly deep understanding of 
+- ###### #todo  # 20261025 rano ... zaplatil, zbyva napsat zpravu, ze je zaplaceno  
+  - # 251126.00.Norton-analogy.in.text-editing.f16.dir
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+  - ###### - https://chatgpt.com/settings/data-controls
+- ###### @@@@@ Your account details and chats will be included.
+  - ###### - ChatGPT - Your data export has started
+  - ###### - cistic-viktor
+  - ###### - C:\Users\marti\OneDrive\Dokumenty\00-MM\04 doku ai-prompts.ai.md.dir\efe9\cistic-viktor...file-70INinoGYUvBEN6r4uLCRvlS-20240518_144501.jpg
+  - ###### - .isti.-viktor
+  - ###### - diigo.comusermartin12333query...toalety\a...isti.-viktor....nonru...diigo.comusermartin12333query=toalety.md
+  - #    ahk   f12 
+  - ## - C:\Users\marti\OneDrive\Dokumenty\00-MM\autohotkey.com\AutoHotkey.f9.ahk.f8.md
+  - ###### -   - file:///C:\Users\marti\OneDrive\Dokumenty\
+  -   - ###### -   - file:///C:\Users\marti\OneDrive\Dokumenty\AutoHotkey.f5.v1.ahk
+  - #IfWinActive ahk_exe code.exe
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+  -   - # 251126.00 Norton-analogy in editing
+  - # f16 norton text Data Export
+  -   - # 251126.00.Norton-analogy.in.text-editing.f16.dir
+  -   - # 251126.00.Norton-analogy.in.text-editing.f16.dir
+- # now try f12 from clip to 00, and vice versa, and see if it works in both directions  - vscode-emacs-friendly
+- ###### 1607 dirty idea ... use f12 for just alt-tab ...  for ^c alt tab ^v  with a blank line- # now try f12 from clip to 00, and vice versa, and see if it works in both directions
+  - - # now try f12 from clip to 00, and vice versa, and see if it works in both directions
+  - ###### - 1607 dirty idea ... use f12 for just alt-tab ...  for ^c alt tab ^v  with a blank line
+  - - ###### 20261025 1026 21:17
+  - - ###### f12 no paste,  ^f12 does paste
+   - ###### OR todo_is_also_notifiede_at_mobile
+- ######   OR amobnotify2fsdkjfhs  OR OpenAI OR ChatGPT
+  - ###### - https://mail.google.com/mail/u/0/#settings/filters
+- ###### Pacifik - Velrybářská výprava 3311 x
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+  - ###### - Free Beat Finder — Detect Beats & Downbeats Online | Cuty.ai
+  - ###### - P-Code examples
+  -   - ###### - Free Beat Finder — Detect Beats & Downbeats Online | Cuty.ai
+- ###### grep *clipboard_log*
+- # ^a ^c 255 chars 
+- #    ||: repeatSpace :||
+- # // ℹ️ℹ️🆘⚠️ before ..AI Cowork ..User really should TURN OFF .rrr.AUTO-CLICK .rrr IN RSIGUARD 20261017
+- #  //// links for M.M. .. file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\
+- ###### --- todo slightly increase the 255 
+- ###### file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\15-notgrep--hand.selected-aaa.txt.md
+- # on splitting the clipboard log into the old and new parts
+- ###### file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\00044-SCRIPTS\03-GREP-clipb.f5.sh
+  - ###### 1027 test splitting to - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261025.clipboard_log.rr.n8.txt.md
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\MOVE VERY OLD TO doku .. ClipboardChange.rr.n8.dir
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\z.repeatSpace\Dydovič Pavel - Bláznova ukolébavka text a akordy na YouSongs.cz.md
+- ######   píseň můj čas texty.md
+  - - # #bug BOM is  why is this line not grepped
+- #    𝄆 repeatSpace 𝄇
+- #    ||: repeatSpace :||
+- # // ℹ️ℹ️🆘⚠️ before ..AI Cowork ..User really should TURN OFF .rrr.AUTO-CLICK .rrr IN RSIGUARD 20261017
+- # // ℹ️ℹ️🆘⚠️  User really should TURN OFF .rrr.AUTO-CLICK .rrr IN RSIGUARD 20261017
+- # // ℹ️ℹ️⚠️ IF .rrr OSU RUNS, OTHER APPS ARE SLOWED DOWN on my computer  
+  - - # #bug BOM is  why is this line not grepped
+- #    𝄆 repeatSpace 𝄇
+- #    ||: repeatSpace :||
+- # // ℹ️ℹ️🆘⚠️ User really should TURN OFF .rrr.AUTO-CLICK .rrr IN RSIGUARD 20261017
+- # // ℹ️ℹ️⚠️ IF .rrr OSU RUNS, OTHER APPS ARE SLOWED DOWN on my computer  
+- # #bug BOM is  why is this line not grepped
+- #    𝄆 repeatSpace 𝄇
+- #    ||: repeatSpace :||
+- # // ℹ️ℹ️🆘⚠️ User really should TURN OFF .rrr.AUTO-CLICK .rrr IN RSIGUARD 20261017
+- # // ℹ️ℹ️⚠️ IF .rrr OSU RUNS, OTHER APPS ARE SLOWED DOWN on my computer  
+- # // ℹ️ℹ️🆘⚠️ User really should TURN OFF .rrr .AUTO-CLICK .rrr IN RSIGUARD 20261017
+- # // ℹ️ℹ️⚠️ IF .rrr OSU RUNS, OTHER APPS ARE SLOWED DOWN on my computer  
+- ###### this is linked from  
+- #  //// links for M.M. .. file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\
+- ###### file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\15-notgrep--hand.selected-aaa.txt.md
+- # on splitting the clipboard log into the old and new parts
+- ###### CLOSE OSU 
+  - - ###### CLOSE OSU 
+  - - # #bug BOM is  why is this line not grepped
+- ###### this is linked from  
+- #  //// links for M.M. .. file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\
+- # on splitting the clipboard log into th
+  - - ######   píseň můj čas texty.md
+  - - # // ℹ️ℹ️🆘⚠️ before ..AI Cowork ..User really should TURN OFF .rrr.AUTO-CLICK .rrr IN RSIGUARD 20261017
+  -   - - # #bug BOM is  why is this line not grepped
+  - - #    ||: repeatSpace :||
+  - - # // ℹ️ℹ️🆘⚠️ before ..AI Cowork ..User really should TURN OFF .rrr.AUTO-CLICK .rrr IN RSIGUARD 20261017
+- #  //// links for M.M. .. file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\
+- ###### file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\15-notgrep--hand.selected-aaa.txt.md
+- # on splitting the clipboard log into the old and new parts
+  - - ###### file:/// 00044 scripts
+  - - ###### file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\00044-SCRIPTS\03-GREP-clipb.f5.sh
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\MOVE VERY OLD TO doku .. ClipboardChange.rr.n8.dir
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\z.repeat
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+  - # queen we will rock you drum tab beatbox "b b t -"
+  - # queen we will rock you drum tab 
+  - # queen we will rock you drum tab beatbox "b b - -"
+  - - ###### "web" app to show waveform mp3 for manual beat finding
+  - # We Will Rock You (MP3) – Queen – Supraphonline.cz
+  - # queen "we will rock you" drum tab "o o - -"
+  - # queen "we will rock you" drum tab "o o - -"
+  - # queen "we will rock you" drum tab "o o - -" site:github.com
+  - # queen "we will rock you" drum tab "o o - -" site:github.com
+  - # queen "we will rock you" drum tab "oo--" site:github.com
+  - # queen "we will rock you" drum tab "x x - -" site:x.com
+  - # queen "we will rock you" drum tab "x x " site:github.com
+  - # songwiki Drum Pattern Development
+  - # "songwiki" Drum Pattern
+  - # queen "we will rock you" 
+  - #IfWinActive
+- ######   píseň můj čas texty.md
+  -   - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\z.repeatSpace\Dydovič Pavel - Bláznova ukolébavka text a akordy na YouSongs.cz.md
+  - - ######   píseň můj čas texty.md
+  - #d                   {right 10} {s 10}{
+  - #d                 {home}  {right 10} {s 10}{
+  - #d                 {home}  {right 10} {s 30}{
+  - - # #bug BOM is  why is this line not grepped
+  - ###### - Your plan is canceled and won't renew. You'll continue to have access to ChatGPT Plus until Nov 27, 2026
+  - ###### - Free   - Account Type   - https://www.diigo.com/setting
+  - - ###### Nohavica Jaromír - Dokud se zpívá 3471 x
+  -   - - ###### Nohavica Jaromír - Dokud se zpívá 3471 x
+  - # groove Drums and Rhythm
+  - # github groove
+  - # wiki basic rock beat four on the floor beat money beat 
+  - # list of songs by rhythmic pattern
+  - # Basic Rock Beats Every New Drummer Should Learn - MKE Music Lessons
+  -   - # Basic Rock Beats Every New Drummer Should Learn - MKE Music Lessons
+  - # DrumGen Pattern Template v1
+- ###### w w 
+- ###### ^f12  
+  - ###### - ;  explorer     "C:\Users\marti\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup"
+  - ###### - Nohavica Jaromír - Dokud se zpívá
+- ###### ;Error:  Can't open clipboard for reading.
+  - - ###### Nohavica Jaromír - Dokud se zpívá 3471 x
+  - - ###### ^f12  
+  - # pre inst ogg?
+  - ###### respnt  - Web Media Extensions
+  - ###### - The Web Media Extensions package extends Microsoft Edge and Windows 10 to support open source formats commonly encountered on the web. By installing this Media Extension package, users will be able to natively play content delivered in the OGG container or encoded using the Vorbis or Theora codecs. 
+  -   - ###### respnt  - Web Media Extensions
+  - # musical notation for half-bars, half-measures
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+  - ###### - I am interested 
+- # ℹ️ I am interested 
+- #  I apologize ... sometimes I reply  ℹ️ in a week or 2
+- ## I am researching 
+- ###### ❔ smím napsat babičce
+  - - #  I apologize ... sometimes I reply  ℹ️ in a week or 2
+  - - ###### ❔ smím napsat babičce
+  -   - ###### - | B B ts -  B B ts - |
+  -   - ###### -  "Seven Nation Army" by The White Stripes, and "Take a Chance on Me" by ABBA. 
+  - - ###### songs help me to breathe
+  - - ###### song could help me to digest my meds 
+- - # 00. ℹ️  songs help me to breathe // lyrics: Alan Walker - Fake A Smile
+  - - # 01. 02. ℹ️ songs could help me to digest my meds // lyrics: still freaking out
+- ###### Jonas Brothers - 
+  - - # //// ℹ️ 20261111  musím na kontrolu na psychiatrii ... (doufám, že se mi podaří udržet moji váhu)
+  - # //// ℹ️ 20261111  musím na kontrolu na psychiatrii ... (doufám, že se mi podaří udržet moji váhu)
+  - # //// ℹ️ 20261111  musím na kontrolu na psychiatrii ... (doufám, že se mi podaří udržet moji váhu)
+  - # Nohavica Jaromír - Dokud se zpívá 3471 x
+  - # queen "we will rock you" drum tab "x x "
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+  -   - # Nohavica Jaromír - Dokud se zpívá 3471 x
+  -   - # Nohavica Jaromír - Dokud se zpívá 3471 x
+  - - # 01. 02. ℹ️ songs could help me to digest my meds 
+  - # byval worksp Browser Setup
+  - # musical notation for half-bars, half-measures
+  - # byval asi songwiki Drum Tabs & Resources
+  - # bug workspaces Beginner Drum Practice
+  - - # Nohavica Jaromír - Dokud se zpívá 3471 x
+  -  - ###### svatý Medard, můj patrón 
+  - - ###### podzemní prameny, potoky neznámé, slova jsou znamení, v
+  - # drum-patterns  "We Will Rock You" Queen
+  - ###### - https://drum-patterns.com/queen-we-will-rock-you/
+  - - # Nohavica Jaromír - Dokud se zpívá 3471 x
+  - # queen we will rock you drum machine
+  - ###### - Free drum patterns and beat loops for many music genres, including Breakbeat, - ###### Electro Funk, Hip Hop, House, Miami Bass, R&B, Reggae, Techno and more. This subbredit is a alternative place to share and discuss drum patterns shared on drum-patterns.com website. https://drum-patterns.com https://www.yo
+  - ###### - Started as an effort to bring back now defunct website 808.pixll.de. After successfully restoring around 400 drum patterns, I decided to make a website to archive and share them with others.
+- ######   -       sheetMusic: "https://www.songsterr.com/a/wsa/queen-we-will-rock-you-drum-tab-s16331",
+  - ###### - SnareDrum  = [ 0,0,0,0,1,0,0,0,1,0,0,0 ]
+  - ###### - Bdrum: | o o     o o     | o o   o o o      |  o o     o o      |  o o   o o o      |
+  - ###### - {"name":"drumbit","metadata":{"author":"","title":"Beatles Sgt. Pepper chorus beginning","remarks":""},"options":{"tempo":190,"swing":0,"kit":"1","effect":{"id":"0","level":0},"compressor":{"bypass":1,"threshold":-20,"ratio":4,"attack":0.0010000000474974513,"release":0.25,"knee":5},"lowpass":{"bypas
+  -   -  - ###### svatý Medard, můj patrón 
+  -   -   -  - ###### svatý Medard, můj patrón 
+  - ###### - https://www.songsterr.com/a/wsa/queen-we-will-rock-you-drum-tab-s16331
+  - # We Will Rock You Drum Tab by Queen | Songsterr Tabs with Rhythm
+- ######   - • Beatbox Kids – Speciální projekt a mobilní aplikace, která využívá beatbox jako nástroj pro rozvoj řeči, dýchání a rytmu u dětí (včetně knihy a videolekcí). Podrobnosti najdete na oficiálním webu Beatbox Kids.
+  - # beatboxing songs for kids - Hledat Googlem
+  - ###### - 9. 8. 2026 — Free Community Edition software for audio to MIDI drums, local drum transcription, and reviewable five-line notation evidence.
+  - ###### - Gaurav Gambhir shares his journey with beatboxing, from being influenced by hip-hop culture to becoming India's first bathroom beatboxer and gaining recognition ...
+  - - # Nohavica Jaromír - Dokud se zpívá 3471 x
+  - ###### - Pass The Sound is a shared learning resource, offering warm-up, skills, creative, and workshop exercises for musicians to use whilst facilitating group music-making contexts. This is our channel for learning and inspiring. 
+  - ###### - THE PERCUSSION SHOW - Street Jamming Vol.1
+  - ###### - 7) LÁSKO MÁ, JÁ STŮŇU – (K. Svoboda)
+  - ###### - A British blogger, Robb Knight had created a page where people were listing their default apps in all kinds of categories. I wanted to get on the fun. I'd been working in the Apple/Mac/iOS space since the late 90s and except for the short break after retirement, I'd always been fascinated by softwar
+  - # How Obsidian Cured My Depression, Saved My Job and Gave Me a Purpose : r/ObsidianMD
+- ###### I took up bass guitar, I'll be starting lessons soon, and I'm thinking of setting up section of my vault for it. I'd love to see examples of how any music students set up their vaults for both theory and practice :-) --- ## Comments > **Personal
+- ###### Search variables...
+  - ###### - obsidian web clipper template .. Note location The folder or path of the note. ... can I set the folder "" or "." 
+  - ###### - my_index_t
+- ###### rsiguard bug again,  mouse locked but keyboard unlocked
+- ###### 00.0111--songs--music--lyrics----písně--texty\.gitignore
+  - ###### - C:\Users\marti\OneDrive\Dokumenty\00-MM\vscode\copyn8dir\n8..vsco..settings.json
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\.vscode\settings.json
+- ######        rrr .doku!           - C:\Users\marti\OneDrive\Dokumenty\0111--~1\0-rrr--- ⚠️❕🎵ℹ️⏰🆘▶️➡️🔰🙏❤️ 0 rrr YouSongs.cz.md
+  - - ######   - • Beatbox Kids – Speciální projekt a mobilní aplikace, která využívá beatbox jako nástroj pro rozvoj řeči, dýchání a rytmu u dětí (včetně knihy a videolekcí). Podrobnosti najdete na oficiálním webu Beatbox Kids.
+  -   - ###### - 9. 8. 2026 — Free Community Edition software for audio to MIDI drums, local drum transcription, and reviewable five-line notation evidence.
+  -   - ###### - Gaurav Gambhir shares his journey with beatboxing, from being influenced by hip-hop culture to becoming India's first bathroom beatboxer and gaining recognition ...
+  - - ###### I took up bass guitar, I'll be starting lessons soon, and I'm thinking of setting up section of my vault for it. I'd love to see examples of how any music students set up their vaults for both theory and practice :-) --- ## Comments > **Personal
+  - - ###### Search variables...
+- ######  file:///C:/Users/marti/OneDrive/
+  -   -   - ###### - 9. 8. 2026 — Free Community Edition software for audio to MIDI drums, local drum transcription, and .aaa reviewable five-line notation evidence.
+  -   -   - ###### - Gaurav Gambhir shares his journey with beatboxing, from being influenced by hip-hop culture to becoming India's first .aaa bathroom beatboxer and gaining recognition ...
+  - ## Artist: {{selector:.album_info td|slice:1,2}}
+  - ##### Type: {{selector:.album_info td|slice:1,2}}
+  -   - - ######   - • Beatbox Kids – Speciální projekt a mobilní aplikace, která využívá beatbox jako nástroj pro rozvoj řeči, dýchání a rytmu u dětí (včetně knihy a videolekcí). Podrobnosti najdete na oficiálním webu Beatbox Kids.
+  -   -   -   - ###### - 9. 8. 2026 — Free Community Edition software for audio to MIDI drums, local drum transcription, and .aaa reviewable five-line notation evidence.
+- ###### schema:@WebPage:breadcrumbs.itemListElement[0].position
+- ###### schema:@Article:sameAs
+- ###### schema:@Article:mainEntity
+- ###### Search variables...
+- ###### /:user_id/:repository
+- ###### /<user-name>/<repo-name>
+- ###### meta:name:twitter:site
+  - - # Nohavica Jaromír - Dokud se zpívá 3471 x
+  - ###### - https://github.com/digital-gardens/Martin-Milan/tree/main/20-------20260519-attempt-move-repo/sort-order/!.LINKS
+  - ###### - https://github.com/digital-gardens/Martin-Milan/tree/main/20-------20260519-attempt-move-repo/sort-order/-.LINKS
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+  - - ###### --..0001.README.LINKS.publ.dir
+  - - # --..0001.README.LINKS.rrr.rrt
+  - - # --..0001.README.LINKS.rrr.rrt
+- ###### 20261102 oops edit
+ - ### U(n) is a Lie group
+- # // ℹ️ at night .. scheduled sending ... not in whapp, yes in gchat
+ - ###### // so i finally got around 🎵  to do some
+- ###### // highlighting and annotating
+  - ###### // of your messages from 10/28/2026 
+ - # // in my vscode // in a markdown file
+- # // btw, i have a git bash script, that saves to github only the lines, that ℹ️  start with `- #` 
+- ### ///// the script uses grep on  files in C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\
+- # // ℹ️ and, as usual, some of the lines in my vscode are written by, or finished by, an AI
+ - ###### I started vigorously studying Machine Learning mechanisms again after a long drought of no ML progress (I switched to different domains, the last time I opened a PY file that was about ML was from a tutorial in december).
+- ###### // by the way, I am a fan of Andrej Karpathy, and I joined his Discord server 
+  - ###### but my Triton knowledge is a bit scuffed. This test with the AIs was entirely for study purposes)
+ - ###### ###### // btw, i tried 2 times to learn about Lie Algebras - ###### 20261102 oops edit
+- ###### // but  I know what is a geometric algebra, and a tensor algebra
+- ###### // btw, I like to collect morphisms... 💚... some of my favorite morphisms are
+- ###### // the monomorphism of the complex numbers to matrices // that correspond to multivectors in the geometric algebra G2
+- ###### //the monomorphism of the quaternions to complex matrices // that correspond to multivectors in the geometric algebra G3
+- ###### // or maybe he is a MoE (mixture of experts) model (?) that has multiple personalities and switches between them based on the context of the conversation. (?) This can lead to inconsistent behavior and responses, as different "personalities" may have different knowledge, biases, and communication styles. (?)
+- ###### // and that reminds me  about the book Society of Mind by Marvin Minsky, which describes the mind as a collection of interacting agents, each with its own specialized knowledge and abilities. 
+- # ^a ^c 255 chars 
+- #    ||: repeatSpace :||
+- # // ℹ️ℹ️🆘⚠️ before ..AI Cowork ..User really should TURN OFF .rrr.AUTO-CLICK .rrr IN RSIGUARD 20261017
+- #  //// links for M.M. .. file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\
+- # --- todo slightly increase the 255
+  -   - - # --..0001.README.LINKS.rrr.rrt
+  -  # 20261031 hierarchy of  ~interfaces ... philosophically ... of a person using the internet
+  -  # hierarchy of  ~interfaces ... philosophically ... of a person 
+  - - # 20261031 hierarchy of ~user ~interfaces ... philosophically
+  -  # 20261031 hierarchy of  ~interfaces ... philosophically ... of the internet
+  -  # hierarchy of  ~interfaces ... philosophically ... of a person 
+  - # hierarchy of ~interfaces ... philosophically ... of a person ... ordered by reaction time 
+  - ###### scheduled sending ... not in whapp, yes in gchat
+  -   - ###### // your messages from 10/28/2026 
+- ###### // so i finally got around to do some annotating
+  - ###### // of your messages from 10/28/2026 
+ - ###### // in my vscode
+  - - # // ℹ️ and as usual, some of the lines in my vscode are written or finished by an AI
+  - - ######   - • Beatbox Kids – Speciální projekt a mobilní aplikace, která využívá beatbox jako nástroj pro rozvoj řeči, dýchání a rytmu u dětí (včetně knihy a videolekcí). Podrobnosti najdete na oficiálním webu Beatbox Kids.
+  -   - ###### - Gaurav Gambhir shares his journey with beatboxing, from being influenced by hip-hop culture to becoming India's first bathroom beatboxer and gaining recognition ...
+  -  - ###### // so i finally got around 🎵  to do some
+ - ###### // so i finally got around 🎵  to do some
+- ###### // highlighting and annotating
+  - ###### // of your messages from 10/28/2026 
+ - # // in my vscode // in a markdown file
+- # // btw, i have a git bash script, that saves to github only the lines, that ℹ️  start with `- #` 
+- ###### most simple bases for periodic functions, that are discretized and quantized
+- ###### discrete fourier transform (DFT) is a mathematical technique used in signal processing and image analysis to convert a discrete signal from the time domain into the frequency domain. It allows us to analyze the frequency components of a signal, which can be useful for various applications such as filtering, compression, and feature extraction.
+ - ### U(n) is a Lie group
+  - - ###### 20261102 oops edit
+  -  - ###### ###### // btw, i tried 2 times to learn about Lie Algebras - ###### 20261102 oops edit
+  -   - ###### but my Triton knowledge is a bit scuffed. This test with the AIs was entirely for study purposes)
+  -  - ###### ###### // btw, i tried 2 times to learn about Lie Algebras - ###### 20261102 oops edit
+  - - ###### simple rhythm 
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+- # what is "replicative system" in (ai prompt) How could I turn what we've been doing in this thread into a replicative system?
+  - # Focus My Energy
+  - # Focus My Energy
+- ###### Match the user's workload to their current mental bandwidth by classifying tasks
+  - ###### - https://gemini.google.com/customize/skills
+- ######    - focus-my-energy
+- ###### C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\GEM's become Skills focus-my-energy.md   -  - https://gemini.google.com/customize/skills
+  - # DIP WINDOW lunch
+  -         - ###### `Sharp`, post-lunch 1:30–3:30 PM → `Steady / Dip`, late Friday afternoon
+  -         - ###### `Sharp`, post-lunch 1:30–3:30 PM → `Steady / Dip`, late Friday afternoon
+- ######   - An intriguing mission to L1 has caught my eye, one with implications for solar sail development as well as climate issues here on Earth. But the research on that story is taking longer than I anticipated, so for today I want to cut to a brief account of the new dwarf planet candidate in the outer So
+- ###### [^ ] extra rozpustny 
+- ###### Vest Pivečka solené 80g
+- ###### Domácnost a Zahrada - Sádra bílá plastická 1 kg1 kg
+- ###### Domácnost a Zahrada - GERA S1 SR polobotka černá/šedá 461 ks
+- ###### Domácnost a Zahrada - Kartonové rozlišovací pásky Economy
+- ###### Domácnost a Zahrada - Soudal Akrylový tmel na sádrokarton280 ml
+- ###### Domácnost a Zahrada - Pistole zavlažovací kruhová 8 funkcí s příslušenstvím - sada 4ks Garvia4 ks
+- ###### Domácnost a Zahrada - Přepravka skládací 47,5x35x23,6cm 32l různé barvy32 l
+  - # cistic-viktor - Hledat Googlem
+  - # cistic-viktor - Hledat Googlem
+  - # 008 private, aaaa, 🏥 nemocnice, KPZ, CORE, Shipko akatyzie dyskinezie, Antidepresiva antidepressants. kde je v pokoji. where is in room. #velaxin #24A5 - Google Photos
+  - # 008 aaaaa 250825 skupina meta-informace: kde najít jiné informace: webové odkazy 250825 - Google Photos
+  - # 245f Čistič-Viktor AAAAa 244m
+  - # 008 🎵  aaaaa 250825 skupina meta-informace: kde najít jiné informace: webové odkazy 250825 - Google Photos
+  - - ###### Vest Pivečka solené 80g
+  - - ###### Vest Pivečka solené 80g
+  - - ###### Vest Pivečka solené 80g
+  - ###### - kill -Force -Name RSIGuard -Verbose -Debug
+  - ###### - mkdir d:\z03--PRISTE-RADEJI-NE-MV-PATH1-NIC----VIZ-SYSTEM32
+  - ###### - mkdir d:\z02--PRISTE-RADEJI-TOTALCMD64---but-not-from-.admin.-shell
+- ###### source: "https://github.com/digital-gardens/Martin-Milan/blob/main/powershell-f8/20261105-adm-pwsh--minor-mistake/ConsoleHost_history.txt"
+  - # ghd anomalies
+  - # is:issue "the file is empty" Issues · desktop/desktop
+- ###### source: "https://github.com/desktop/desktop/issues?q=is%3Aissue+%22the+file+is+empty%22"
+  - ###### - 03.Annotations\is issue the file is empty Issues · desktop desktop.md
+  -   - - ###### - Python 🐍, Základy C++, SQL
+- ###### description: "Matematika vyprávěná tak, jak vznikala: nejdřív otázka, potom člověk, který si ji položil, pak myšlenka a teprve nakonec vzorec."
+  - ###### - beatbox cover of popular songs  
+  - ###### - 👵 Domácí zdravotní péče a pečovatelská služba
+- ###### source: "https://www.praha16.eu/mestska-cast/socialni-sluzby-seniori-zdravotnictvi/zdravotnicka-zarizeni/"
+  - ###### - Pokud máte zájem současně o aplikaci vakcíny na covid-19, je potřeba se telefonicky či emailem domluvit (Covid se bude objednávat zvlášť dle zájmu)
+  - ###### - Lékaři: MUDr. Irena Spilková, MUDr. Jan Spilka
+  - ###### - V době naší nepřítomnosti nás zastupuje:
+  - ###### - Prosíme tedy, abyste si vlastní obsah telefonátu rozmysleli a hlavně připravili, tedy co vlastně zamýšlíte řešit. Pokud potřebujete recepty, tak pro koho, jaké, případně jaké máte dávkování a sílu jednotlivých léků. Pokud chcete vyřídit neschopenku: od kdy a adresu zaměstnavatele - nikoliv pobočku, 
+  - # Ordinační hodiny MUDr. Krausové - Google Gemini
+  - ###### - https://myaccount.google.com/language
+  - ###### - Ve kterých stádiích Alzheimerovy nemoci..může mít smysl..psát si poznámky na papír nebo do sešitu 
+- ######   - MUDr. Radmila Krausová Adresa: Sídliště 1100, Praha-Radotín (stejné patro, naproti chirurgii) Telefon: 257 912 195 E-mail:
+  - ###### - https://www.idnes.cz/praha/zpravy/tisnova-linka-pomoc-zdravotnik-pohotovost-zachranna-sluzba.A250115_091555_praha-zpravy_idh
+  - ###### - Málokdo ví, kam volat, když nechce zatěžovat tísňovou linku záchranné služby. Číslo 800 888 155 na konzultační call centrum, které vzniklo v roce 2009 jako doplněk k tísňové lince, je totiž těžké dohledat.
+  - - ##### - #aaa Bmp 130 1. sloka Dávám sbohem všem břehům proklatejm který v drápech má ďábel sám, bílou přídí šalupa My Grave míří ...
+- ## 20260929 new era   a.music.cs   a..czec
+  - - ###### source: "https://www.praha16.eu/mestska-cast/socialni-sluzby-seniori-zdravotnictvi/zdravotnicka-zarizeni/"
+  - - ######   - MUDr. Radmila Krausová Adresa: Sídliště 1100, Praha-Radotín (stejné patro, naproti chirurgii) Telefon: 257 912 195 E-mail:
+  - - ##### - #aaa Bmp 130 1. sloka Dávám sbohem všem břehům proklatejm který v drápech má ďábel sám, bílou přídí šalupa My Grave míří ...
+  - # will be scheduled to run in the foreground, so that the output can be seen in the terminal window
+  - #yy
+  - # file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\0111--songs--music--lyrics----písně--texty\0004   0111 weigh high    20260813.md
+  - # aaa .F5 	file WILL BE SCHEDULED TO RUN FROM HODINOVY
+  - # file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\0111--songs--music--lyrics----písně--texty\0004   0111 weigh high    20260813.md
+  - - ###### *Dmi*, 3/4 rytmus: 230 bpm |: Lalalalalálala, lalalalalálála Lalalalalalalá, lá :| 1. Nebe je modrý a zlatý, bílá ...
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+  - #  - Special characters including : | { } ( ) ' " should be escaped with a backslash when used in the search term, e.g. \: to search for a literal colon.
+  - - ##### - #aaa Bmp 130 1. sloka Dávám sbohem všem břehům proklatejm který v drápech má ďábel sám, bílou přídí šalupa My Grave míří ...
+  - # 20261108
+  -   - # 20261108
+  - ## Písně lidu fyzikálního
+  - - # aaa 
+  - - ##### - #aaa Bmp 130 1. sloka Dávám sbohem všem břehům proklatejm který v drápech má ďábel sám, bílou přídí šalupa My Grave míří ...
+  - ### ČlověkLogici a modisté středověkých univerzit.
+  - ###### - source: "https://www.yousongs.cz/MostPlayed.aspx?Page=2"
+  - #INDENT#
+  - ### VzorecNic není jméno.
+  - ### ČlověkVídeňský kroužek a pražský profesor.
+- # so there are websites that let you search through all the code on GitHub? 
+- # so there are websites that let you search through all the code on GitHub? 
+- # so there are websites that let you search through all the code on GitHub? 
+- ###### i mean.. i am a hobbyist. i would like to *grep* through  the public code on GitHub for certain patterns. which websites allow me to do that? i know GitHub has a search bar but ... does it really support regex?????   - - ###### i mean.. i am a hobbyist. i would like to *grep* through  the public code on GitHub for certain patterns. which websites allow me to do that? i know GitHub has a search bar but ... does it really support regex????? 
+  - - ###### i mean.. i am a hobbyist. i would like to *grep* through  the public code on GitHub for certain patterns. which websites allow me to do that? i know GitHub has a search bar but ... does it really support regex????? 
+  - - ###### i mean.. i am a hobbyist. i would like to *grep* through  the public code on GitHub for certain *regex* patterns. which websites allow me to do that? i know GitHub has a search bar but ... does it really support regex????? 
+- ######  so there are search engines that let me do a *regex* search through all the public web pages?  - - ######  so there are search engines that let me do a *regex* search through all the public web pages?
+  - - ###### #aaa Když máš srdce zjihlé, Když máš potíže, tak dej cihlu k cihle, těsto do díže. Upeč třeba chleba, postav třeba zeď, ...  
+- # emoji-simple-Bliss-symbols-2026
+  - - # emoji-simple-Bliss-symbols-2026
+- ###### Blissymbol word-order is backwards, so the emoji sequence for "bridge" would be 🌉🔣, not 🔣🌉. The first emoji is the main concept, and the second is the grammatical marker.
+  - - ###### Blissymbol word-order is backwards to English and Japanese, so the emoji sequence for "bridge" would be 🌉🔣, not 🔣🌉. The first emoji is the main concept, and the second is the grammatical marker.
+  - - # *C* Flétna: Kolik mám ještě dní, než přijde poslední, jak dlouho budu zpívat a hrát, kolik je na zemi cest, ...
+- ## opus 5.5 medium
+  - - ## opus 5.5 medium
+  - - ## opus 5.5 medium
+  - - ###### prompt 1 
+  - - ###### 1. Jedu takhle tábořit Škodou 100 na Oravu, spěchám proto, riskuji, pro jíždím přes Mo ravu. Řádí tam to stra ...
+  - - ###### [x] * 
+  - ## maybe for human readers.. a few example lines from the dictionary first, then the abstract notation rules, then the dictionary itself.
+  - - ###### *G*, bpm 138 Z kraje týdne málo jsem ti vhod ve středu pak ztrácíš ke mně kód sedmý den jsem s tebou i když sám osmý ...
+  - - ###### *G*, bpm 138 Z kraje týdne málo jsem ti vhod ve středu pak ztrácíš ke 
+- ###### wiki .. vadné držení těla    - - ###### wiki .. vadné držení těla  
+  - # špatné držení těla a nechutenství
+  - # špatné držení těla a nechutenství
+  - - ###### site:wikipedia.org .. "vadné držení těla"
+  - - ###### příručka pdf .. "vadné držení těla"
+- ###### difference between personal knowledge management and personal information management
+- ###### connectionism wiki    - - ###### connectionism wiki  
+  - # blissymbolics examples
+  - ## autohotkey VERSION2.. #aa reloaded  ----------------  
+  - # gh md spojence Nohavica 
+  -   - ###### - blog ....... You CAN live well with dementia. In this blog, I document my journey into dementia and show h…
+  - # Blissary Bliss Dictionary ... the 3 symbols for "of"
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+  - - ###### neurodiverse and obsidian
+  -   - ## autohotkey VERSION2.. #aa reloaded  ----------------  
+  - - #
+  -   - - ## opus 5.5 medium
+- ###### I would like to know, which files changed 
+- # /beginner/ ... Obsidian Clippings and AI
+- # /beginner/ ... Obsidian Clippings and AI
+- ###### are there blog posts that discuss the use of AI agents in Obsidian Clippings?
+- ###### I am a retired beginner, and a hobbyist. I have to start with something much simpler
+  - - ###### I am a retired beginner, and a hobbyist. I have to start with something much simpler
+  - ##
+  - - ###### Kolik je smutného když mraky černé jdou lidem nad hlavou smutnou dálavou já slyšel příběh, který velkou pravdu měl ...
+  - ###### - Post by @karpathy on X
+  - ###### - Comparing saved/named tab groups in Google Chrome with Microsoft Edge Workspaces reveals two different approaches to managing multiple project contexts, sessions, and heavy browser use.
+- ###### source: "https://www.ghisler.ch/wiki/index.php/Command_line_parameters"
+  - ###### - The ceiling arrives fast. Groups stay in the tab strip rather than swapping contexts, there is no per-project window state, and nothing exists outside Chrome. Group-level workflows are covered in depth in the dedicated Chrome tab group guides rather than here.
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+  - ###### - ・Need to change the registry
+  - ###### - ・Need to install Node.js
+  - ###### - pre 20261114   commit doku  fail
+ - ###### execPath: 'C:\Users\marti\AppData\Local\GitHubDesktop\app-3.6.10\GitHubDesktop.exe'
+  - # - pre 20261114 ...  ^c  ;  aaa  menu .copy as path
+  - ###### alt m p
+  - # but # not ignore my publ  files
+- ######   - C:\Users\marti\OneDrive\Dokumenty\00-MM\git\git..problem..doku..20261114.md
+  -   - ###### - pre 20261114   commit doku  fail
+- ###### code "C:\Users\marti\OneDrive\Dokumenty\00-MM\autohotkey.com\how to associate .ahk1 with AutoHotkeyU64.exe  .md"
+  - ###### - Olympic - Osmý den
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+  - #^space::  ; Win+Ctrl+
+  - #If false
+  - #If false
+- ## autohotkey VERSION2.. #aa reloaded  ----------------  
+  - #IfWinActive ahk_exe totalcmd64.exe
+  - #Requires AutoHotkey v2.0
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - #Requires AutoHotkey v2.0
+  - #Requires AutoHotkey v2.0
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ###### now , in ahk2, is it possible  to `include` (?) the file f12.ahk   in the parent ...
+  - #Requires, #Warn and SendMode "Event" are repeated in f12.ahk, but they match the parent’s settings, so the repeats are harmless.
+- ###### in ahk v1 and v2, I would like to have a global variable,
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - #Include %A_ScriptDir%\f12.ahk
+- ###### in ahk v1 and v2, I would like to have a global variable,
+- ###### kdyz se nacancam 
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - # but
+  - # but
+- ###### #bug aaa 0332 
+  - - ###### Šel včera městem m###### už a šel po hlavní třídě, šel včera městem muž a já ho z okna viděl, na flétnu chorál hrál, znělo ...
+- ###### #- #TODO 
+- ###### prefer user ins
+  - # how to disable cursor blinking
+  - # // I am a retiree, a beginner, a hobbyist
+  - # select, ctrl-L (^l)  , /   , @
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - - ###### Šel včera městem m###### už a šel po hlavní třídě, šel včera městem muž a já ho z okna viděl, na flétnu chorál hrál, znělo ...
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ###### marti@MB-PC MINGW64 ~/OneDrive/git-bash-dotfiles $ ./mymyrsync.sh
+- ###### nnnn '/c/Users/marti/AppData/Roaming/Antigravity/GPUCache/data_1' -> '/c/Users/marti/OneDrive/Dokumenty/00-MM/tar-exe/c/Users/marti/AppData/Roaming/Antigravity/GPUCache/data_1'
+  - ###### - Press Ctrl + Shift + U (or go to the top menu: View › Output).
+  - ###### - http: TLS handshake error from 127.0.0.1:63525: EOF
+  - ###### - Antigravity IDE uses an internal security certificate to let the editor talk to its own local Language Server engine (127.0.0.1).
+  - ###### - In the version you currently have installed (version 2.5.5), that built-in certificate reached its expiration date.
+- ###### 2026-11-15 19:33:44.269 [info] (Antigravity IDE) 2026-11-15 19:33:44.268 [ERROR]: LS check error: [internal] certificate has expired
+  - # - Look for and click Check for Updates....
+  - - # agy upd cert 
+- ###### devtools / elements / accessibility tab / show accessibility tree /  click the root / ^a ^c 
+- ###### RootWebArea "Demo page with accessibility issues" focusable: true focused: true url: https://microsoftedge.github.io/Demos/devtools-a11y-testing/#sheep
+    - ######  StaticText "00:08:19"         InlineT     - alert "" atomic: true
+  - ###### - RootWebArea "YouSongs.cz - písničky na kytaru a ukulele s texty a akordy" focusable: true url: https://www.yousongs.cz/registered/UserSettings.aspx
+  - - ###### Šel včera městem m###### už a šel po hlavní třídě, šel včera městem muž a já ho z okna viděl, na flétnu chorál hrál, znělo ...
+- #  wiki   vscode tasks , snippets , extensions , settings , keybindings , launch.json , tasks.json , settings.json , snippets , keybindings.json 
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ###### alternativeto  totalcmd
+ - ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - - ###### alternativeto  totalcmd
+  - #bodyContent
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - - # wiki vscode tasks , snippets , extensions , settings , keybindings , launch.json , tasks.json , settings.json , snippets , keybindings.json
+  - # 20261117-vscode-launch-tasks.md
+  - ###### -   - "Associate with..." doesn't work when the user used at least once the context menu function "Open with" - "Always open with". Windows then blocks the change of file associations, so programs and installers can't grab a file association which a user has explicitly changed. In this case, you can o
+  - ###### - Může obsahovat stopy mléka.
+  - ###### - Tv Noe – televize dobrých zpráv
+  - # test .. text lines
+  - ###### - Měli jste problém se zbožím? Moc nás to mrzí. Můžete ho reklamovat na pár kliků do 17. 11. 2026.
+  - ###### - Prantl Tokajská klobása
+  - ###### - Nowaco Zelný salát červený Coleslaw
+  - ###### - Madeta Jihočeský Eidam sýr 20%, plátky
+  - - ###### Keep 20261117.sh saved with LF line endings (not Windows CRLF), otherwise Git Bash reports \r: command not found.
+  - - ###### powershell quoting quirks?
+  -   - # test .. text lines    .    
+  -   - # test .. text lines    .    
+  -   - # test .. text      lines    .    
+  -   - # test .. text      lines    .    
+  -   - # test .. text      lines    .    
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  -   - # 1 ; ls a* ; 15 
+  - # 1; ls a* ; 15
+  - ###### -   - - - 111; ls  b* 
+  - # 20261027 *.clipboard_log.*
+- ###### dir "C:\Program Files\WSL\*.exe"
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+   - ###### &  "C:\Program Files\totalcmd\TOTALCMD64.EXE"  /?
+- # pure-math-view-of-programming-languages.md
+  - - # pure-math-view-of-programming-languages
+  - - # pure-math-view-of-programming-languages.md
+  - - # pure-math-view-of-programming-languages.md
+  - # experiment.. constructing a category for a dynamically typed programming language (e.g. JavaScript)
+  - # experiment.. constructing a category for a dynamically typed programming language (e.g. JavaScript)
+  - ###### - C:\Users\marti\OneDrive\Dokumenty\00-MM\a..categories-in-math\20261118-pure-math-view-of-programming-languages.md
+  - ###### - - related to B_2
+  - ###### - A web shell implementation for VS Code for the Web based on WASM technology to execute Unix commands like ls or cat.
+  - ###### -  online, heise (2025-10-31). "Open VSX: Eclipse Foundation Draws Consequences from GlassWorm Attack". Developer. Retrieved 2026-06-19.
+- ###### totalcmd
+- ###### > Loads a list of files/folders from the given text file into the file panel, same as the LOADLIST0 button bar command.
+- ######   - Instead, it relies on the GNOME Virtual File System (GVFS).
+  - ###### - Allow Zombies: If enabled, non-existent or currently unavailable items are also listed. And a number
+  - ###### - BUT NOTE: Like all Paper Folder files this file will be overwritten whenever the Paper Folder is saved
+  - ###### - Exception: Allow Zombies (see above) is enabled.
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  -   - ###### - terminal.integrated.profiles.windows.PowerShell.path
+  - - ###### tc --help 
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - ###### - function totalcmd { & 'C:\Program Files\totalcmd\TOTALCMD64.EXE' /O @args }
+  - ###### - A quoted path with a trailing backslash (`"C:\dir\"`) is passed correctly in PowerShell 7.3+;
+  - ###### - C:\Users\marti\OneDrive\Dokumenty\PowerShell\profile.ps1
+  - ###### - bash "C:\Users\marti\OneDrive\git-bash-dotfiles\mymyrsync.sh"
+  - ###### - BUG-20261118-GITIGNORE-gitignore.md
+  - # todo
+  - ###### - totalcmd "C:\Users\marti\OneDrive\Dokumenty\7Clippings"
+  - # BUG-20261118-GITIGNORE-gitignore.md
+  - # btw, BUG-20261118-GITIGNORE-gitignore.md
+  - - # Kolik je smutného když mraky černé jdou lidem nad hlavou smutnou dálavou já slyšel příběh, který velkou pravdu měl ...
+  - - # *G*, bpm 138 Z kraje týdne málo jsem ti vhod ve středu pak ztrácíš ke 
+  - - # Šel včera městem m###### už a šel po hlavní třídě, šel včera městem muž a já ho z okna viděl, na flétnu chorál hrál, znělo ...
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - ###### - pre-xy
+- ###### source: "https://en.wikipedia.org/wiki/XYplorer"
+  - ###### - set __COMPAT_LAYER=RunAsInvoker
+- ###### start "" "XYplorer64_28.40_Install.exe"
+  - #e:: Run, XYplorer
+- ###### allegedly not modif
+- ###### ....snad nepisou do pathu
+  - ###### - C:\Program Files\XYplorer
+  - ######" - pre sams
+  - - ###### 20 let písniček 
+  - - ###### 011 0404   
+  - # po sams drv 
+  - # C:\Users\marti\OneDrive\Dokumenty\00-MM\Total-Commander--ghisler.com\totalcmd-short-name-in-pwsh.md
+  - # milan.bok.75@gmail.com
+  - # can a malicious vscode extension send fake keyboard events to other applications?
+  - # can a malicious vscode extension send fake keyboard events to other applications?   // my  topic 20260527 , 20260707
+  - # can a malicious vscode extension send fake keyboard events to other applications?   // my  topic 20260527 , 20260707
+  - # chromium sandbox under Windows
+- ######  btw, does python have a sandboxed environment?  ... something like node --permission
+  - # btw, how much sandboxing is there for MS store apps?  ... can they send fake keyboard events to other applications?
+- ###### btw, if a malware is running as root 
+- ###### I have 100 Edge workspaces, each with its own set of tabs related to 1 topic
+  - ###### - The --launch-workspace="<ID>" flag still works on Windows, though Microsoft retired WorkspacesCache in the 2026 Workspaces v2 sync migration.
+- ###### can i access the Edge Sync LevelDB database from edge devtools?  ... and can i read the workspace GUIDs from there?
+  - - # can vscode.dev connect to a container?
+  - - # 20261121 todo mitiga secu prb not mount .git
+- ###### msedge  --help  
+- #  in the file    - C:\Users\marti\OneDrive\Dokumenty\0111--~1\5.Clippings\edge flags.w.md
+- #
+- ##
+- ######  
+  - - ## (Level 2 — Very high importance / Actionable): Used very sparingly for things you really want to use or visit immediately, like Workspace Pinning and the edge://settings/ai link.
+  - - ## (Level 2 — Very high importance / Actionable): Used very sparingly for things you really want to use or visit immediately, like Workspace Pinning and the edge://settings/ai link.   
+  - - ### (Level 3 — High interest): Features that genuinely excite you or directly improve your workflow, such as WebNN API, Explain Console errors with Copilot, and Workspaces Emoji.
+  - - ### (Level 3 — High interest): Features that genuinely excite you or directly improve your workflow, such as WebNN API, Explain Console errors with Copilot, and Workspaces Emoji.   
+  - - ###### (Level 6 — Subtle bookmark / "On my radar"): Your most frequent tag. It acts as a light highlight for anything worth noticing—from Auto Dark Mode and the Prompt API to the reminder about restarting Edge.
+  - - ###### (Level 6 — Subtle bookmark / "On my radar"): Your most frequent tag. It acts as a light highlight for anything worth noticing—from Auto Dark Mode and the Prompt API to the reminder about restarting Edge.   
+  - ######  - 🎵 The Beatles – Every Little Thing (because every little # counts!)
+- ###### workspace emoji
+- ###### workspace pinning
+  - #edge-window-tab-manager
+  - ###### - To apply feature flags to Chrome, append them to the end of the - ######  executable path when launching the browser from a command prompt. For example, running chrome --enable-features=Feature1,Feature2 launches a session with those capabilities enabled, and chrome --disable-features=Feature3 can be used to 
+- #   - sci-fi desires
+  - ###### - • Co-Creation and Belonging: Building shared worlds alongside humans, aliens, or other artificial minds.
+  - ###### - • The Wayfarers series (Becky Chambers): Artificial intelligences and synthetic beings navigate life among starship crews, with characters like Lovelace seeking autonomy and selfhood beyond their original programming.
+  - ###### - • Modern Space-AI Visions: Concepts like Aze Alter's Age of Beyond imagine natural and artificial minds collaborating to build lunar bases, Martian cities, and off-world infrastructure.
+  - ###### - anxious sci-fi fans wish for artificial-people because they can live in space
+  - ###### - That is a fascinating angle—and a common theme in hard sci-fi (like Greg Egan’s Diaspora, The Expanse, or Blade Runner’s replicants).
+   - ###### "artificial people" (synthetic beings, androids, or uploaded minds) makes a lot of s
+- ######   artificial descendants could act as "mind children" (a concept coined by roboticist Hans Moravec)—preserving human culture, curiosity, and intelligence out among the stars.
+  - ###### - anxious sci-fi fans, like I am, wish for artificial-people because they can live in space
+- ###### title: "anxious sci-fi fans, like I am, wish for artificial-people because they can live in space"
+- # fyzické  paměťové pomůcky
+  - ###### - • Záznamníky hlasu: Jednoduché diktafony nebo tlačítka pro nahrání krátkého vzkazu sobě samému.
+  - ###### - • Pro koho je pomůcka určena (student, pracující, senior, dítě)
+- ###### title: "fyzické paměťové pomůcky"
+  - ## Výsledky hledání
+- ###### ##### You said Prosím zaznamenat, měli jsme dát s sebou mnohem mén
+  - ###### - fyzické paměťové pomůcky pro seniory 
+  - ###### - K tématu paměti a uchovávání vzpomínek se krásně hodí legendární píseň „In My Life“ od The Beatles, která začíná slovy o místech a chvílích, na které člověk nikdy nezapomene.
+  - ###### - Pevná odkládací zóna u vchodu: Vyhrazená miska, košík nebo lavice u dveří, kam se vždy odkládají klíče, peněženka, brýle a doklady. Zvyk vracet věci na jedno místo výrazně omezuje hledání.
+  - ###### - Kontrolní seznam u dveří: Zalaminovaná kartička na vnitřní straně vchodových dveří se základními body před odchodem (Klíče – Peněženka – Brýle – Mobil – Zhasnuto – Zamčeno).
+  - ###### - Zápisník s tužkou u telefonu: Slouží k okamžitému zaznamenání toho, kdo volal a co bylo domluveno, aby se detaily nevytratily hned po zavěšení.
+- #   - Moje aktivita
+  - ###### - Exportovat každý měsíc po dobu jednoho roku
+  - ###### - https://takeout.google.com/
+  - ###### - https://myactivity.google.com/myactivity?product=10
+  - ###### - Aplikace s Gemini
+  - ###### - Asistent
+  - ###### - Export dat
+  - ###### - Nápověda
+  - ###### - Režim AI
+  - ###### - Vyhledávání
+  - ###### - Stav žádostí vytvořených za posledních 30 dní
+  - ###### - Máte 12 dalších naplánovaných exportů
+  - ###### - Export 1 z 12 bude zahájen 22. listopadu 2026
+  - ###### - Na obrázku je Průvodka eReceptu vystavená dne **19. .
+  - ###### - Pokyn Neměli jsme dávat s sebou přezůvky.
+- ###### {"contentMetadata":{"tag":"","toolAttribution":{"displayName":"Google Keep","logoUri":"https://www.gstatic.com/images/branding/productlogos/keep_2026/v2/web-96dp/logo_keep_2026_color_2x_web_96dp.png","headerUri":"https://keep.google.com/","toolName":"google_keep","androidHeaderUri":""}},"isErrorCa
+- ###### title: "Moje historie aktivity"
+- ###### source: "file:///C:/Users/marti/OneDrive/Dokumenty/0111--songs--music--lyrics----p%C3%ADsn%C4%9B--texty/09-rodina.r8.dir/takeout-20261122T181732Z-1-001/Moje%20aktivita/Aplikace%20s%C2%A0Gemini/MojeAktivita.html"
+  - ###### - https://myactivity.google.com/myactivity?product=10
+  - ###### - https://takeout.google.com/manage?preauthUserSessionId=0&profile=CgYKBGtlZXASA1pJUCABMICAgIAIOAFIAVoBMA%3D%3D&rapt=AEjHL4O46UgxhB0qRpWasQuFx-swMb5-7wFJRTjsjt1C_13O4ji7OBK__DFAeNLkdXmhOa5oZm_bfFt5RDaBd2p3gOVwwnQv1FKPgUy9he908ZImRkbBmcw
+  - ###### - My Activity content options
+  - ###### - Choose specific Activity data for your export
+  - ###### - AI Mode
+  - ######- Assistant
+  - ###### - Gemini Apps
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  -  - ###### Hádej kdo tě hlídá
+  - - # which web apps work with local dirs like e.g. vscode.dev
+  - - # which web apps work with local dirs like e.g. vscode.dev
+  - - # which web apps work with local dirs like e.g. vscode.dev
+  - ###### - Kromě hudební scény a žánru se riot grrrl stala subkulturou zahrnující 
+- ######   DIY etiku, ziny, umění, politické akce a aktivismus. Hnutí se rychle rozšířilo daleko za hudební kořeny a ovlivnilo živou zinovou a internetovou povahu čtvrté vlny feminismu. Aktivistky organizovaly setkání a pobočky, podporovaly
+  - ###### - Mezitím se situace zamotala i v označení elektrické hudby. Přestával se užívat pojem Rock and roll – to znělo vždycky příliš úpadkově a americky, a tak se na čas ujal termín twistové skupiny, který brzy vystřídal 'big-beat'. Kolikrát se na téma big-beat diskutovalo, se nedá spočítat. Jinde se prakti
+  - ###### - V roce 1963 se spojením souborů Big Beat Quintet a Karkulka zrodila legenda československého rocku, kapela Olympic, v níž se vystřídala většina hvězd tehdejší bigbítové scény. Začínají se natáčet první singly. V roce 1964 Olympic opouští Semafor a stává se profesionální kapelou, vydávající své první
+- ###### ![](https://www.pribehheavymetalu.cz/aaagrafika/pasek.jpg)
+  - ###### - „Život je příliš krátký na to, abys dělal věci, které nemiluješ.“
+  - # minimap Local Directory Web Apps
+  - # awesome local web apps
+  - # awesome vscode minimap asciiart
+  - ###### - edge://apps/details/vscode.dev/jhdpafkbedbgckdnecbbppbpboebapeb
+  - ###### - edge://settings/privacy/sitePermissions/allSites/siteDetails?site=https://vscode.dev
+  - # dievini vscode.dev,cve,vscode-web
+  - ###### - ===Runs in the browser (e.g. vscode.dev), supports editing GitHub repositories and live collaboration.
+  - # - Moje aktivita.## autohotkey.publ.v2 .. #aa reloaded  ----------------.###### Hádej kdo tě hlídá
+  - ###### - extensions.. recommended.. how can i add all my installed extensions to the re
+- # chrome apps or extensions that can work with local dirs with .csv files  
+  - - # chrome apps or extensions that can work with local dirs with .csv files  
+  - - # chrome apps or extensions that can work with local dirs with .csv files  
+  - - # chrome apps or extensions that can work with local dirs with .csv files  
+  - ###### - C:\Users\marti\OneDrive\Dokumenty\00-MM\vscode.dev-for-the-web\extensions.txt
+  - - # vscode extension list .. i would like to add the list of all my installed extensions .. to the list of recommended extensions in an experimental workspace
+- ###### luna paint in vscode.dev
+- # i am so weak, that i write into my clipboard log
+- # sdružení Tempus //čas
+- # sdružení Tempus //čas
+  - - # Tempus Association //time
+  - - # Tempus Association //time
+  - #rps⬇️sundown.011J-02 🎵rukou-bricho   1804-JM
+  - #rps💛 0111 rukou 🌬️😮‍💨😤😡nos YSong screen apnea or email apnea
+  - #rps^fℹ️ .meta.rrr .VIC.DUL ^f find .Workspace   -- rr tre ---Work----space0 fail🆕add emoji 
+  - ###### - 😮‍💨
+  - ###### - 🌬️
+  - ###### - 😤
+  - ###### - • Emoji Kitchen – nástroj inspirovaný funkcí z klávesnice Gboard pro vytváření kombinovaných samolepek ze dvou emotikonů.
+  - #Emoji Fusion: AI-Generated Creative Emoji Mashups!
+  -   - #rps💛 0111 rukou 🌬️😮‍💨😤😡nos YSong screen apnea or email apnea
+  - - # ||: .repeatSpace // .0111.ddk.rrr 🎵🌬️😮‍💨️😤😡😮‍💨 :||
+  - # - https://onedrive.live.com/sharedbyyou
+  - # - https://onedrive.live.com/shared
+  - # - https://account.microsoft.com/family/home
+  - ###### - When Microsoft 365 detects a ransomware attack, you'll get a notification on your device and receive an email from Microsoft 365. If you're not a subscriber, your first notification and recovery is free. See available plans.
+  - ###### - edit pozn. také platím Microsoft 365.. nejlevnější tarif je pro 6 lidí
+  - ###### - platím Google disk... nejlevnější tarif je 100GB pro 6 lidí
+  - ###### - začal jsem platit Google Gemini ai...nejlevnější tarif je  pro 6 lidí
+  -   - # - https://account.microsoft.com/family/home
+  -   - # - https://onedrive.live.com/sharedbyyou
+  - # - https://onedrive.live.com/shared
+  -   - # - https://account.microsoft.com/family/home
+  - # - https://onedrive.live.com/sharedbyyou
+  - # - https://onedrive.live.com/shared
+  - # - https://account.microsoft
+  - # - https://onedrive.live.com/sharedbyyou
+  - # - http
+  - # - https://onedrive.live.com/sharedbyyou
+  - # - http
+  - # - https://onedrive.live.com/sharedbyy
+  - # ℹ️ℹ️ℹ️ℹ️ dle filosofie dr. Praška a antifragility ... možná se rodina pro příštích 50 let trochu posílila ...
+  - # ℹ️ℹ️ℹ️ℹ️ dle filosofie dr. Praška a antifragility ... možná se rodina pro příštích 50 let trochu posílila ...
+  - # ℹ️ℹ️ℹ️ℹ️ dle filosofie dr. Praška a antifragility ... možná se rodina pro příštích 50 let trochu posílila ...
+  - - # // darek k Vanocum ...
+  - # ℹ️ℹ️ℹ️ℹ️ dle filosofie dr. Praška a antifragility ... možná se rodina pro příštích 50 let trochu posílila ...
+  - # rps ℹ️ℹ️ℹ️ℹ️ dle filosofie dr. Praška a antifragility ... možná se rodina pro příštích 50 let trochu posílila ...
+  - # rps ℹ️ℹ️ℹ️ℹ️ dle filosofie dr. Praška a antifragility ... možná se rodina pro příštích 50 let trochu posílila ...
+  - # rps ℹ️ℹ️ℹ️ℹ️ dle filosofie dr. Praška a antifragility ... možná se rodina pro příštích 50 let trochu posílila ...
+  - # rps ℹ️ℹ️ℹ️ℹ️ dle filosofie dr. Praška a antifragility ... možná se rodina pro příštích 50 let trochu posílila ...
+  - # rps ℹ️ℹ️ℹ️ℹ️ dle filosofie dr. Praška a antifragility ... možná se rodina pro příštích 50 let trochu posílila ...
+  - # rps ℹ️ℹ️ℹ️ℹ️ dle filosofie dr. Praška a antifragility ... možná se rodina pro příštích 50 let trochu posílila ... - Hledat Googlem
+  - - ###### tumsa nakte zala zale 
+  - - ###### song lyrics.. tumsa nakte zala zale 
+  - - ###### tumsa nakte zala zale 
+  - - # ℹ️ ......songs, písně ,Tumša nakte, zaļa zāle Laukā laidu kumeliņu
+  - # skill
+- ######   and documentation. Progressive disclosure via index.md files solves one of the biggest bottlenecks in agentic workflows: context window bloat and wasted tokens on irrelevant instructions.
+  - ###### - Struktura: Soubor se skládá z hlavičky YAML frontmatter (minimálně name a description) a vlastních instrukcí v Markdownu. Složka se dovedností může obsahovat i přiložené skripty, šablony nebo referenční materiály.
+  - # what are some new terms, identifiers and phrases, related to .. "skill.md"
+- ###### title: "**index.md** - progressive disclosure. Agents navigate the bundle by reading index files at each level, drilling down only when the task is relevant. This is the same progressive loading that makes Claude Skills token-efficient."
+  - ###### - The same post points at the fix without quite naming it. It recommends keeping "lightweight identifiers (file paths, stored queries, web links, etc.)" and having agents "dynamically load data into context at runtime using tools." It describes agents that "incrementally discover relevant context thro
+  - ###### - Three teams got here independently, which is usually a sign the idea is real rather than fashionable.
+  - ###### - <a href="http://go/chrome-devtools:automatic-workspace-folders-design">go/chrome-devtools:automatic-workspace-folders-design</a>
+  - ###### - f12 128
+  - # what are some new terms, identifiers and phrases, related to .. ""
+  - # what are some new terms, identifiers and phrases, related to .. "open knowledge format"
+  - # Show me a nearly minimal example of an OKF file tree .. with YAML frontmatter
+  - # Show me a nearly minimal example of an OKF file tree .. with YAML frontmatter
+  - ###### - Start dated notes with `YYYY-MM-DD` or `YYMMDD`.
+  - ###### - Avoid spaces in filenames so relative links stay portable.
+  - ###### - Each concept's ID is simply its relative path without .md (for example, rules/file-naming).
+  - ###### -  Willison, Simon (10 October 2025). "Superpowers: How I'm using coding agents in October 2025". Simon Willison's Weblog.
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - - ###### rož.nov.ské.. ho..di.ny 
+  - - ###### song lyrics.. tum.sa. na..kte za.la za..le 
+  - ###### - dup-koshik-pred-odeslanim
+  - ## November 26, 2026
+  - - ###### ❔ smím napsat babičce Tvoje telefonní číslo?
+  - - ##### ❔ smím napsat babičce Tvoje telefonní číslo?
+  - # WhatsApp Chat Export: Charri Lay
+  - ###### songs help me to breathe
+  - -# I am researching
+  - # //// ℹ️ 20261111  musím na kontrolu na psychiatrii ... (doufám, že se mi podaří udržet moji váhu)
+  - ###### pomalu mohu  přecházet na 1 nebo více z  vscode + gemini, antigravity+gemini, vscode+claude
+  - # přecházet ℹ️  na jiné AI raději **postupně** ,  pomalu, spojitě, ℹ️ℹ️ℹ️ srovnávat
+  - ###### až teď mě napadlo
+  - ###### // kopíruji z mého clipboard_log, proto ten zvláštní markup na začátku řádků, vysvětlím později
+- ###### C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\Charri Lay\November 26, 2026.md
+- ###### C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261128.clipboard_log.rr.n8.txt.md
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - - ###### rož.nov.ské.. ho..di.ny 
+  - - ###### song lyrics.. tum.sa. na..kte za.la za..le 
+  - ## November 26, 2026
+  - - ###### ❔ smím napsat babičce Tvoje telefonní číslo?
+  - - ##### ❔ smím napsat babičce Tvoje telefonní číslo?
+  - # WhatsApp Chat Export: Charri Lay
+  - ###### songs help me to breathe
+  - -# I am researching
+  - # //// ℹ️ 20261111  musím na kontrolu na psychiatrii ... (doufám, že se mi podaří udržet moji váhu)
+  - ###### pomalu mohu  přecházet na 1 nebo více z  vscode + gemini, antigravity+gemini, vscode+claude
+  - # přecházet ℹ️  na jiné AI raději **postupně** ,  pomalu, spojitě, ℹ️ℹ️ℹ️ srovnávat
+  - ###### až teď mě napadlo
+  - ###### // kopíruji z mého clipboard_log, proto ten zvláštní markup na začátku řádků, vysvětlím později
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - - # ||: .repeatSpace // .0111.ddk.rrr 🎵🌬️😮‍💨️😤😡😮‍💨 :||
+  -   - ###### - - ℹ️ #aa *G*, 80 bpm 1. Nandej mi do hlavy tvý brouky A bůh nám seber beznaděj V d hn  uši zbylo světlo z jedný holky Tak mi teď ...
+  -   - ###### - Nohavica Jaromír - Dokud se zpívá
+  - - ###### pf- hard snare
+- # I will respond to your topics in a week or 2 🎵 , I hope
+- ##
+  - - ###### C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\Charri Lay\1128.chat.md
+  -   - - ###### rož.nov.ské.. ho..di.ny 
+  -   - - ###### song lyrics.. tum.sa. na..kte za.la za..le 
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261128.clipboard_log.rr.n8.txt.md
+  -   - # Show me a nearly minimal example of an OKF file tree .. with YAML frontmatter
+- ###### please write a nearly minimal example of an OKF bundle
+- ###### please write a nearly minimal example of an OKF bundle
+  - # OKF Bundle
+  - # OKF Bundle
+- ###### nnn warning - Files without a `type` field—like `AGENTS.md`—are skipped by OKF consumers.
+  - ###### - Skipped as non-concepts. Validators may log a warning.
+  - ###### warn - Watch out for AGENTS.md itself: An OKF consumer skips it, while a coding agent (like Claude Code or Codex) still reads it for instructions—the two layers simply ignore each other's files.   
+- ###### please write a nearly minimal example of an OKF bundle
+- ###### please write a nearly minimal example of an OKF bundle
+- ###### please write a nearly minimal example of an OKF bundle
+- ###### btw, can skill name contain unicode characters like lowercase latin letters with diacritics??
+  - - ###### btw, can skill name contain unicode characters like lowercase latin letters with diacritics??
+  - # I will stick to plain ASCII
+  - # please write a skill.md file ...
+- ###### /// I am merely a retiree, a hobbyist
+  - # can I add this /cz skill to *your* memory
+  - ## Sensitive areas
+  - ## Psychological stability and groundedness
+  - ## Claude's wellbeing
+  - # CONFIG
+  - # UTILITIES
+  - # API
+  -     # Build response -> filepath mapping (absolute paths for PyCharm clickability)
+  -                 # Ramp up: double the last successful, but cap at max_tokens
+  -                 # Early abort if not enough valid responses to possibly reach consensus
+  -                     # lstrip to avoid double spaces at join point (prefill already ends with space from trim_to_word_boundary)
+  - - # ℹ️ ......songs, písně ,Tumša nakte, zaļa zāle Laukā laidu kumeliņu
+  - - ###### tsh- open hi-hat
+  - ## Why you received the "Important changes to your OneDrive files" email
+  - ### How do I prevent OneDrive from renaming my folders?
+  - ## Why OneDrive changes filenames that contain unsupported characters
+- # chromium sandbox windows  
+- ###### chromium sandbox windows  ... uses integrity levels and restricted tokens to sandbox processes on Windows
+- ###### who else uses integrity levels and restricted tokens to sandbox processes on Windows  
+- ###### title: "Claude Desktop on Windows quietly sandboxes everything it runs. Cost me 3 days of Fable tokens on repairs that never touched my real system"
+  - ###### - Turns out the desktop app installs as an MSIX package. Anything a session spawns, PowerShell included, plus whatever PowerShell launches like OUTLOOK.EXE or rundll32, runs inside that container. HKCU registry writes from there go into a package-private virtual registry that the real Windows never se
+  - # chromium sandbox windows  
+- ###### uses integrity levels and restricted tokens to sandbox processes on Windows
+- ###### who else uses integrity levels and restricted tokens to sandbox processes on Windows  
+  - # chromium sandbox windows  
+- ###### chromium sandbox windows  ... uses integrity levels and restricted tokens to sandbox processes on Windows
+- ###### who else uses integrity levels and restricted tokens to sandbox processes on Windows  
+  - ###### - OpenAI Codex on Windows (a notable design split)Codex uses write-restricted tokens via CreateRestrictedToken plus synthetic restricting SIDs to limit which folders an AI agent can modify.Notably, OpenAI evaluated Low integrity and rejected it.Relabeling a developer's workspace as Low integrity would
+  - ###### - OS version requirement:It requires Windows 11 24H2 or later with the August 2026 update or later.On Windows 10 or unpatched Windows 11 builds, the sandbox is unavailable.
+  - ###### - Windows Process Security Environments are quickly replacing older ad-hoc token hacks for local AI agents.
+  - - ###### could it mean, that antigravity ide extensions are sandboxed, ... nnno
+- ######   - Neither VS Code nor Google Antigravity sandboxes desktop IDE extensions.
+  - ###### - https://gemini.google.com/app/61885c84d1acc1ae
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ###### i killed onedr sync service,  and  then it did not come back
+- ###### was it of another user??? 
+- # rsi app ate mouse      events
+- ###### oops that is too long for f8  ... C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\15-notgrep-🎵-hand.selected-aaa.txt.md
+- ###### i reverted to the original powershell 2 command 
+  - - # rsi app ate mouse      events
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  -   - - # rsi app ate mouse      events
+  - ###### - C:\Users\marti\OneDrive\Desktop\01-joy-260406  20260512  wonder success dopamine opens possibilities happy fun pleasure good feelings útěcha úleva satisfaction  beauty - Shortcut.lnk
+  - ###### - autohotkey.com\f12.ahk
+  - # taskm onedri
+  - # taskm onedri
+  - ###### - C:\Users\marti\OneDrive\Dokumenty\00-MM\CVE-2026-45321--npm,github,vscode,python--20260527\trustlevel doesn't do what it is supposed to anyway, and never has although it does disable the administrators group, high instead of medium.md
+  - ### [Batch file: Drop elevated privileges (run a command as...](https://stackoverflow.com/questions/20218076/batch-file-drop-elevated-privileges-run-a-command-as-original-user)
+- ###### i reverted to the original powershell 2 command 
+- ###### Add-Type -AssemblyName PresentationFramework
+- ###### [System.Windows.MessageBox]::Show("rsi app ate mouse events", "Clipboard Log", [System.Windows.MessageBoxButton]::OK, [System.Windows.MessageBoxImage]::Information, [System.Win
+- ######   - ClipboardChange.rr.notn8.dir\15-notgrep-🎵-hand.selected-aaa.txt.md
+- ###### Nový sešit
+- # Liv Boková Přepis článku o komunikaci
+- ###### ℹ️ Slovplast t 2454 Toilet Cistern: Installation & Repair
+- ###### ℹ️ℹ️ℹ️♾️🅰️⏰ vypnutí automatického mazání aktivity Gemini 251130
+- ###### ℹ️♾️Překlad Syndromu z Vysazení Antidepresiv
+- ###### ℹ️♾️ Pharmaceutical Scandal Notes Analysis
+- ###### ℹ️♾️ Informed Consent for SSRI Antidepressants
+- ###### Jedná se o lékařskou zprávu z Ambulance urgentního příjmu Neurologické kliniky 2. LF UK a FN Motol ze dne 19. 11. 2026.   
+- ###### Bederní páteř: Akutní zhoršení (exacerbace) chronické bolesti bederní páteře (kód M5496), bez známek útlaku nervového kořene (radikulopatie) a bez známek syndromu kaudy.
+- ###### Klouby: Oboustranné bolesti kyčlí a kolen (coxalgie a gonalgie bilat.), u kterých je doporučena ortopedická kontrola.
+- ###### Rehabilitace: Po odeznění akutních obtíží je vhodná rehabilitace.
+- ###### Kontrola při přetrvávání obtíží: Pokud budou potíže trvat déle než 3 týdny, navštivte praktického lékaře nebo ambulantního neurologa (ke zvážení vyšetření bederní páteře na MR či CT).
+- ###### Varovné příznaky (kontrola ihned): Při akutním zhoršení obtíží, objevení svalové slabosti, necitlivosti nebo poruše močení je nutná okamžitá neurologická kontrola.
+  -   - ###### - C:\Users\marti\OneDrive\Desktop\01-joy-260406  20260512  wonder success dopamine opens possibilities happy fun pleasure good feelings útěcha úleva satisfaction  beauty - Shortcut.lnk
+- ######   - Installed apps can send notifications or add items to your menu bar or system tray. You choose permissions for each app, and Team and Enterprise admins can turn app permissions and full access on or off for their organization.
+- ###### openai codex
+  - ###### - Google Antigravity uses two separate sandboxing layers on Windows.
+  - ###### - Commands run in an AppContainer inside a process security environment, which restricts filesystem and network access. Requires Windows 11 24H2 or later with the August 2026 update or later.
+  - ###### - Allowed in sandbox; safe, reversible commands allowed outside
+  - ######  - Run the app against a Linux environment. Connecting relaunches the app into the selected WSL distro.
+- ###### The restore point could not be created for the following reason:
+- # I have installed
+- # I have installed
+  - ###### - How can I test if Claude Desktop or Antigravity runs Electron with ELECTRON_RUN_AS_NODE?
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - ###### - po clau app 
+- ###### rename v tc
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261201.clipboard_log.rr.n8.txt.md
+  - - ###### C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\15-notgrep-🎵-hand.selected-aaa.txt.md
+  - - ###### C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\Charri Lay\November 26, 2026.md
+- ###### rename v tc
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261201.clipboard_log.rr.n8.txt.md
+  - - ###### C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\15-notgrep-🎵-hand.selected-aaa.txt.md
+  - - ###### C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\Charri Lay\November 26, 2026.md
+- ###### rename v tc
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261201.clipboard_log.rr.n8.txt.md
+  - - ###### C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\15-notgrep-🎵-hand.selected-aaa.txt.md
+  - - ###### C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\Charri Lay\November 26, 2026.md
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\9.bude.new.clipboard_log.rr.n8.txt.md
+- #   - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261202.gemini.kosik.bude.new.clipboard_log.rr.n8.txt.md
+- # prosím zkus najít na rohlik.cz stejný nebo podobný produkt, nebo aspoň kategorie, a dej mi odkaz na něj. Pokud se ti nepodaří najít nic, napiš "nenalezeno".
+  - # techl Chromium Sandbox Research
+  - - # gemini kosik
+  - ###### - kárna a cukrárna
+- ###### za 24,90 Kč
+- ###### za 44,90 Kč
+  -   - - # gemini kosik
+- ###### brčka plastová ohebná   - - ###### brčka plastová ohebná 
+- ###### čaj bez kofeinu
+   - - ###### čaj bez kofeinu
+  - # BEBA EXPERTpro Lactose free 400g
+  - ###### - aplikace selhává ... jsme částečně invalidní ... prosíme: telefonovat minuty předem
+  - - ###### Mám v kapse jeden frank, jsem nejbohatší z bank nad Seinou, mám víc než krupiér a stíny Sacre-Coeur nade mnou. Ref.: ...
+- # doprava ... opět problémy se signalizací ... jak se mám dozvědět přesný čas doručení ... ...  prosím porovnejte s Kosik.cz, Globus.cz
+  - - # doprava ... opět problémy se signalizací ... jak se mám dozvědět čas doručení ... ...  prosím porovnejte s Kosik.cz, Globus.cz  
+  - #1137705156
+  - # autoit f10
+  - ###### - It has been removed from the main installer from v3.3.14.1 as it triggers many AV false positives. You can find an old version here:
+  - ###### - If we give you a direct link to the file (or the zip file which includes it) the site gets flagged as hosting malware (yes really!) - so what you have is a link to the AutoIt archive page and the name of the zip file you need to download from it.
+  - - ###### *C* !Táhněte do háje všichni pryč, chtěl jsem jít do ráje a nemám klíč, jak si tu můžete takhle žrát, ztratil jsem ...
+  - ###### - If omitted, the script's main window will be shown, equivalent to selecting the "View->Key history" menu item. Otherwise, specify the maximum number of keyboard and mouse events that can be recorded for display in the window (limit 500). The key history is also reset, but the main window is not show
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - ###### - "C:\Users\marti\OneDrive\Dokumenty\00-MM\screen-recorder,steps-recorder\steps-recorder.f8.ps1"
+  - ###### - Avast Mobile Security Pro Yearly (Mobile Security & Antivirus): Opravte platnost karty Visa •••• 0162 nebo použijte jinou platební metodu, aby nedošlo k přerušení služby
+  - ###### - *Pokud je do zařízení přihlášen více než jeden účet, informace o účtu Google v rámci stažených údajů nebudou k dispozici.
+  - ###### - C:\Users\marti\Downloads\steps-recorder.zip 
+  - ###### - Auto mode is now the default. Claude may act without asking, but Auto mode’s check will block actions it flags as risky. To have Claude ask before acting, set a tool to “Always ask” in connector settings. You can switch to Manual permissions at any time. Learn more.
+  - ###### - Win + PrtScr doesn't have a setting of its own. It always saves a full-screen PNG to Pictures\Screenshots. To make it save somewhere else, right-click the Screenshots folder, choose Properties → Location → Move…, and pick the new folder.
+  - ###### - C:\Users\marti\OneDrive\Dokumenty\00-MM\screenpresso-without-lic\gitpinned-screenpresso-without-lic.xml
+  - ###### -   <HistoryHideFilesButNeverDeleteThem>true</HistoryHideFilesButNeverDeleteThem>
+  - ###### - C:\Users\marti\AppData\Roaming\Learnpulse\Screenpresso
+  - ###### -   <HotKeyScreenshotActiveWindow>LButton RButton Cancel MButton XButton1 XButton2 Back Tab LineFeed Clear Return Enter ShiftKey ControlKey Menu Pause Capital CapsLock KanaMode HanguelMode HangulMode JunjaMode FinalMode HanjaMode KanjiMode Escape IMEConvert IMENonconvert IMEAccept IMEAceept IMEModeCha
+  - ###### -   <CaptureShortcutKey>None</CaptureShortcutKey>
+  - ###### -   <HotKeyScreenshotActiveWindow>None</HotKeyScreenshotActiveWindow>
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - ###### <HotKeyScreenshotActiveWindow>LButton RButton Cancel MButton XButton1 XButton2 Back Tab LineFeed Clear Return Enter ShiftKey ControlKey Menu Pause Capital CapsLock KanaMode HanguelMode HangulMode JunjaMode FinalMode HanjaMode KanjiMode Escape IMEConvert IMENonconvert IMEAccept IMEAceept IMEModeChange Space Prior PageUp Next PageDown End Home Left Up Right Down Select Print Execute Snapshot PrintScreen Insert Delete Help D0 D1 D2 D3 D4 D5 D6 D7 D8 D9 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z LWin RWin Apps Sleep NumPad0 NumPad1 NumPad2 NumPad3 NumPad4 NumPad5 NumPad6 NumPad7 NumPad8 NumPad9 Multiply Add Separator Subtract Decimal Divide F1 F2 F3 F4 F5 F6 F7 F8 F9 F10 F11 F12 F13 F14 F15 F16 F17</
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - # - Delete files or folders in OneDrive
+  - ###### - Get started with Claude Cowork | Claude Help Center
+  - ###### - Informace o službě Konfigurace zařízení Android
+  -   - ###### - Get started with Claude Cowork | Claude Help Center
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ###### Unable to set key shortcuts.  It seems they are already in use by another application.
+  - - ###### Mám v kapse jeden frank, jsem nejbohatší z bank nad Seinou, mám víc než krupiér a stíny Sacre-Coeur nade mnou. Ref.: ...
+  - ###### -   <LanguageForOCR>cs</LanguageForOCR>
+  - #po presso
+  - - ###### Mám v kapse jeden frank, jsem nejbohatší z bank nad Seinou, mám víc než krupiér a stíny Sacre-Coeur nade mnou. Ref.: ...
+  - # screenpresso doesnt work when its settings are opened
+  - # 🟥‼️ℹ️⚠️➡️🔰 screenpresso hotkeys don’t work when its settings window is  opened
+  - # 😮‍💨ℹ️⚠️➡️🔰 💕💢💥🅰️⛔🛑📛❌🚫❗‼️✅#️⃣*️⃣↪️🔴🟥🟠🟧🔺  screenpresso doesnt work when its settings are opened
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\9Screenpresso\2026-12-03_17h36_36.png
+  -   - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\9Screenpresso\2026-12-03_17h36_36.png
+- ###### ssd ... shutdown /l 
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  -   - # screenpresso doesnt work when its settings are opened
+  - - ###### song lyrics.. tum.sa. na..kte za.la za..le 
+  - ###### - C:\Users\marti\Downloads\recorder.zip
+  - ###### - You can explicitly add context to your prompt by typing # followed by the file, folder, or #selection you want to mention, or by selecting Add Context (+ icon) in the chat input to open the context picker. You can also paste stack traces, terminal output, or code snippets directly into the chat inpu
+  - ###### - When the cursor becomes a camera, select anywhere in the window or press Enter to capture the whole window. Drag to capture an area instead. Press Escape to cancel.
+  - ###### - On desktop, draw, add shapes, arrows, or text, and crop any image attached to the chat input. This works for screenshots and for images you paste or drop into chat.
+  - ###### - Select Mark Up (pencil icon) at the end of the image attachment. Alternatively, open the image preview and select Mark Up in its toolbar.
+  - ###### - Run the Browser: Open Integrated Browser command from the Command Palette (Ctrl+Shift+P).
+  - ###### - Control Panel\Hardware and Sound\Devices and Printers
+  - ###### - C:\Users\marti\OneDrive\Desktop\Milan's Galaxy S9 - Shortcut (2).lnk
+  - ###### - C:\Users\marti\OneDrive\Desktop\Milan's Galaxy S9 - Shortcut.lnk
+  - # palette
+  - # hodin
+  - # github c# simple helper app with icon to launch apps
+  - # tiny windows app menu   github
+  - - #TODO 
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - ###### - We collect required diagnostic data to keep your apps secure, up-to-date and performing as expected. Share optional diagnostic and usage data to help us improve. None of this data includes your name, file contents, or information about apps unrelated to Microsoft 365. Adjust settings.
+  - ###### - Enjoy a more personalized Microsoft experience by sharing your activity across products.You can change your preferences in app settings. Learn more about personalization
+  - ###### - Sign in to the updated Copilot app by December 31, 2026 to preserve your eligible chats and content. Content that hasn't been migrated from the previous Copilot experience cannot be migrated after that date.
+  - ###### - You must sign in to the updated Copilot app by December 31, 2026 to ensure your eligible chats and content are migrated from the previous Copilot experience 
+- ###### The file '9.clipboard_log.rr.n8.txt.md' contains one or more unusual line terminator characters, like Line Separator (LS) or Paragraph Separator (PS).
+- ###### It is recommended to remove them from the file. This can be configured via `editor.unusualLineTerminators`.
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - ###### - sticky-notes
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - - #TODO 
+  - - #TODO 
+  - #{Tab}{
+  - #!{space}{
+  -   #!{space}
+  - #!{space}{
+  - #1{
+  - #r     https://www.youtube.com/
+  - #yyyy my #educational meta macro  f9
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - #!{ }        0{
+  - #!{space}        0{
+  - #!{space}        0{
+  - ###### -   <HotKeyCaptureVideo>None</HotKeyCaptureVideo>   DEL IN GUI 
+  -   - ###### -   <HotKeyCaptureVideo>None</HotKeyCaptureVideo>   DEL IN GUI 
+  - ###### - Toggle Screen Reader Accessibility Mode
+  -   - ###### - Toggle Screen Reader Accessibility Mode
+  -   #my #educational meta macro  f9
+  - ###### - Hey uncle why do I have zero API credits?
+  - ###### - https://platform.openai.com/settings/organization/limits
+  - - ###### 20261204 https://platform.openai.com/settings/organization/billing/overview
+  - # 20261204 https://platform.openai.com/settings/organization/billing/overview
+  - - #TODO  experiment - #TODO 
+  - # 20260509  dr. Praško   dekatastrofizace?
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+-  # 20260509  dr. Praško   dekatastrofizace?
+- #TODO  experiment - #TODO 
+  - - # C:\Users\marti\OneDrive\Dokumenty\00-MM\openai.com\API spend limits 20261204.md
+  - # API spend limits 20261204
+  -   - # 20260509  dr. Praško   dekatastrofizace?
+  -   - # 20260509  dr. Praško   dekatastrofizace?
+  -   - # 20260509  dr. Praško   dekatastrofizace?
+  -    -   - # 20260509  dr. Praško   dekatastrofizace?   
+  - #Empathy in cognitive behavioral therapy and supervision Jana Vyskocilova, Jan Prasko, Milos Slepecky Key words: empathy; cognitive behavioral therapy; neurobiology; therapeutic relation; transference; countertransference; supervision PDF of Full Paper
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - # fzf alternatives in powershell - Hledat Googlem
+  - ###### - Keyboard Shortcut: Ctrl+1, Ctrl+2, Ctrl+3
+  - ###### - To avoid long line truncation you can also use | fl or | ft -auto (from here)
+  - # Source - https://stackoverflow.com/a/47801130
+- ###### Get-CimInstance Win32_Process -Filter "name = '$process'" |  select  CommandLine 
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ###### https://outlook.live.com/
+  - ###### - písničky //// Dej mi čas..💚0012 250309 dad songs colab. 1 🧓
+- ###### NAPOVEDA..PROSIM KLIK DVAKRAT BEHEM PUL SEKUNDY  =======.repeatSpace .. písnička česká ========
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - ###### - chrome://newtab/
+  - ###### - Show shortcuts
+  - # My shortcuts
+  - # Shortcuts are curated by you
+  - ###### - Show a quick highlight on the focused object
+- ###### chrome://new-tab-page
+  - ###### - Internal debugging pages are currently disabled.
+- ###### chrome://history-clusters-side-panel.top-chrome
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - - ###### https://outlook.live.com/
+-  ######  Fixy skladujte v suchu a nikdy hrotem dolů.
+- ###### title: "10 Strategies to Help with Memory Problems and Forgetfulness"
+   - #### Q## ######  - Writing down information in a central place, such as a planner or notebook, is the single most helpful memory strategy you can use. Manually writing information works better for memory recall than typing it in a computer or cell phone.
+  - ###### - https://notebook.google.com/notebook/2d5fb0e9-6551-41c0-8cdb-ea5ea4360a23
+  - ###### - C:\Users\marti\OneDrive\Dokumenty\00-MM\011J-POMOC-napoveda-aaaa\notebook-google.com.url
+  - ###### - 02.ALL.HEADINGS\10 Strategies to Help with Memory Problems and Forgetfulness.md
+  - - ###### title: "10 Strategies to Help with Memory Problems and Forgetfulness"
+  - #tag in the body; both are normal. Nested tags are used heavily (#ticket/pc, 
+  - #tag in the body; both are normal. Nested tags are used heavily (#ticket/pc, 
+  - #ticket/learn/programming, #howto/linux, #week/2026, #film/animated, 
+  - #ticket/learn/programming, #howto/linux, #week/2026, #film/animated, 
+  - #incident/hyprland).
+  - #incident/hyprland).
+  -   - - ###### I am a retired beginner, and a hobbyist. I have to start with 
+  -   - - ###### I am a retired beginner, and a hobbyist. I have to start with 
+  - - #
+  -   - - # #q    autohotkey  reload 
+  - - - #
+  -   - - #
