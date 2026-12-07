@@ -68,6 +68,20 @@ cp v1  v9
 sort -u v9  |wc
  #
 
+
+
+
+export LC_ALL=C
+- ## export LC_ALL=C
+- ###### *** WARNING *** The locale specified by the environment affects sort order. Set LC_ALL=C to get the traditional sort order that uses native byte values.
+set | grep LC_ALL
+###set
+export LC_ALL=C
+
+
+cut -c 1 v9  | sort -u  | wc
+
+
 grep  -E  -i       --no-filename      '^ *[-] [- ]*[#]+'         *.clipboard_log.*           	 >"C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\grep---aaa.txt.md"
 
 #20261017 1020     '[btktddkx][- btkt dkddk x *_. ]{6,}|[-o]{8,}'
