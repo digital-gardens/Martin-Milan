@@ -1714,5 +1714,59 @@
   - ###### - Toggle Screen Reader Accessibility Mode
   -   - ###### - Toggle Screen Reader Accessibility Mode
   -   #my #educational meta macro  f9
+  - ###### - Hey uncle why do I have zero API credits?
+  - ###### - https://platform.openai.com/settings/organization/limits
   - - ###### 20261204 https://platform.openai.com/settings/organization/billing/overview
   - # 20261204 https://platform.openai.com/settings/organization/billing/overview
+  - - #TODO  experiment - #TODO 
+  - # 20260509  dr. Praško   dekatastrofizace?
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+-  # 20260509  dr. Praško   dekatastrofizace?
+- #TODO  experiment - #TODO 
+  - - # C:\Users\marti\OneDrive\Dokumenty\00-MM\openai.com\API spend limits 20261204.md
+  - # API spend limits 20261204
+  -   - # 20260509  dr. Praško   dekatastrofizace?
+  -   - # 20260509  dr. Praško   dekatastrofizace?
+  -   - # 20260509  dr. Praško   dekatastrofizace?
+  -    -   - # 20260509  dr. Praško   dekatastrofizace?   
+  - #Empathy in cognitive behavioral therapy and supervision Jana Vyskocilova, Jan Prasko, Milos Slepecky Key words: empathy; cognitive behavioral therapy; neurobiology; therapeutic relation; transference; countertransference; supervision PDF of Full Paper
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - # fzf alternatives in powershell - Hledat Googlem
+  - ###### - Keyboard Shortcut: Ctrl+1, Ctrl+2, Ctrl+3
+  - ###### - To avoid long line truncation you can also use | fl or | ft -auto (from here)
+  - # Source - https://stackoverflow.com/a/47801130
+- ###### Get-CimInstance Win32_Process -Filter "name = '$process'" |  select  CommandLine 
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ###### https://outlook.live.com/
+  - ###### - písničky //// Dej mi čas..💚0012 250309 dad songs colab. 1 🧓
+- ###### NAPOVEDA..PROSIM KLIK DVAKRAT BEHEM PUL SEKUNDY  =======.repeatSpace .. písnička česká ========
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - ###### - chrome://newtab/
+  - ###### - Show shortcuts
+  - # My shortcuts
+  - # Shortcuts are curated by you
+  - ###### - Show a quick highlight on the focused object
+- ###### chrome://new-tab-page
+  - ###### - Internal debugging pages are currently disabled.
+- ###### chrome://history-clusters-side-panel.top-chrome
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - - ###### https://outlook.live.com/
+-  ######  Fixy skladujte v suchu a nikdy hrotem dolů.
+- ###### title: "10 Strategies to Help with Memory Problems and Forgetfulness"
+   - #### Q## ######  - Writing down information in a central place, such as a planner or notebook, is the single most helpful memory strategy you can use. Manually writing information works better for memory recall than typing it in a computer or cell phone.
+  - ###### - https://notebook.google.com/notebook/2d5fb0e9-6551-41c0-8cdb-ea5ea4360a23
+  - ###### - C:\Users\marti\OneDrive\Dokumenty\00-MM\011J-POMOC-napoveda-aaaa\notebook-google.com.url
+  - ###### - 02.ALL.HEADINGS\10 Strategies to Help with Memory Problems and Forgetfulness.md
+  - - ###### title: "10 Strategies to Help with Memory Problems and Forgetfulness"
+  - #tag in the body; both are normal. Nested tags are used heavily (#ticket/pc, 
+  - #tag in the body; both are normal. Nested tags are used heavily (#ticket/pc, 
+  - #ticket/learn/programming, #howto/linux, #week/2026, #film/animated, 
+  - #ticket/learn/programming, #howto/linux, #week/2026, #film/animated, 
+  - #incident/hyprland).
+  - #incident/hyprland).
+  -   - - ###### I am a retired beginner, and a hobbyist. I have to start with 
+  -   - - ###### I am a retired beginner, and a hobbyist. I have to start with 
+  - - #
+  -   - - # #q    autohotkey  reload 
+  - - - #
+  -   - - #
