@@ -1,3 +1,5 @@
+- #   |dK- | rhythm ?  Dům U vycházejícího slunce 4693 x
+- # --------------oči má 
   - - ## autohotkey VERSION2.. #aa reloaded  ----------------  
   - - ## autohotkey VERSION2.. #aa reloaded  ----------------  
   -   - # .ddb.ddr  ttdttg .repeat.lyrics.Space , namesystem 

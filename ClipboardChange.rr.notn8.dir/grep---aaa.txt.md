@@ -2,6 +2,84 @@
   - - #  //// links for M.M. .. file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\
   - - #  //// links for M.M. .. file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\
   - - ###### file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\00044-SCRIPTS\03-GREP-clipb.f5.sh
+- ## 20260929 new era   a.music.cs   a..czech.music
+- #  //// links for M.M. .. file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\
+- ##### - #aaa Bmp 130 1. sloka Dávám sbohem všem břehům proklatejm který v drápech má ďábel sám, bílou přídí šalupa My Grave míří ...
+- #### - ℹ️ #aaaa #zpívám  capo2 Na dlani jednu z tvých řas, do tmy se koukám, hraju si písničky tvý, co jsem ti psal, je skoro půlnoc a z ...
+- ### - ℹ️ #aaaaa *G*, ve 3/4 rytmu: 155 bpm 1. Máš, má ovečko, dávno spát, už píseň ptáků končí Kvůli nám přestal vítr vát, jen můra ...
+- #### Bmp 100 1. Když mě brali za vojáka, stříhali mě dohola, já vypadal jsem jako blbec, jak ti všichni doko la, la, la, ... 
+- # .rrr  .repeatSpace .rrr  💚🎵ℹ️⏰🆘🆕⬆️▶️🟢➡️⚠️❕  🔰🙏❤️🙇 
+- # .rrr  .repeatSpace .rrr  💚🎵ℹ️⏰🆘🆕⬆️▶️🟢➡️⚠️❕  🔰🙏❤️🙇 
+- #   |dK- | rhythm ?  Dům U vycházejícího slunce 4693 x
+- ## Daněk Wabi - Rosa na kolejích 4575 x
+- # Nohavica Jaromír - Dokud se zpívá 3471 x
+- ### [Hana Zagorová - Můj čas - text](https://www.karaoketexty.cz/texty-pisni/zagorova-hana/muj-cas-4217)  
+- ### [Můj čas - 1984 - 3:21](http://zagorovahana.cz/modules.php?name=Reviews&rop=showcontent&id=547)  
+- ### [Petr Kotvald a Stanislav Hložek - Můj čas - text](https://www.karaoketexty.cz/texty-pisni/petr-kotvald-a-stanislav-hlozek/muj-cas-464043)  
+- ### [Hložek Stanislav - Můj čas (zo seriálu Sanitka) \[text a...](https://www.yousongs.cz/pisen/15211-Hlozek-Stanislav-Muj-cas-\(zo-serialu-Sanitka\).aspx?utm_source=&utm_medium=&utm_campaign=)  
+- ### [Hana Zagorová: Můj čas - text piesne, videoklip, mp3](https://hudba.zoznam.sk/hana-zagorova/piesen/muj-cas/)  
+-  ### # ℹ️ #aaaaa yyyy //// písně pomáhají dýchat  
+-  ### # #aaaaaa #yyyyy #rrrrr herec Miroslav Hanuš řekl v rozhovoru .. to nevystavíte popelnici, kdo nezažil, neuvěří  #mmmmmap  
+- # Spirituál Kvintet - Chci sluncem být (až se k nám právo vrátí) #aaaaa
+- #### #aaa Z rozmlácenýho kostela v krabici s kusem mýdla přinesl jsem si anděla, polámali mu křídla, díval se na mě oddaně, já ...  
+- # #aaa *Ami*, 65 bpm 1. Spatřil jsem kometu, oblohou letěla Chtěl jsem jí zazpívat, ona mi zmizela Zmizela  #aaa jako laň u lesa ...  
+- ##### #aaa Na kolejích stála, za uchem květ, vlasy trávou zavázaný, s kytarou na zádech, strun už jen pět, hezký oči uplakaný. ...  
+-  #aaa V zahradě za cihlovou zídkou, popsanou v slavných výročích, sedává na podzim na trávě před besídkou děvčátko s ...  
+- # #aaa Capo I., *G*, 80 bpm 1. Až si zejtra ráno řeknu zase Jednou provždy dost Právem se mi budeš tiše smát Jak omluvit si ...  
+-  #aaa : Víno máš a markytánku, dlouhá noc se pro-hý-ří. Víno máš a chvilku spánku, díky, dí-ky, ver-bí-ři. 1. Dříve než ...  
+-  #aaa Když Sever válčí s Jihem a zem jde do války na polích místo bavlny teď rostou bodláky. Ve stínu u silnice vidím z ...  
+-  #aaa Když máš srdce zjihlé, Když máš potíže, tak dej cihlu k cihle, těsto do díže. Upeč třeba chleba, postav třeba zeď, ...  
+- # #aaa První    Předchozí  1 - 2 - 3 - 4 - 5 - 6  Další    Poslední   
+-  - #aa [Please Please Me](https://www.karaoketexty.cz/texty-pisni/beatles-the/please-please-me-3242) 17 851  
+- ### [Hana Zagorová - Můj čas - text](https://www.karaoketexty.cz/texty-pisni/zagorova-hana/muj-cas-4217)  
+- ### [Můj čas - 1984 - 3:21](http://zagorovahana.cz/modules.php?name=Reviews&rop=showcontent&id=547)  
+- ### [Petr Kotvald a Stanislav Hložek - Můj čas - text](https://www.karaoketexty.cz/texty-pisni/petr-kotvald-a-stanislav-hlozek/muj-cas-464043)  
+- ### [Hložek Stanislav - Můj čas (zo seriálu Sanitka) \[text a...](https://www.yousongs.cz/pisen/15211-Hlozek-Stanislav-Muj-cas-\(zo-serialu-Sanitka\).aspx?utm_source=&utm_medium=&utm_campaign=)  
+- ### [Hana Zagorová: Můj čas - text piesne, videoklip, mp3](https://hudba.zoznam.sk/hana-zagorova/piesen/muj-cas/)  
+- # --------------oči má 
+- # **Otevírací a ordinační dobu si vždy ověřte na webu lékaře nebo po telefonu.**
+-  ### 👵 Domácí zdravotní péče a pečovatelská služba
+-  ### Pohotovost
+-  ## MUDr. Radmila Krausová
+- # aaa 
+- # *C* Flétna: Kolik mám ještě dní, než přijde poslední, jak dlouho budu zpívat a hrát, kolik je na zemi cest, ...
+- # Kolik je smutného když mraky černé jdou lidem nad hlavou smutnou dálavou já slyšel příběh, který velkou pravdu měl ...
+- # *G*, bpm 138 Z kraje týdne málo jsem ti vhod ve středu pak ztrácíš ke 
+- # Šel včera městem m###### už a šel po hlavní třídě, šel včera městem muž a já ho z okna viděl, na flétnu chorál hrál, znělo ...
+- # And I try, oh my god do I try  
+- # stál jsem a hleděl jsem, hleděl jsem nahoru,  
+- ## aaa Enables emoji support for workspaces, allowing users to pick an emoji as the workspace icon. – Mac, Windows, Linux
+- ### Enables the ability to switch between workspaces within a single browser window, without needing to open a new window for each workspace. – Mac, Windows, Linux
+- ## aaa Enable the ability to pin workspaces for quick access. Pinned workspaces will appear in the browser frame and at the top of the menu. – Mac, Windows, Linux
+- ###  Allows Windows to show open Microsoft Edge tabs in OS experiences like Alt + Tab, pinned sites, and more. – Windows
+- ## edge://settings/ai . – Mac, Windows, Linux
+- #### Enables on device AI model to log and save debug messages that can be shown in the internals page. – Mac, Windows, Linux, Android
+- ### Enables Copilot explanations for error messages in the DevTools Console. – Mac, Windows, Linux
+- ### Enables using Copilot in the Microsoft Edge Sidebar to explain HTML elements and CSS styles. – Mac, Windows, Linux
+- #### Enables privacy mitigations for the heavy ad intervention. Disabling this makes the intervention deterministic. Defaults to enabled. – Mac, Windows, Linux, Android
+- ### Enables the Web Machine Learning Neural Network (WebNN) API. Spec at https://www.w3.org/TR/webnn/ – Mac, Windows, Linux, Android
+- ##### Enables the three-party verifier/holder/issuer identity model. – Mac, Windows, Linux, Android
+- #### Enables opening links from the browser in an installed PWA. Currently under reimplementation. – Mac, Windows, Linux
+- ### Enables the protocol monitor panel, which displays the DevTools Protocol (CDP) traffic between DevTools and the browser. – Mac, Windows, Linux, Android
+- ## Security
+- ## Simplicity
+- ## Speed
+- ## Sustainability
+- ## Option 1
+- ## Option 2
+- ## Upgrade your PCs and Macs to ChromeOS Flex
+- ## ChromeOS Flex Help
+- - - - # gh\_martin12333
+- ### [Hana Zagorová - Můj čas - text](https://www.karaoketexty.cz/texty-pisni/zagorova-hana/muj-cas-4217)
+- ### [Můj čas - 1984 - 3:21](http://zagorovahana.cz/modules.php?name=Reviews&rop=showcontent&id=547)
+- ### [Petr Kotvald a Stanislav Hložek - Můj čas - text](https://www.karaoketexty.cz/texty-pisni/petr-kotvald-a-stanislav-hlozek/muj-cas-464043)
+- ### [Hložek Stanislav - Můj čas (zo seriálu Sanitka) \[text a...](https://www.yousongs.cz/pisen/15211-Hlozek-Stanislav-Muj-cas-\(zo-serialu-Sanitka\).aspx?utm_source=&utm_medium=&utm_campaign=)
+- ### [Hana Zagorová: Můj čas - text piesne, videoklip, mp3](https://hudba.zoznam.sk/hana-zagorova/piesen/muj-cas/)
+- ### [Hana Zagorová - Můj čas - text](https://www.karaoketexty.cz/texty-pisni/zagorova-hana/muj-cas-4217)
+- ### [Můj čas - 1984 - 3:21](http://zagorovahana.cz/modules.php?name=Reviews&rop=showcontent&id=547)
+- ### [Petr Kotvald a Stanislav Hložek - Můj čas - text](https://www.karaoketexty.cz/texty-pisni/petr-kotvald-a-stanislav-hlozek/muj-cas-464043)
+- ### [Hložek Stanislav - Můj čas (zo seriálu Sanitka) \[text a...](https://www.yousongs.cz/pisen/15211-Hlozek-Stanislav-Muj-cas-\(zo-serialu-Sanitka\).aspx?utm_source=&utm_medium=&utm_campaign=)
+- ### [Hana Zagorová: Můj čas - text piesne, videoklip, mp3](https://hudba.zoznam.sk/hana-zagorova/piesen/muj-cas/)
 - #    𝄆 repeatSpace 𝄇
 - #    ||: repeatSpace :||
 - # // ℹ️ℹ️🆘⚠️ User really should TURN OFF .rrr.AUTO-CLICK .rrr IN RSIGUARD 20261017
