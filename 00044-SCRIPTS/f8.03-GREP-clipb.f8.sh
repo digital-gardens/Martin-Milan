@@ -63,7 +63,19 @@ cp c1  c9
 #grep -v ''   - - #
 grep -v -E  '^ *- -' c9  >v1
 wc v1
+
+grep -o -E '[^ ].*' v1  >v2
+grep -o -E '[^- ].*' v1  >v3
+grep -o -E '[^- "].*' v1  >v4
+wc v2
+wc v3
+wc v4
+
+
 cp v1  v9
+cp v2  v9
+cp v3  v9
+cp v4  v9
 
 sort -u v9  |wc
  #
@@ -80,6 +92,33 @@ export LC_ALL=C
 
 
 cut -c 1 v9  | sort -u  | wc
+cut -c 1 v9  | sort -u  | tr -d '\n'  | code -
+#	 !"#$&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~┬├─┼╬Γ∩≡
+#`
+ all ascii
+#!"#$
+%
+
+cut -c 1 v9  | sort | uniq -c |code -
+
+|code -
+cut -c 1-2 v9  | sort | uniq -c| sort -n -r | head -n 100 | code -
+
+cut -c 1-3 v9  | tr 'A-Z' 'a-z' | sort | uniq -c | sort -n -r | head -n 240 | code -
+cut -c 1-4 v9  | tr 'A-Z' 'a-z' | sort | uniq -c | sort -n -r | head -n 220 |code -
+
+grep -o -E '^"?\w+[:]' v9  | tr 'A-Z' 'a-z' | sort | uniq -c | sort -n -r | head -n 220 |code -
+
+
+code -
+##cut -c 1-3 v9  | sort | uniq  --ignore-case -c| sort -n -r |code -
+ -c| sort -n -r |code -
+
+  | head -n 20 >u1
+| od -x
+ -c
+  | tr -d '\n'  | code -
+ -u  | tr -d '\n'  | code -
 
 
 grep  -E  -i       --no-filename      '^ *[-] [- ]*[#]+'         *.clipboard_log.*           	 >"C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\grep---aaa.txt.md"
