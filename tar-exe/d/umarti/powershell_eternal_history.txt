@@ -14144,3 +14144,25 @@ mkdir skill-md---okf-bundle---related
 bash
 totalcmd C:\Users\marti\AppData\Local\Microsoft\WindowsApps\Claude_pzs8sxrjxfjjc
 bash
+$f = 'C:\Users\marti\OneDrive\Dokumenty\00-MM\Out-GridView\g.txt'
+$c=Get-Content $f
+$c
+$s=$c | Out-GridView -PassThru
+$s
+$f=$s
+$c=Get-Content $f
+$c
+$s=$c | Out-GridView -PassThru
+$s
+$f=$s
+$f.Length
+while($f -ne '') {`
+  $f.Length`
+  $c=Get-Content $f`
+  $c`
+  $s=$c | Out-GridView -PassThru`
+  $s`
+  $f=$s`
+}
+cd C:\Users\marti\OneDrive\Dokumenty\00-MM\Out-GridView\
+. C:\Users\marti\OneDrive\Dokumenty\00-MM\Out-GridView\f5.Out-GridView.f5.ps1
