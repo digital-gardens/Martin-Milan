@@ -2425,3 +2425,13 @@
   -   - - # #q    autohotkey  reload 
   - - - #
   -   - - #
+  -   - - #
+  -   - - #
+  - - ###### *** WARNING *** The locale specified by the environment affects sort order. Set LC_ALL=C to get the traditional sort order that uses native byte values.
+  - - ###### *** WARNING *** The locale specified by the environment affects sort order. Set LC_ALL=C to get the traditional sort order that uses native byte values.
+  - - ## export LC_ALL=C
+  - ##### - #aaa Bmp 130 1. sloka Dávám sbohem všem břehům proklatejm který v drápech má ďábel sám, bílou přídí šalupa My Grave míří ...
+  - #### - ℹ️ #aaaa #zpívám  capo2 Na dlani jednu z tvých řas, do tmy se koukám, hraju si písničky tvý, co jsem ti psal, je skoro půlnoc a z ...
+  - ### - ℹ️ #aaaaa *G*, ve 3/4 rytmu: 155 bpm 1. Máš, má ovečko, dávno spát, už píseň ptáků končí Kvůli nám přestal vítr vát, jen můra ...
+  - #### Bmp 100 1. Když mě brali za vojáka, stříhali mě dohola, já vypadal jsem jako blbec, jak ti všichni doko la, la, la, ... 
+  - #	 !"#$&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
