@@ -14166,3 +14166,25 @@ while($f -ne '') {`
 }
 cd C:\Users\marti\OneDrive\Dokumenty\00-MM\Out-GridView\
 . C:\Users\marti\OneDrive\Dokumenty\00-MM\Out-GridView\f5.Out-GridView.f5.ps1
+gci
+gci -OutVariable $x
+$x.length
+gci -OutVariable x
+$x.length
+$x.GetType()
+$x = gci
+$x.length
+$x.GetType()
+$f = 'C:\Users\marti\OneDrive\Dokumenty\00-MM\Out-GridView\'
+$c=Get-ChildItem $f
+$c
+$c|fl
+$s=$c | Out-GridView -PassThru
+$s
+$s|fl
+$s|get-member
+$s|get-member|fl
+$s|get-member|ogv
+$s|get-member|ogv -passthru
+$x = get-clipboard | ogv -passthru
+get-clipboard | ogv -passthru | set-clipboard

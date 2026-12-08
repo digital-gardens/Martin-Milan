@@ -2437,3 +2437,4 @@
   - #	 !"#$&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
 - #    Get-Process | Out-GridView
   - ## Examples
+  - #q     ise {

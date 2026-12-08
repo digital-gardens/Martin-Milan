@@ -39,3 +39,15 @@ Get-ChildItem -Path 'Registry::HKEY_CLASSES_ROOT'
 explorer.exe  microsoft-edge:
 explorer.exe ms-search:
 explorer.exe ms-windows-search:
+. 'C:\Users\marti\OneDrive\Dokumenty\00-MM\Out-GridView\f5.Out-GridView.f5.ps1'
+. 'C:\Users\marti\OneDrive\Dokumenty\00-MM\Out-GridView\gci.Out-GridView.f5.ps1'
+gci
+gci -OutVariable x
+gci -OutVariable $x
+x.length
+$x.length
+$x.GetType()
+$x.length
+$x = gci
+$x.length
+$x.GetType()
