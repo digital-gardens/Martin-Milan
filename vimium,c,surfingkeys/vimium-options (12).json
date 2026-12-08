@@ -1,0 +1,17 @@
+{
+  "exclusionRules": [
+    {
+      "passKeys": "",
+      "pattern": "https?://mail.google.com/*"
+    },
+    {
+      "passKeys": "",
+      "pattern": "https?://www.google.comxxxxx/*"
+    },
+    {
+      "passKeys": "",
+      "pattern": "https?://vscode.dev/*"
+    }
+  ],
+  "settingsVersion": "2.4.2"
+}
