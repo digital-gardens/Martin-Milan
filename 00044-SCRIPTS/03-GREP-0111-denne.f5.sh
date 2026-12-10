@@ -26,6 +26,8 @@ pwd
 # grep   -o     -R -E   -i       --no-filename     '.{0,12}[-.#]a{3,}\b.{0,12}
 #grep  -o    -R -E   -i   --no-filename     '.{0,12}[-.# /\\]a{3,}\b.{0,12}'
 
+# yyyy debug   totalcmd  files compare by content grep-o-20261210--aaa
+
 grep  -o    -R -E   -i   --no-filename     '.{0,120}[-.\t# /\\]a{3,}\b.{0,120}'         "0111--~1"         >"C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\grep-o-20261210--aaa.txt"
 #>"G:\0004-LINKS\0111--songs--music--lyrics\4-02-grep\grep-o-20261210--aaa.txt"
 
