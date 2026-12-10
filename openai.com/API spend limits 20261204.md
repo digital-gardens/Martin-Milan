@@ -6,7 +6,7 @@ C:\Users\marti\OneDrive\Dokumenty\00-MM\openai.com\openai.com-api--billing--vs--
 
 💛
 Thank you 🎵 very much for your warning
-I will investigate the issue 
+I investigated the issue 
 
  https://platform.openai.com/settings/organization/billing/overview
 

@@ -55,7 +55,16 @@ $s|get-member|ogv
 $s|get-member|ogv -passthru
 |fl
 
+
+
+
 $x = get-clipboard | ogv -passthru | set-clipboard
+
+get-clipboard | ogv -passthru | set-clipboard
+
+
+
+get-startapps| ogv -passthru
 
 
 fail ... no variable viewer
