@@ -39,6 +39,8 @@ git commit  -v --dry-run   -m "initial commit"
 i will use file history in vscode to see the changes
 
 "G:\0004-LINKS\0111--songs--music--lyrics\4-02-grep\grep-o-20261210--aaa.txt"
+"C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\grep-o-20261210--aaa.txt"
+
 
 grep---aaa.txt.md"
 

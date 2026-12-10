@@ -16,8 +16,11 @@ pwd
 
 #grep  -E  -i   -R  'laif|\w[@]\w+'   .
 
+#  '.{0,10}a{3}.{0,10}'
 
-grep   -o     -R -E   -i       --no-filename      '.{0,10}a{3}.{0,10}'         "0111--~1"         >"G:\0004-LINKS\0111--songs--music--lyrics\4-02-grep\grep-o-20261210--aaa.txt"
+grep   -o     -R -E   -i       --no-filename      '.{0,120}[-.#]a{3}.{0,120}'         "0111--~1"         >"C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\grep-o-20261210--aaa.txt"
+#>"G:\0004-LINKS\0111--songs--music--lyrics\4-02-grep\grep-o-20261210--aaa.txt"
+
 # | sed -E 's/^( *[-] +)[#]{6,}/\1/'  |  sed -E 's/^( *[-] +)(.{0,10}[#]a{5})/\1 ### \2/'  >"C:\Users\marti\OneDrive\Dokumenty\00-MM\0111--songs--music--lyrics----písně--texty\grep---aaa.txt.md"
 
 
@@ -31,7 +34,7 @@ grep   -o     -R -E   -i       --no-filename      '.{0,10}a{3}.{0,10}'         "
 
 
 echo end
-sleep 5
+#sleep 5
 
 #echo read x
 #read x
