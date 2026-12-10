@@ -8,6 +8,8 @@ export LC_ALL=C
 
 
 
+
+
 # - ## #todo   #test   .rr   clipb  w w @ - #
 
 #ls
@@ -24,6 +26,12 @@ pwd
 cd "C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir"  #\0.clipboard_log.rr.n8.txt.md"
 pwd
 
+mkdir /d/GIT-bk04/ClipboardChange.git
+
+git init --separate-git-dir=/d/GIT-bk04/ClipboardChange.git
+git add -v --dry-run    .
+
+git commit -m "initial commit"
 
 #ls
 #sleep 5

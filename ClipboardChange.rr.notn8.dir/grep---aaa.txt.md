@@ -2461,3 +2461,8 @@
 - ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
   - - ## Originál: *G*, 108 bpm Vyhrávka: 1. No tak mi zatancuj ať náladu mám A dej mi celou noc já nechci bejt sám Hlavní ...
   - ###### - rem eventvwr ...  ms win task sch
+  - - ### 130 bmp 1. Býval jsem chudý jak kostelní myš. Na půdě půdy jsem míval svou skrýš. Pak jednou v létě řek jsem si pať, ...
+  - # - ## #todo   #test   .rr    Dokumenty 0111 w w @ - #
+  - # - ## #todo   #test   .rr    Dokumenty 0111 w w @ - #
+  - ### [Petr Kotvald a Stanislav Hložek - Můj čas - text](https://www.karaoketexty.cz/texty-pisni/petr-kotvald-a-stanislav-hlozek/muj-cas-464043)
+  - ### [Petr Kotvald a Stanislav Hložek - Můj čas - text](https://www.karaoketexty.cz/texty-pisni/petr-kotvald-a-stanislav-hlozek/muj-cas-464043)
