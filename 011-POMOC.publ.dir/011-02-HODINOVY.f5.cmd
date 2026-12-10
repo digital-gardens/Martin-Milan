@@ -10,6 +10,8 @@ rem can cmd handle tab characters in cmd files
 	rem timeout.exe 3
 
 
+
+rem eventvwr ...  ms win task sch ... f5
 rem #debug.  yyyy  win m  hodin.cmd    or .  in win q scheduled tasks  aaaa aaaa yyyy              .f5 to refresh the listing
 rem # - ## #todo   #test   .rr   .... use   w w   in some .md file
 	rem ? @ - #
@@ -18,13 +20,16 @@ rem # - ## #todo   #test   .rr   .... use   w w   in some .md file
 
 
 rem #debug file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\011-POMOC.publ.dir\f8.011-02-HODINOVY.f8.cmd
-rem  .f5    .cmd
+	rem  .f5    .cmd
+
 
 
 rem JB maybe #todo %OneDrive%\ in the scheduled task -- is it possible to use %% ... %OneDrive% in the scheduled task, or does it have to be the full path, e.g. C:\Users\marti\OneDrive\Dokumenty?
 
 
-rem not interest maybe.... the following. ai generated.. do such things happen ?? .. the .cmd file is called, but the .cmd file does not run, because it is in the OneDrive folder, and OneDrive is not running yet
+
+rem not interest maybe.... the following words are ai generated.. do such things happen ?? .. the .cmd file is called, but the .cmd file does not run, because it is in the OneDrive folder, and OneDrive is not running yet
+
 
 
 rem done edit edit yy ..  NOW THE WINDOWS TASK SCHEDULER CALLS again  THE .CMD FILE
