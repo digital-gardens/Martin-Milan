@@ -2467,3 +2467,14 @@
   - ### [Petr Kotvald a Stanislav Hložek - Můj čas - text](https://www.karaoketexty.cz/texty-pisni/petr-kotvald-a-stanislav-hlozek/muj-cas-464043)
   - ### [Petr Kotvald a Stanislav Hložek - Můj čas - text](https://www.karaoketexty.cz/texty-pisni/petr-kotvald-a-stanislav-hlozek/muj-cas-464043)
   - # not ignore r8 files because this repo is private C:\Users\marti\OneDrive\Dokumenty\0111--songs--music--lyrics----písně--texty\.gitignore
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - - ###### *C* !Táhněte do háje všichni pryč, chtěl jsem jít do ráje a nemám klíč, jak si tu můžete takhle žrát, ztratil jsem ...
+  - - ###### *C* !Táhněte do háje všichni pryč, chtěl jsem jít do ráje a nemám klíč, jak si tu můžete takhle žrát, ztratil jsem ...
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - ###### - https://chatgpt.com/settings/billing
+  - ###### - potvrzujeme platbu kartou 0012 ve výši 24,20 USD ze dne 24. 11. 2026 u OPENAI *CHATGPT SUBSCR.
+  - ###### - Platba kartou u OPENAI *CHATGPT SUBSCR
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ######   csas.cz
+  - - ###### K Jihočeskému eidamu se skvěle hodí známá jihočeská lidová píseň „Už se ten Tálínskej rybník nahání“.
+  - - ###### *Emi* Zas mě tu máš, nějak se mračíš vybledlej smích už ve dveřích. S čelenkou z perel svatozář strácíš kolik se ...
