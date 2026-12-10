@@ -2466,3 +2466,4 @@
   - # - ## #todo   #test   .rr    Dokumenty 0111 w w @ - #
   - ### [Petr Kotvald a Stanislav Hložek - Můj čas - text](https://www.karaoketexty.cz/texty-pisni/petr-kotvald-a-stanislav-hlozek/muj-cas-464043)
   - ### [Petr Kotvald a Stanislav Hložek - Můj čas - text](https://www.karaoketexty.cz/texty-pisni/petr-kotvald-a-stanislav-hlozek/muj-cas-464043)
+  - # not ignore r8 files because this repo is private C:\Users\marti\OneDrive\Dokumenty\0111--songs--music--lyrics----písně--texty\.gitignore

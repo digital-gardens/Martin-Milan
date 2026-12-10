@@ -31,7 +31,25 @@ mkdir /d/GIT-bk04/ClipboardChange.git
 git init --separate-git-dir=/d/GIT-bk04/ClipboardChange.git
 git add -v --dry-run    .
 
-git commit -m "initial commit"
+# abandoned
+git commit  -v --dry-run   -m "initial commit"
+
+
+cd "G:\0004-LINKS\0111--songs--music--lyrics\4-02-grep"
+git add -v --dry-run    ..
+git add -v    ..
+-v
+git commit   --dry-run   -m "git gui failed on emoji in filename" | head -n 20
+git commit  -a     -m "git gui failed on emoji in filename"
+| head -n 20
+git push
+
+cd "G:\0004-LINKS\0111--songs--music--lyrics"
+git add -v --dry-run    .
+git add -v .
+
+git status
+git commit  -a     -m "git failed on long filename"
 
 #ls
 #sleep 5
