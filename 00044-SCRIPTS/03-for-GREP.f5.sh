@@ -57,6 +57,7 @@ pwd
 #grep -R -E   -i  -m 1     $opf        "$ra|$rb|$re"    .
 re='[#]a{5}[^a]'
 re='^[-+*   \t]*[#]|^(title|source|description|domain)[:][    ]'
+re='^[-+*   \t]*[#]|^(title|source|description|domain)[:][    ]|,,'
 echo "$re"
 
 cd "C:\Users\marti\OneDrive\Dokumenty\5.Clippings"

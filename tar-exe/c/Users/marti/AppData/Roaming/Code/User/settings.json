@@ -492,7 +492,7 @@
 
 	"highlight.regexFlags": "gi",
 
-// #T ODO #test #highlight #regexes #settings  aaa  #aaa
+// #T ODO #test #`high`light #regexes #settings  aaa  #aaa
 
 	"highlight.regexes": {
 
