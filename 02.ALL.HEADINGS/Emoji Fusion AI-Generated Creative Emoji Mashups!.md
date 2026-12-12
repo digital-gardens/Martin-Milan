@@ -4,9 +4,11 @@ domain: "google.com"
 ## Web results
 ### [Emoji Mashup Gallery | SymbolMix](https://symbolmix.com/gallery)
 ### [Create Emoji Mashups in Seconds with These Emoji Makers](https://blog.tcea.org/emoji-makers/)
+22\. 9. 2023 — Create Emoji Mashups in Seconds with These Emoji Makers · Tool #1: *AI-Powered Emoji Generator* · Tool #2: Google's Emoji Kitchen · Tool #3: EmojiMix.
 ### [Emoji Combiner - Mix Two Emojis with AI Online](https://www.photosstyle.com/effects/emoji-combiner)
 ### [Your Emoji Kitchen Dreams Are About to Get More Organized](https://android.gadgethacks.com/news/your-emoji-kitchen-dreams-are-about-to-get-more-organized/)
 ### [emojimix by Tikolu](https://emoji.mx/)
+*Combine two emojis into one*. Over 50,000 combinations are available! Share them with your friends and compete for the #1 spot on the daily leaderboard.
 ### [10 fun facts about emoji for World Emoji Day](https://blog.google/products-and-platforms/platforms/android/world-emoji-day-2024/)
 ### [Are mashup emojis (from gboard) created by human?](https://www.reddit.com/r/gboard/comments/kmsdhg/are_mashup_emojis_from_gboard_created_by_human/)
 ### [Animated Emoji Technology](https://lumenci.com/blogs/animated-emoji-technology/)

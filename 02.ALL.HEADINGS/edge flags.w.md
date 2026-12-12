@@ -21,6 +21,7 @@ source: "file:///C:/Users/marti/OneDrive/11c3aaaa/ClipboardChange.rr.n8.dir/edge
 ## WebAssembly baseline compiler
 ## WebAssembly lazy compilation
 ## WebAssembly tiering
+Enables tiered compilation of WebAssembly (will tier up to TurboFan if #enable-webassembly-baseline is enabled). – Mac, Windows, Linux, Android
 ## Future V8 VM features
 ## GPU rasterization
 ## Experimental Web Platform features
@@ -43,6 +44,7 @@ source: "file:///C:/Users/marti/OneDrive/11c3aaaa/ClipboardChange.rr.n8.dir/edge
 ## Record web app debug info
 ## Connect to Cast devices on all IP addresses
 ## Allow all sites to initiate mirroring
+When enabled, allows all websites to request to initiate tab mirroring via Presentation API. Requires #cast-media-route-provider to also be enabled – Mac, Windows, Linux
 ## Enables logging of all Cast messages.
 ## Toggle hardware accelerated H.264 video encoding for Cast Streaming
 ## Toggle hardware accelerated VP8 video encoding for Cast Streaming
@@ -94,6 +96,7 @@ source: "file:///C:/Users/marti/OneDrive/11c3aaaa/ClipboardChange.rr.n8.dir/edge
 ## Generate Web Apps Remix
 - ###### Enables Generate Web Apps (GWA) to remix a group of web pages into a new web app with Copilot. – Mac, Windows, Linux
 ## Edge Omnibox Focus Ring MAI Colors and Sizes
+                                       Default                                                    Enabled                                                    Enabled Omnibox light/dark mode colors #242424/#DEDEDE, size 32px, V:4px padding                                                    Enabled Omnibox light/dark mode colors #464FEB/#B0BEFF, size 32px, V:4px padding                                                    Enabled Omnibox light/dark mode colors #2169EB/#235CCF, size 36px, V:6px padding                                                    Enabled Omnibox light/dark mode colors #242424/#DEDEDE, size 36px, V:6px padding                                                    Enabled Omnibox light/dark mode colors #464FEB/#B0BEFF, size 36px, V:6px padding                                                    Disabled                                 
 ## Omnibox nav-aware search history decay window
 ## Commercial Copilot: Route MSA accounts through BizChat
 ## Edge Copilot Mode

@@ -2523,3 +2523,6 @@
   - #011-POMOC ,,,x
   - ###### - 		"(^|\\s)([#]\\w+|[qwerasdf]{0,1}[.,]+\\w+)(.{0,6})"
   -   - ###### - 		"(^|\\s)([#]\\w+|[qwerasdf]{0,1}[.,]+\\w+)(.{0,6})"
+  - #20261212
+  - #for file in *.md; do
+  - #AAAAa Aaaa EMAILY.txt, e-maily nejnovější verze 241.8, KONTAKTY, nová telefonní čísla, telefony, rodná čísla, NONSHADOW, NEKOPIE #emergency
