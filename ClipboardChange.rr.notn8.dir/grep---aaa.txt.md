@@ -2478,3 +2478,43 @@
 - ######   csas.cz
   - - ###### K Jihočeskému eidamu se skvěle hodí známá jihočeská lidová píseň „Už se ten Tálínskej rybník nahání“.
   - - ###### *Emi* Zas mě tu máš, nějak se mračíš vybledlej smích už ve dveřích. S čelenkou z perel svatozář strácíš kolik se ...
+  - # yyyy debug   totalcmd  files compare by content grep-o-20261210--aaa
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - ###### - Listen for "Hey, Copilot"
+  - ###### - Import your cookies, browsing history, payment info, saved passwords, and autofill data from Microsoft Edge each time you open Copilot. You can stop importing anytime in Settings.
+  - ###### - Choose the data you want Copilot to bring over when it starts.
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\9Screenpresso\2026-12-11_17h50_53.png
+  - - ###### youtube share
+  - - ###### youtube. nastavení.. sdílejte co hrajete často 
+  - ###### youtube. nastavení.. sdílejte co hrajete často ... hudba
+  - ###### - https://music.youtube.com/settings
+  -  - ###### První    Předchozí  1 - 2 - 3 - 4 - 5 - 6  Další    Poslední 
+  - - ###### some emoji 
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ###### $ 
+- ###### ```
+- # existují nějaké triky, jak zvládat mírnou formu Alzheimerovy choroby? // téma č. 20261212
+- # could there be any coping tricks for mild alzheimer's disease? // topic id 20261212 
+  - # could there be any coping strategies for alzheimer's disease?
+  - # could there be any coping strategies for alzheimer's disease?  - - # could there be any coping tricks for mild alzheimer's disease?
+  - ###### - Tiché přestávky. Únava paměť zhoršuje. Dopřejte si krátkou, klidnou pauzu – procházku, sklenici vody nebo pár minut hudby – ještě než naroste frustrace.
+- ######   - Související píseň: „With a Little Help from My Friends“ od The Beatles (nebo česky třeba „S pomocí přátel“).
+  - ###### - „Tahák“ na kartičce. Mějte v peněžence nebo u telefonu malou kartičku s důležitými telefonními čísly, domácí adresou a jmény blízkých.
+  - - # could there be any coping tricks for mild alzheimer's disease?
+  - - # existují nějaké triky, jak zvládat mírnou formu Alzheimerovy choroby? // téma č. 20261212
+  - - # existují nějaké triky, jak zvládat mírnou formu Alzheimerovy choroby? // téma č. 20261212
+  - - # prosím o nějaké triky, jak zvládat mírnou formu Alzheimerovy choroby // téma č. 20261212
+- ######   - Pravidelné přestávky: Krátký odpočinek ještě předtím, než nastoupí úplné vyčerpání, udržuje mysl déle svěží.
+  - ###### - Potvrzení činnosti nahlas: Když zamykáte dveře, vypínáte sporák nebo odkládáte důležitou věc, řekněte si to krátce nahlas (např. „Sporák je vypnutý, teď jdu do pokoje“). Sluchová stopa se ukládá lépe než automatický pohyb.
+  - ###### - Krátké psané návody: K obsluze spotřebičů, počítače nebo méně častým postupům se vyplatí mít po ruce jednoduchý bodový tahák.
+  -   - ###### - Tiché přestávky. Únava paměť zhoršuje. Dopřejte si krátkou, klidnou pauzu – procházku, sklenici vody nebo pár minut hudby – ještě než naroste frustrace.
+  - ###### - // to je jen kopie z jiné konverzace ... pro úplnost
+  -   - ###### - „Tahák“ na kartičce. Mějte v peněžence nebo u telefonu malou kartičku s důležitými telefonními čísly, domácí adresou a jmény blízkých.
+  - ###### - Zaznamenáno k tématu 20261212 – papírová kartička je výborný a spolehlivý doplněk, protože funguje i ve chvíli, kdy se vybije telefon nebo když člověk ve spěchu tápe.
+  - ###### - Dvě místa: Jednu kopii mít stále v peněžence a druhou doma na pevném místě, například u nabíječky telefonu.
+  - ###### - Jedno centrální místo. Používejte jednu velkou bílou tabuli nebo nástěnný kalendář na místě, kudy často chodíte. Zapisujte tam plán dne, schůzky i drobné připomínky.
+  - ###### - K plánování týdne a přehledu o jednotlivých dnech se s nadsázkou hodí píseň „Eight Days a Week“ od The Beatles – i když má kalendář jen sedm kolonek, s dobrým systémem se toho dá zvládnout překvapivě hodně.
+  - ###### - Budíky s popiskem. Nastavujte v telefonu nebo chytrém reproduktoru připomínky, které přesně řeknou, co udělat, nejen zazvoní. „Vzít večerní léky“ funguje mnohem lépe než obyčejné pípnutí.
+  - ###### - Kapesní zápisník. Noste jeden malý zápisník a tužku stále ve stejné kapse. Zapisujte si jména, úkoly nebo myšlenky hned, jak se objeví.
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - - ###### Na krásu tvou chci víno pít, ať mátou dýchá, k rtům ať lne, ať skrývá síly kouzelné tvých zřítelnic ať ztápí třpyt, ... ,,, 
