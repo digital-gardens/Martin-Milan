@@ -57,6 +57,8 @@ pwd
 #grep -R -E   -i  -m 1     $opf        "$ra|$rb|$re"    .
 re='[#]a{5}[^a]'
 re='^[-+*   \t]*[#]|^(title|source|description|domain)[:][    ]'
+
+#20261212
 re='^[-+*   \t]*[#]|^(title|source|description|domain)[:][    ]|,,'
 echo "$re"
 
@@ -64,7 +66,10 @@ cd "C:\Users\marti\OneDrive\Dokumenty\5.Clippings"
 pwd
 cd "C:\Users\marti\OneDrive\Dokumenty\0111--songs--music--lyrics----písně--texty\5.Clippings"
 pwd
-for file in *.md; do
+
+#20261212
+#for file in *.md; do
+for file in   *.*  ; do
 	#echo Processing "$file"
 	#echo Processing "$file"
 	#echo to "C:\Users\marti\OneDrive\Dokumenty\00-MM\02.ALL.HEADINGS/$file"

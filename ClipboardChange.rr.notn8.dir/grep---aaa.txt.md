@@ -2518,3 +2518,8 @@
   - ###### - Kapesní zápisník. Noste jeden malý zápisník a tužku stále ve stejné kapse. Zapisujte si jména, úkoly nebo myšlenky hned, jak se objeví.
 - ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
   - - ###### Na krásu tvou chci víno pít, ať mátou dýchá, k rtům ať lne, ať skrývá síly kouzelné tvých zřítelnic ať ztápí třpyt, ... ,,, 
+  - ###### - 		"(^|\\s)([qwerasdf]{0,1}[.,]+[a-z]+)(.{0,6})"
+  - #repeatSpace
+  - #011-POMOC ,,,x
+  - ###### - 		"(^|\\s)([#]\\w+|[qwerasdf]{0,1}[.,]+\\w+)(.{0,6})"
+  -   - ###### - 		"(^|\\s)([#]\\w+|[qwerasdf]{0,1}[.,]+\\w+)(.{0,6})"
