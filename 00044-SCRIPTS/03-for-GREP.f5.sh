@@ -68,6 +68,10 @@ re='((^|\s)[#]\w)|^[-+*   \t]*[#]|^(title|source|description|domain)[:][    ]'
 re='((^|\s)[#]\w)|^[-+*   \t]*[#]|^(title|source|description|domain)[:][    ]'
 #re='((^|\s)[#]\w)|,,|^[-+*   \t]*[#]|^(title|source|description|domain)[:][    ]'
 re='((^|\s)([#]\w))|^[-+*   \t]*[#]|^(title|source|description|domain)[:][    ]'
+re='((^|\s)([#]\w|[a-z]{0,1}[.,]+\w))|^[-+*   \t]*[#]|^(title|source|description|domain)[:][    ]'
+re='((^|\s)([#]\w|[qwxy]{0,1}[.,]+\w))|^[-+*   \t]*[#]|^(title|source|description|domain)[:][    ]'
+#20261212 #debug sx hilit  in clipbo.md ```  ``` C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\9.clipboard_log.rr.n8.txt.md
+
 echo "$re"
 
 cd "C:\Users\marti\OneDrive\Dokumenty\5.Clippings"

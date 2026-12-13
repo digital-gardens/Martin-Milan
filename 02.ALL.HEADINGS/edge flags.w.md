@@ -199,6 +199,7 @@ When enabled, allows all websites to request to initiate tab mirroring via Prese
 ## FedCmLightweightMode
 ## FedCmMetricsEndpoint
 ## FedCmWithoutWellKnownEnforcement
+Supports configURL that's not in the IdP's .well-known file. – Mac, Windows, Linux, Android
 ## FedCmSegmentationPlatform
 ## DigitalCredentials
 - ##### Enables the three-party verifier/holder/issuer identity model. – Mac, Windows, Linux, Android
