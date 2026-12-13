@@ -2526,3 +2526,10 @@
   - #20261212
   - #for file in *.md; do
   - #AAAAa Aaaa EMAILY.txt, e-maily nejnovější verze 241.8, KONTAKTY, nová telefonní čísla, telefony, rodná čísla, NONSHADOW, NEKOPIE #emergency
+  -   - #20261212
+  -   - ###### - 		"(^|\\s)([#]\\w+|[qwerasdf]{0,1}[.,]+\\w+)(.{0,6})"
+  - ###### - My goal is a virtual file system that follows this idea of hierarchical notes:
+  - - # #hashtags  ....dotwords .dotphrases 
+  - # is at the beginning of a line or after a whitespace character.
+  - ###### -  *improve performance
+  - ###### - Maybe we can change "match": "(^|\\s)(\\#[\\w\\p{L}\\-\\_]+)" to "match": "(^|\\s)(\\#[^\\s\\#]+)" or sth like that.

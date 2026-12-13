@@ -42,6 +42,11 @@ C:\Users\marti\OneDrive\Dokumenty\251225.publ.dir\other\qqq2511-symptom-tracker.
 [[260207.publ.md.vscode-workspace---enable-all-markdown-extensions.publ.md]]
 
 
+	"markdown-hashtags.file_extensions": [
+		".md"
+	],
+
+
 
 
 

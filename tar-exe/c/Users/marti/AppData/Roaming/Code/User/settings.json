@@ -537,9 +537,14 @@
 		// ...MY         #hash        ,01         .02          .blue .     .. .test a.. .. fdddddadd    ..rdf:type   a.lang.comp
 		// prb dark aa          ..aaaaaaaaaa
 		// debug {0,1}  {0}
-		//  "(^|\\s)([#]\\w+|[qwerasdf]{0,1}[.,]+[a-z]+)(.{0,6})"
+		// z.x  x.z
 
-		"(^|\\s)([#]\\w+|[qwerasdf]{0,1}[.,]+\\w+)(.{0,6})"
+		//  "(^|\\s)([#]\\w+|[qwerasdf]{0,1}[.,]+[a-z]+)(.{0,6})"
+		//"(^|\\s)([#]\\w+|[qwerasdf]{0,1}[.,]+\\w+)(.{0,6})"
+		//"(^|\\s+)([#]\\w+|[qwerasdf]{0,1}[.,]+\\w+)(.{0,6})"
+		//"(^|\\s+)([#]\\w+|[a-z]{0,1}[.,]+\\w+)(.{0,6})"
+		//"(^|\\s+)([#]\\w+|[a-z]{0,1}[.,]+\\w+)(.{0,6})"
+		"(^|\\s+)([#]\\w+|[a-z]{0,1}[.,]+\\w+)(.{0,6})"
 		:
 		{
 			////"filterFileRegex": ".*(?<!CHANGELOG.md)$",
@@ -700,6 +705,9 @@
 	"markdown.math.enabled": false,
 	"chat.math.enabled": false,
 	"editor.accessibilitySupport": "off",
+	"markdown-hashtags.file_extensions": [
+		".md"
+	],
 
 
 

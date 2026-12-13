@@ -257,6 +257,7 @@ https://github.com/foambubble/foam/issues/77
 #2491_  foam ok
 #2491x  foam ok
 #2491y  foam ok
+#hashtags
 
 [[2491]]
 [[249c]]
