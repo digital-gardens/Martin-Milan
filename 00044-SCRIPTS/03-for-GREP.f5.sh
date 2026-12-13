@@ -65,8 +65,9 @@ re='^[-+*   \t]*[#]|^(title|source|description|domain)[:][    ]|,,'
 #
 re='((^|\s)[#]\w)|,,|^[-+*   \t]*[#]|^(title|source|description|domain)[:][    ]'
 re='((^|\s)[#]\w)|^[-+*   \t]*[#]|^(title|source|description|domain)[:][    ]'
+re='((^|\s)[#]\w)|^[-+*   \t]*[#]|^(title|source|description|domain)[:][    ]'
 #re='((^|\s)[#]\w)|,,|^[-+*   \t]*[#]|^(title|source|description|domain)[:][    ]'
-#re='((^|\s)[#]\w)|,,|^[-+*   \t]*[#]|^(title|source|description|domain)[:][    ]'
+re='((^|\s)([#]\w))|^[-+*   \t]*[#]|^(title|source|description|domain)[:][    ]'
 echo "$re"
 
 cd "C:\Users\marti\OneDrive\Dokumenty\5.Clippings"

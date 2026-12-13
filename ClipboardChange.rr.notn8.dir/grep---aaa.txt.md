@@ -2260,6 +2260,7 @@
   - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261201.clipboard_log.rr.n8.txt.md
   - - ###### C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\15-notgrep-🎵-hand.selected-aaa.txt.md
   - - ###### C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\Charri Lay\November 26, 2026.md
+- ###### ----------------------new file 
 - ###### rename v tc
   - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261201.clipboard_log.rr.n8.txt.md
   - - ###### C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\15-notgrep-🎵-hand.selected-aaa.txt.md
@@ -2526,10 +2527,21 @@
   - #20261212
   - #for file in *.md; do
   - #AAAAa Aaaa EMAILY.txt, e-maily nejnovější verze 241.8, KONTAKTY, nová telefonní čísla, telefony, rodná čísla, NONSHADOW, NEKOPIE #emergency
+- ######   - description: "Kotvald Petr - Můj čas (zo seriálu Sanitka) [text a akordy na. můj čas je pouho pouhé prozatím můj čas může říct já už neplatím rád tak rád bych žil a mám jen zbytek sil a času míň  než se mi zdálo před půl hodinou Ref.: příteli chvátej SOS ať jsem i zítra  čím jsem dnes zbav mě tíhy m
   -   - #20261212
-  -   - ###### - 		"(^|\\s)([#]\\w+|[qwerasdf]{0,1}[.,]+\\w+)(.{0,6})"
+      -   - ###### - 		"(^|\\s)([#]\\w+|[qwerasdf]{0,1}[.,]+\\w+)(.{0,6})"
+  - ###### - This extension is disabled globally by the user.
+  - ###### - markdown-hashtags
+  - ###### - vanadium23
+  - ###### - Hashtags for markdown: autocomplete, tree view and references.
   - ###### - My goal is a virtual file system that follows this idea of hierarchical notes:
   - - # #hashtags  ....dotwords .dotphrases 
   - # is at the beginning of a line or after a whitespace character.
   - ###### -  *improve performance
   - ###### - Maybe we can change "match": "(^|\\s)(\\#[\\w\\p{L}\\-\\_]+)" to "match": "(^|\\s)(\\#[^\\s\\#]+)" or sth like that.
+- ###### 1907
+  -       -   - ###### - 		"(^|\\s)([#]\\w+|[qwerasdf]{0,1}[.,]+\\w+)(.{0,6})"
+  - #hashtags
+  - #️⃣aa
+  - # #hashtags pokusy jak vyznacovat importance 
+  - # #hashtags pokusy jak vyznacovat #importance - .aa \aa aaa ℹ️ℹ️ℹ️   #️⃣aa  #aaaaii #aaaaaa  ℹ️ℹ️  [Jméno] ZACHRANKA Kon
