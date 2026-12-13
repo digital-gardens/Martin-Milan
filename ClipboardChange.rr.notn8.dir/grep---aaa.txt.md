@@ -2545,3 +2545,8 @@
   - #️⃣aa
   - # #hashtags pokusy jak vyznacovat importance 
   - # #hashtags pokusy jak vyznacovat #importance - .aa \aa aaa ℹ️ℹ️ℹ️   #️⃣aa  #aaaaii #aaaaaa  ℹ️ℹ️  [Jméno] ZACHRANKA Kon
+  - #re='((^|\s)[#]\w)|,,|^[-+*   \t]*[#]|^(title|source|description|domain)[:][    ]'
+  - #re='((^|\s)[#]\w)|,,|^[-+*   \t]*[#]|^(title|source|description|domain)[:][    ]'
+  - #debug in clipbo.md ```  ```
+  -   #20261212 #debug sx hilit  in clipbo.md ```  ```
+  - #debug sx hilit  in clipbo.md ```  ```
