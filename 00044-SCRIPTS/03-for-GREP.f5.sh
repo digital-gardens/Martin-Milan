@@ -60,8 +60,13 @@ re='^[-+*   \t]*[#]|^(title|source|description|domain)[:][    ]'
 
 #20261212
 re='^[-+*   \t]*[#]|^(title|source|description|domain)[:][    ]|,,'
-# maybe add new regexes from the front
+#maybe add new regexes from the front
+# from json		"(^|\\s+)([#]\\w+|[a-z]{0,1}[.,]+\\w+)(.{0,6})"
+#
 re='((^|\s)[#]\w)|,,|^[-+*   \t]*[#]|^(title|source|description|domain)[:][    ]'
+re='((^|\s)[#]\w)|^[-+*   \t]*[#]|^(title|source|description|domain)[:][    ]'
+#re='((^|\s)[#]\w)|,,|^[-+*   \t]*[#]|^(title|source|description|domain)[:][    ]'
+#re='((^|\s)[#]\w)|,,|^[-+*   \t]*[#]|^(title|source|description|domain)[:][    ]'
 echo "$re"
 
 cd "C:\Users\marti\OneDrive\Dokumenty\5.Clippings"

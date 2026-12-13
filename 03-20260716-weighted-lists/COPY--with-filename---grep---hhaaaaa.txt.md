@@ -9,7 +9,9 @@
 ./03-20260716-weighted-lists/grep---hhaaaaa.txt.md:- #aaaaaa is more important than #aaaaa
 ./03-20260716-weighted-lists/map---with-filename---grep---hhaaaaa.txt.md:./250825-@skupina-meta-informace/NANECISTO-250825-@skupina-meta-informace.f8.md:# Milan B., Martin Milan, vlastní webové stránky, hlavně facebook, google, reddit, whatsapp #250831 #aaaaaaa #00000 #CORE1000
 ./03-20260716-weighted-lists/reddit.md:- #  Joe Dassin
+
 ./03-2512-highlights--annotations---clippings/251212-weighted-tree-md.FILETYPE.lines.publ.md:- .aa \aa aaa ℹ️ℹ️ℹ️   #️⃣aa  #aaaaii #aaaaaa  ℹ️ℹ️  [Jméno] ZACHRANKA Konzultační Centrum [Mobil] 800 888 155
+
 ./03-2512-highlights--annotations---clippings/highlights---aaa-aaaa-hashtags.md:- #aaaaaa is more important than #aaaaa
 ./03-tracker-20260722/03-DENNE-SCAN-books.md:#rrr  #yy #aaaaaa Dr. Shipko's Informed Consent for SSRI Antidepressants
 ./03.publ.dir/0brain-2603-topic-brainstorming-260129.publ.md:#BUG    #AAAAaa Also: OneDrive can behave badly with certain files in Code\User (SQLite DBs, lock files)
