@@ -1,13 +1,13 @@
 # Move WhatsApp to a new Android phone
 
-Old Android phone → Samsung Galaxy S25, **same phone number**.
+Old Android phone → the new phone, **same phone number**.
 
 - Created: 2026-12-15
 - Status: steps not yet tried
 
 ## Situation
 
-- My SIM card is already in the S25.
+- My SIM card is already in the new phone.
 - The old phone has my mom's SIM card in it and will be hers.
 - Daily WhatsApp backups were working on the old phone.
 
@@ -31,10 +31,10 @@ Moving the SIM card does not move or delete the chats. They are still on the old
 
 If WhatsApp on the old phone is already logged out, skip to step 2 and use the last daily backup.
 
-## 2. S25: install and restore
+## 2. The new phone: install and restore
 
-> If WhatsApp is **already active** on the S25 without the old chats, read
-> [WhatsApp is already set up on the S25](#whatsapp-is-already-set-up-on-the-s25) first.
+> If WhatsApp is **already active** on the new phone without the old chats, read
+> [WhatsApp is already set up on the new phone](#whatsapp-is-already-set-up-on-the-new-phone) first.
 
 - [ ] Sign in to the **same Google account** (Android Settings → Accounts).
 - [ ] Connect to Wi-Fi.
@@ -49,7 +49,7 @@ If WhatsApp on the old phone is already logged out, skip to step 2 and use the l
 
 WhatsApp on the old phone gets logged out. That is expected.
 
-## 3. S25: check the result
+## 3. The new phone: check the result
 
 - [ ] Old chats and groups are there.
 - [ ] Some older photos and videos open.
@@ -73,7 +73,7 @@ Only after step 3 is OK, **and** the banking apps, authenticator apps and photos
 Use this if the Google backup is missing or too old. WhatsApp must still be working on the old phone.
 
 1. Put both phones next to each other, with Wi-Fi on.
-2. **S25:** install WhatsApp, verify my number, choose **Transfer from old phone**. A QR code appears.
+2. **The new phone:** install WhatsApp, verify my number, choose **Transfer from old phone**. A QR code appears.
 3. **Old phone:** WhatsApp → **Settings** → **Chats** → **Transfer chats** → start, then scan the QR code.
 4. Keep both phones on and close together until it finishes.
 
@@ -81,24 +81,24 @@ Use this if the Google backup is missing or too old. WhatsApp must still be work
 
 ### Backup not found
 
-- Is the S25 signed in to the same Google account as the backup?
+- Is the new phone signed in to the same Google account as the backup?
 - Is it the same phone number?
 - Did the backup on the old phone really finish?
-- Close WhatsApp on the S25 and start its setup again.
+- Close WhatsApp on the new phone and start its setup again.
 
-### WhatsApp is already set up on the S25
+### WhatsApp is already set up on the new phone
 
-#aaa Old and new chat histories **cannot be merged**. Restoring the old one replaces the new one, so messages received on the S25 since then will be lost.
+#aaa Old and new chat histories **cannot be merged**. Restoring the old one replaces the new one, so messages received on the new phone since then will be lost.
 
-1.  #aaaaa #done  **S25:** turn automatic WhatsApp backup from daily to   **off**, so it does not overwrite the old backup.
+1.  #aaaaa #done  **The new phone:** turn automatic WhatsApp backup from daily to   **off**, so it does not overwrite the old backup.
 2. **Old phone:** check the date of the last backup.
-3. **S25:** in google play,  uninstall WhatsApp, install it again and choose the restore option. #yy
+3. **The new phone:** in google play,  uninstall WhatsApp, install it again and choose the restore option. #yy
    - #yyy why not just delete the local data? 
      - **Answer:** you can, and it is simpler than uninstalling:
-       1. **S25:** Android Settings → Apps → WhatsApp → Storage → **Clear data**.
+       1. **The new phone:** Android Settings → Apps → WhatsApp → Storage → **Clear data**.
        2. Open WhatsApp, verify my number and choose the restore option.
-     - Either way, messages received on the S25 since its setup are lost.
-     - #aaa Clearing data can leave WhatsApp's local backup files on the S25. Before tapping **Restore**, check that the backup's date and size match the old phone's. If they do not, uninstall instead.
+     - Either way, messages received on the new phone since its setup are lost.
+     - #aaa Clearing data can leave WhatsApp's local backup files on the new phone. Before tapping **Restore**, check that the backup's date and size match the old phone's. If they do not, uninstall instead.
 
 
 
@@ -109,7 +109,7 @@ Use this if the Google backup is missing or too old. WhatsApp must still be work
 
 ### SMS code does not arrive
 
-- Check that my SIM card is active in the S25 and can receive a normal SMS.
+- Check that my SIM card is active in the new phone and can receive a normal SMS.
 - Wait for the timer, then choose the phone call option.
 
 ## Sources
@@ -121,4 +121,4 @@ Use this if the Google backup is missing or too old. WhatsApp must still be work
 
 ## Related AI conversations
 
-- Claude - Move WhatsApp to a new Android phone - 20261215
+- Claude - Move to a new Android phone - 20261215
