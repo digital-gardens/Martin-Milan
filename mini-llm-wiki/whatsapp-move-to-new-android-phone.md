@@ -90,10 +90,15 @@ Use this if the Google backup is missing or too old. WhatsApp must still be work
 
 #aaa Old and new chat histories **cannot be merged**. Restoring the old one replaces the new one, so messages received on the S25 since then will be lost.
 
-1.  #aaaaa  **S25:** turn automatic WhatsApp backup from daily to   **off**, so it does not overwrite the old backup.
+1.  #aaaaa #done  **S25:** turn automatic WhatsApp backup from daily to   **off**, so it does not overwrite the old backup.
 2. **Old phone:** check the date of the last backup.
 3. **S25:** in google play,  uninstall WhatsApp, install it again and choose the restore option. #yy
-   - why not just delete the local data? 
+   - #yyy why not just delete the local data? 
+     - **Answer:** you can, and it is simpler than uninstalling:
+       1. **S25:** Android Settings → Apps → WhatsApp → Storage → **Clear data**.
+       2. Open WhatsApp, verify my number and choose the restore option.
+     - Either way, messages received on the S25 since its setup are lost.
+     - #aaa Clearing data can leave WhatsApp's local backup files on the S25. Before tapping **Restore**, check that the backup's date and size match the old phone's. If they do not, uninstall instead.
 
 
 
@@ -116,4 +121,4 @@ Use this if the Google backup is missing or too old. WhatsApp must still be work
 
 ## Related AI conversations
 
-- Claude, 2026-12-15, "moving the sim card from my old phone to the new one": TODO paste chat URL
+- Claude - Move WhatsApp to a new Android phone - 20261215
