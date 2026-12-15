@@ -44,7 +44,7 @@ If WhatsApp on the old phone is already logged out, skip to step 2 and use the l
 - [ ] Choose one option:
   - **Restore from backup**: from the Google account. Recommended when the backup is fresh.
   - **Transfer from old phone**: directly between the phones. See [Plan B](#plan-b-transfer-directly-from-the-old-phone).
-- [ ] **Do not skip the restore.** Old chats cannot be merged in later.
+- [ ] #aaa **Do not skip the restore.** Old chats cannot be merged in later.
 - [ ] Wait. Messages come first, photos and videos can take hours.
 
 WhatsApp on the old phone gets logged out. That is expected.
@@ -54,9 +54,10 @@ WhatsApp on the old phone gets logged out. That is expected.
 - [ ] Old chats and groups are there.
 - [ ] Some older photos and videos open.
 - [ ] Sending and receiving a message works.
-- [ ] **Settings → Chats → Chat backup**: the right Google account and daily backup are set.
+
+- [ok] **Settings → Chats → Chat backup**: the right Google account and daily backup are set.
 - [ ] **Settings → Account → Two-step verification**: PIN is set.
-- [ ] **Linked devices**: link WhatsApp Web / Desktop again if needed.
+- [done] **Linked devices**: link WhatsApp Web / Desktop again if needed.
 
 ## 4. Old phone: hand over to mom
 
@@ -87,11 +88,14 @@ Use this if the Google backup is missing or too old. WhatsApp must still be work
 
 ### WhatsApp is already set up on the S25
 
-Old and new chat histories **cannot be merged**. Restoring the old one replaces the new one, so messages received on the S25 since then will be lost.
+#aaa Old and new chat histories **cannot be merged**. Restoring the old one replaces the new one, so messages received on the S25 since then will be lost.
 
-1. **S25:** turn automatic WhatsApp backup **off**, so it does not overwrite the old backup.
+1.  #aaaaa  **S25:** turn automatic WhatsApp backup from daily to   **off**, so it does not overwrite the old backup.
 2. **Old phone:** check the date of the last backup.
-3. **S25:** uninstall WhatsApp, install it again and choose the restore option.
+3. **S25:** in google play,  uninstall WhatsApp, install it again and choose the restore option. #yy
+   - why not just delete the local data? 
+
+
 
 ### Photos or videos missing
 
