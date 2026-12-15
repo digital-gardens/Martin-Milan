@@ -1,26 +1,26 @@
 # Move WhatsApp to a new Android phone
 
-Old Android phone → the new phone, **same phone number**.
+Old Android phone → new Android phone, **same phone number**.
 
 - Created: 2026-12-15
-- Status: steps not yet tried
+- Steps checked: 20261215, mainly against Google's help page. WhatsApp's own pages could not be opened in full, so some menu names may differ. Check the sources again before the next move.
+- This page is reusable. Leave its boxes empty and track each move in its own log page.
+- "I" and "my" mean the person whose phone is being replaced.
 
-## Situation
+## Good to know
 
-- My SIM card is already in the new phone.
-- The old phone has my mom's SIM card in it and will be hers.
-- Daily WhatsApp backups were working on the old phone.
-
-Moving the SIM card does not move or delete the chats. They are still on the old phone and in the Google backup.
+- Moving the SIM card does not move or delete the chats. They are still on the old phone and in the Google backup.
+- The old phone can already have another SIM card in it. It only needs Wi-Fi.
 
 ## Until the move is finished
 
 - **Do not** reset the old phone.
 - **Do not** uninstall WhatsApp on the old phone, or clear its data.
-- **Do not** let mom register her number in WhatsApp on the old phone.
+- **Do not** let the next owner register their number in WhatsApp on the old phone.
 
 ## 1. Old phone: make a fresh backup
 
+- [ ] Put my SIM card in the new phone, now or before step 2.
 - [ ] Connect the phone to Wi-Fi and a charger.
 - [ ] Open WhatsApp → **⋮** → **Settings** → **Chats** → **Chat backup**.
 - [ ] Write down which **Google account** is used for the backup.
@@ -55,18 +55,18 @@ WhatsApp on the old phone gets logged out. That is expected.
 - [ ] Some older photos and videos open.
 - [ ] Sending and receiving a message works.
 
-- [ok] **Settings → Chats → Chat backup**: the right Google account and daily backup are set.
+- [ ] **Settings → Chats → Chat backup**: the right Google account and daily backup are set.
 - [ ] **Settings → Account → Two-step verification**: PIN is set.
-- [done] **Linked devices**: link WhatsApp Web / Desktop again if needed.
+- [ ] **Linked devices**: link WhatsApp Web / Desktop again if needed.
 
-## 4. Old phone: hand over to mom
+## 4. Old phone: hand over to the next owner
 
 Only after step 3 is OK, **and** the banking apps, authenticator apps and photos are moved too.
 
-- [ ] If mom uses WhatsApp on another phone, back it up there first, to her own Google account.
+- [ ] If the next owner uses WhatsApp on another phone, back it up there first, to their own Google account.
 - [ ] Remove my Google account from the old phone.
 - [ ] Factory reset the old phone.
-- [ ] Mom signs in with her Google account, installs WhatsApp and registers her own number.
+- [ ] The next owner signs in with their Google account, installs WhatsApp and registers their own number.
 
 ## Plan B: transfer directly from the old phone
 
@@ -90,7 +90,7 @@ Use this if the Google backup is missing or too old. WhatsApp must still be work
 
 #aaa Old and new chat histories **cannot be merged**. Restoring the old one replaces the new one, so messages received on the new phone since then will be lost.
 
-1.  #aaaaa #done  **The new phone:** turn automatic WhatsApp backup from daily to   **off**, so it does not overwrite the old backup.
+1.  #aaaaa  **The new phone:** turn automatic WhatsApp backup from daily to   **off**, so it does not overwrite the old backup.
 2. **Old phone:** check the date of the last backup.
 3. **The new phone:** in google play,  uninstall WhatsApp, install it again and choose the restore option. #yy
    - #yyy why not just delete the local data? 
@@ -118,6 +118,15 @@ Use this if the Google backup is missing or too old. WhatsApp must still be work
 - [WhatsApp: How to transfer your chat history](https://faq.whatsapp.com/209942271778103/?cms_platform=android)
 - [WhatsApp: Back up or restore your chats](https://faq.whatsapp.com/1144861179456352)
 - [Samsung: Back up or restore WhatsApp data](https://www.samsung.com/uk/support/mobile-devices/how-to-back-up-or-restore-whatsapp-data/)
+
+## Related pages
+
+- [Move Česká spořitelna (George) to a new Android phone](csas-george-move-to-new-android-phone.md)
+- [Move ČSOB to a new Android phone](csob-move-to-new-android-phone.md)
+
+## Logs
+
+- [20261215 move to a new phone](20261215-move-to-new-phone-log.md)
 
 ## Related AI conversations
 
