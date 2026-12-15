@@ -29,15 +29,15 @@ Steps: [Move WhatsApp to a new Android phone](whatsapp-move-to-new-android-phone
 
 Steps: [Move Česká spořitelna (George) to a new Android phone](csas-george-move-to-new-android-phone.md)
 
-- [ ] George works on the new phone
+- [x ] George works on the new phone
 - [ ] Old phone removed from George
 
 ## ČSOB
 
 Steps: [Move ČSOB to a new Android phone](csob-move-to-new-android-phone.md)
 
-- [ ] Smart klíč works on the new phone
-- [ ] ČSOB Smart works on the new phone
+- [x ] Smart klíč works on the new phone
+- [x ] ČSOB Smart works on the new phone
 - [ ] Smart klíč deactivated on the old phone
 
 ## Authenticator apps
