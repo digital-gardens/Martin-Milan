@@ -275,3 +275,18 @@ $owner.Close()
 $owner.Dispose()
 
 ```
+
+
+
+```pwsh
+
+pwsh 
+pwd 
+
+mkdir mini-llm-wiki
+code mini-llm-wiki\mini-llm-wiki.md  
+
+
+
+```
+

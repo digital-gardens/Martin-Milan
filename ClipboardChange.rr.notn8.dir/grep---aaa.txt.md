@@ -2550,3 +2550,11 @@
   - #debug in clipbo.md ```  ```
   -   #20261212 #debug sx hilit  in clipbo.md ```  ```
   - #debug sx hilit  in clipbo.md ```  ```
+  - # path:skills language:Markdown path:skill.md  antidepressants "study 329"
+- ###### ℹ️jsem kvůli ní v invalidním důchodu už 20 let
+- ###### - 20 unread messages
+  - ###### - *The ultimate objective is an operating system that not only helps its user accomplish tasks, but continuously learns how to become more useful while helping the user develop their own intellectual abilities.*
+- ###### ℹ️ for me .. whatsapp / gui [  ^] / menu / export chat
+  - - ###### ℹ️ for me .. whatsapp / gui [  ^] / menu / export chat
+- # text-sharing ... Milan's preferences 
+- ###### wellbeing vs antidepressants
