@@ -14222,3 +14222,6 @@ obsidian vault mini-llm-wiki
 code mini-llm-wiki
 mkdir "C:\Users\marti\OneDrive\Dokumenty\00-MM\02-PUBLIC-WIKI"
 bash
+cmd /c dir | clip
+totalcmd "C:\Users\marti\OneDrive\Dokumenty\00-MM\memory"  C:\Users\marti\.claude\projects\C--Users-marti-OneDrive-Dokumenty-00-MM
+explorer  C:\Users\marti\.claude\projects\C--Users-marti-OneDrive-Dokumenty-00-MM

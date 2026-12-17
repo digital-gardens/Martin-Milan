@@ -3913,3 +3913,4 @@ get-clipboard | ogv -passthru | set-clipboard
 pwsh
 pwd
 pwsh
+cmd

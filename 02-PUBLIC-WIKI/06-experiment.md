@@ -38,3 +38,15 @@ claude-
 
 
 
+
+## 20261217 - renamed the folder
+
+- `mini-llm-wiki` was renamed to `02-PUBLIC-WIKI`, and all its contents were moved there.
+- The commands above are kept as they were, as a record of the first setup.
+
+```pwsh
+pwsh
+bash
+mkdir "C:\Users\marti\OneDrive\Dokumenty\00-MM\02-PUBLIC-WIKI"
+totalcmd  "C:\Users\marti\OneDrive\Dokumenty\00-MM\02-PUBLIC-WIKI"
+```
