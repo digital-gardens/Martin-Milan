@@ -41,3 +41,6 @@
     legal name, home address, private email or phone, account or ID numbers
   - leave out other people's private details
   - health is fine when it is the topic of the page; don't add it to pages about something else
+
+- add to the wiki also the possibly mentioned song names
+  - even if they are barely related to the topic
