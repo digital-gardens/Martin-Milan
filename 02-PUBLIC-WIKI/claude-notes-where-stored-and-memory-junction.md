@@ -29,9 +29,10 @@ memory [\??\C:\Users\marti\OneDrive\Dokumenty\00-MM\memory]
 
 ## How to undo it safely
 
-Run in **cmd** (not PowerShell):
 
 vscode
+alt-f 
+new window
 f1
 open recent
 00-mm
@@ -43,14 +44,18 @@ explorer  C:\Users\marti\.claude\projects\C--Users-marti-OneDrive-Dokumenty-00-M
 totalcmd "C:\Users\marti\OneDrive\Dokumenty\00-MM\memory"  C:\Users\marti\.claude\projects\C--Users-marti-OneDrive-Dokumenty-00-MM
 exit
 ```
+Run in **cmd** (not PowerShell):
 
 ```cmd
 cmd
 cd C:\Users\marti\.claude\projects\C--Users-marti-OneDrive-Dokumenty-00-MM
 dir
 dir /s /b|clip
-rmdir memory
-robocopy "C:\Users\marti\OneDrive\Dokumenty\00-MM\memory" memory /E
+rem has done in explorer
+rem rmdir memory
+
+rem has done ... had to selective copy in total commander
+rem rem robocopy "C:\Users\marti\OneDrive\Dokumenty\00-MM\memory" memory /E
 ```
 
 - `rmdir` without `/s` removes only the link. The files in OneDrive stay.
