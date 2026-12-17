@@ -5,6 +5,13 @@
 - #  //// links for M.M. .. file:///C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\
 - # --- todo slightly increase the 255
 
+```
+$powerShell
+\$ in markdown math as $x$
+$
+$
+```
+
 
 - ###### i reverted to the original powershell 2 command 
 ```powershell
