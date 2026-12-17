@@ -3865,3 +3865,51 @@ Add-Type -AssemblyName PresentationFramework
 [System.Windows.MessageBox]::Show("rsi app ate mouse events", "Clipboard Log", [System.Windows.MessageBoxButton]::OK, [System.Windows.MessageBoxImage]::Information, [System.Windows.MessageBoxResult]::OK, [System.Windows.MessageBoxOptions]::DefaultDesktopOnly  )
 totalcmd C:\Users\marti\AppData\Local\Microsoft\WindowsApps\Claude_pzs8sxrjxfjjc
 pwsh
+Get-Process 
+Get-Process -name au*
+(Get-Process -name au*)
+(Get-Process -name au*)[1]
+(Get-Process -name au*)[1].ToString()
+(Get-Process -name au*)[1].Container
+(Get-Process -name au*)[1]|select *
+get-command -name get*command
+get-command -name get*comm*
+get-command -name get*app*
+help Get-AppBackgroundTask
+update-help
+Get-AppBackgroundTask
+Get-AppPackage
+Get-AppxPackage
+Get-StartApps
+get-command -name get*task*
+Get-StartApps | code -
+Get-Process | code -
+tasklist.exe /v
+tasklist.exe /v |findstr -i code
+Get-Process | Where-Object {$_.mainWindowTitle} | Format-Table Id, Name, mainWindowtitle -AutoSize
+Get-Process | Where-Object {$_.mainWindowTitle} | Format-Table Id, Name, mainWindowtitle -AutoSize |clip
+Get-Process | Where-Object {$_.mainWindowTitle} | fl |clip
+Get-Process | Where-Object {$_.mainWindowTitle} | fl     Id, Name, mainWindowtitle -AutoSize |clip
+Get-Process | Where-Object {$_.mainWindowTitle} | select     Id, Name, mainWindowtitle |fl |clip
+$process = "notepad.exe"
+Get-CimInstance Win32_Process -Filter "name = '$process'" | select CommandLine
+$process = "code.exe"
+Get-CimInstance Win32_Process -Filter "name = '$process'" | select CommandLine
+Get-CimInstance Win32_Process -Filter "name = '$process'" | select "a", CommandLine
+Get-CimInstance Win32_Process -Filter "name = '$process'" |  select  CommandLine
+cmd /c set | clip
+code C:\Users\marti\OneDrive\Dokumenty\00-MM\011-POMOC.publ.dir\011-02-HODINOVY.f5.cmd
+cd "C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir"  #\0.clipboard_log.rr.n8.txt.md"
+cat          *.clipboard_log.* | wc
+bash
+pwsh
+Get-Process | Out-GridView
+Get-Process | Out-GridView -PassThru
+Get-Process | Out-GridView -PassThru | fl
+pwsh.exe
+$psversion
+$psversiontable
+get-clipboard | ogv -passthru | set-clipboard
+pwsh
+pwd
+pwsh
