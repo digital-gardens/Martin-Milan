@@ -14188,3 +14188,37 @@ $s|get-member|ogv
 $s|get-member|ogv -passthru
 $x = get-clipboard | ogv -passthru
 get-clipboard | ogv -passthru | set-clipboard
+get-startapp
+get-startupapp
+get-startapps
+get-startapps| ogv -passthru
+get-process -name a* | Out-GridView -PassThru
+get-process -name au*
+get-process -name au*|measure-object
+- Get-Process |where {$_.mainWindowTItle} |format-table id,name,mainwindowtitle –AutoSize
+Get-Process |where {$_.mainWindowTItle} |format-table id,name,mainwindowtitle –AutoSize
+h
+h|clip
+Test-NetConnection
+$x=   Get-Process |where {$_.mainWindowTItle}
+$psversiontable
+$y=$x[0]
+$y|get-member|ogv -passthru
+$y|get-member|fl|ogv -passthru
+$y|ogv -passthru
+$y|get-member|fl|oss|ogv -passthru
+$y|ogv -passthru
+$y|get-member|fl|oss|ogv -passthru
+$y|get-member|fl|measure-object
+$y|get-member|fl * |measure-object
+Get-Pr
+$x=   Get-Process |where {$_.mainWindowTItle}
+$x|ogv -passthru
+Get-Process |where {$_.mainWindowTItle} | select id,name,mainwindowtitle
+bash
+mkdir mini-llm-wiki
+code mini-llm-wiki\mini-llm-wiki.md
+obsidian vault mini-llm-wiki
+code mini-llm-wiki
+mkdir "C:\Users\marti\OneDrive\Dokumenty\00-MM\02-PUBLIC-WIKI"
+bash
