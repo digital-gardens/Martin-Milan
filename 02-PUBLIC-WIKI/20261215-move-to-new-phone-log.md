@@ -40,6 +40,10 @@ Steps: [Move ČSOB to a new Android phone](csob-move-to-new-android-phone.md)
 - [x ] ČSOB Smart works on the new phone
 - [ ] Smart klíč deactivated on the old phone
 
+## google wallet
+- [ ] Google wallet == Peněženka works on the new phone ... user =  MB,  virtual card is added, payment in kosik.cz todo 
+
+
 ## Authenticator apps
 
 - [ ] Codes work on the new phone
