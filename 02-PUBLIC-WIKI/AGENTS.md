@@ -51,3 +51,7 @@
 
 - add to the wiki also the possibly mentioned song names
   - even if they are barely related to the topic
+
+- related wikis:
+  - a private wiki exists in the private repo
+    https://github.com/digital-gardens/0111--songs--music--lyrics , folder `04-PRIVATE-WIKI`
