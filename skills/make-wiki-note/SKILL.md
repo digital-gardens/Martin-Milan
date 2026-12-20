@@ -15,5 +15,5 @@ If the definition can't be read, fall back to this minimum:
 - Use the wiki whose folder is connected to this project; if unclear, ask. Never guess between public and private.
 - Read that wiki's `AGENTS.md` and follow it.
 - Write one `.md` page with a YAML preamble at the very top (first line `---`; `agent: Claude`, `conversation: "<title, or unknown>"`, `created: "YYYYMMDD"` quoted), then `# Title`; lowercase-hyphen file name, never overwriting; no secrets or legal-identity details; `#aaa` on warnings.
-- Never write, quote or summarize private wiki content in the public wiki.
-- Reply in one short message: which wiki, the file name in bold, and two or three lines on what it covers.
+
+- Reply in one short message: the written YYYYMMDD value,  which wiki, the file name in bold, and two or three lines on what it covers.
