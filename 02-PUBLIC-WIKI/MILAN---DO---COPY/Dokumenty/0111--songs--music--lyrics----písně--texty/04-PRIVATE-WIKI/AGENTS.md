@@ -19,13 +19,6 @@ Where this file says something different, this file wins.
   recovery codes.
 
 
-- **Never leak.** Never copy anything from this wiki into the
-  public wiki (02-PUBLIC-WIKI), the public repo, or any other
-  public place. If something here seems worth publishing,
-  ask Milan first and write a new, anonymised version.
-- **Friends' words.** Quote friends only as much as the page needs.
-  If unsure whether a friend would be OK with a quote, ask Milan.
-
 
 - **The two wikis.** This wiki knows the public one (link above).
   The public wiki also knows where this one is
