@@ -1,3 +1,9 @@
+---
+agent: Claude
+conversation: "Claude - Move to a new Android phone - 20261215"
+created: "20261215"
+---
+
 # Log: move to a new phone, 20261215
 
 - Whose phone: mine

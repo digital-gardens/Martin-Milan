@@ -10,14 +10,21 @@
   - `#aa...` (e.g. `#aaa`, `#aaaaa`) means: attention
   - `#yy...` means: yes
 
-- the header of a new page, so it links to the conversation:
+- the metadata of a new page goes in a YAML preamble (front matter) at the very top,
+  not in the body; Obsidian shows it as the page's properties:
   ```
-  # <Title>
+  ---
+  agent: <agent's name, e.g. Claude>
+  conversation: "<title of the conversation, or unknown if you can't see it; don't invent one>"
+  created: "<YYYYMMDD>"
+  ---
 
-  - agent: <agent's name, e.g. Claude>
-  - conversation: <title of the conversation, or "unknown" if you can't see it; don't invent one>
-  - created: <YYYYMMDD>
+  # <Title>
   ```
+  - the first `---` must be the very first line of the file, with no empty line before it
+  - put the date in quotes, so it stays text in the format YYYYMMDD
+  - more keys can be added later, e.g. `updated: "<YYYYMMDD>"`
+  - older pages may still have the metadata in the body; move it to the preamble when editing them
 
 - file names:
   - lowercase, words joined by `-`, ending in `.md`, describing the topic

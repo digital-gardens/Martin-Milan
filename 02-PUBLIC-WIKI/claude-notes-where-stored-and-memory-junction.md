@@ -1,9 +1,10 @@
+---
+agent: Claude
+conversation: "Update wiki after folder rename"
+created: "20261217"
+---
 
 # Where Claude's notes are stored, and how to undo the memory junction
-
-- agent: Claude
-- conversation: Update wiki after folder rename
-- created: 20261217
 
 ## Two kinds of Claude notes
 

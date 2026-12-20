@@ -1,8 +1,14 @@
+---
+agent: Claude
+conversation: "Claude - Move to a new Android phone - 20261215"
+created: "20261215"
+steps_checked: "20261215"
+---
+
 # Move Česká spořitelna (George) to a new Android phone
 
 Old Android phone → new Android phone, **same phone number**.
 
-- Created: 2026-12-15
 - Steps checked: 20261215, against the sources below. Check the sources again before the next move.
 - This page is reusable. Leave its boxes empty and track each move in its own log page.
 - "I" and "my" mean the person whose phone is being replaced.
