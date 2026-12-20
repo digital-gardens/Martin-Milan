@@ -34,11 +34,10 @@ The private `AGENTS.md` says to follow the public `AGENTS.md` first and then its
 3. **Read that wiki's `AGENTS.md`** (and whatever it tells you to read first) and follow it for the preamble, file name, style, tags and privacy.
    - If you can't read it, fall back to:
      - a YAML preamble at the very top (first line `---`, nothing before it) with `agent: Claude`, `conversation: "<title, or unknown>"` and `created: "YYYYMMDD"` (quoted), then the `# Title`
-     - never put this metadata in the body
      - lowercase-hyphen `.md` file name, never overwriting an existing page
      - no secrets or legal-identity details
      - `#aaa` on warnings
-4. **Public and private stay apart.** #aaa Never write, quote or summarize the private wiki's content in the public wiki, and never put a public page in the private folder by mistake.
 5. **Write** the file in place with whatever reaches the folder. Then list the folder to confirm it exists.
    - If the computer can't be reached, send the user the `.md` file in the chat and say it is not in the wiki folder yet.
-6. **Reply** in one short message: which wiki, the file name in bold, two or three lines on what it covers, and any choice you made (such as the conversation title used, or a private detail left out).
+6. **Reply** in one short message:  the written YYYYMMDD value, which wiki, the file name in bold, two or three lines on what it covers, and any choice you made (such as the conversation title used, or a private detail left out).
+
