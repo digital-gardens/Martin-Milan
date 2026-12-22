@@ -2256,14 +2256,9 @@
   - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261201.clipboard_log.rr.n8.txt.md
   - - ###### C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\15-notgrep-🎵-hand.selected-aaa.txt.md
   - - ###### C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\Charri Lay\November 26, 2026.md
-- ###### rename v tc
-  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261201.clipboard_log.rr.n8.txt.md
-  - - ###### C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\15-notgrep-🎵-hand.selected-aaa.txt.md
-  - - ###### C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\Charri Lay\November 26, 2026.md
 - ###### ----------------------new file 
 - ###### rename v tc
   - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261201.clipboard_log.rr.n8.txt.md
-  - - ###### C:\Users\marti\OneDrive\Dokumenty\00-MM\ClipboardChange.rr.notn8.dir\15-notgrep-🎵-hand.selected-aaa.txt.md
   - - ###### C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\Charri Lay\November 26, 2026.md
   - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\9.bude.new.clipboard_log.rr.n8.txt.md
 - #   - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261202.gemini.kosik.bude.new.clipboard_log.rr.n8.txt.md
@@ -2559,3 +2554,119 @@
 - # text-sharing ... Milan's preferences 
 - ###### wellbeing vs antidepressants
   - #q       claude 
+- ## samsung galaxy s9    - - # a new android phone
+- # a new android phone
+- #aa...  mean: attention
+- #yy... mean: yes
+- #aa...  mean: attention
+- #yy... mean: yes
+- ###### Karpathy   .... sleeves ...quote 
+  - ###### - I've never felt this much behind as a programmer. The profession is being dramatically refactored as the bits contributed by the programmer are increasingly sparse and between. I have a sense that I could be 10X more powerful if I just properly string together what has become available over the last
+- ###### ----------------------new file 
+- ###### rename v tc
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261201.clipboard_log.rr.n8.txt.md
+  - - ###### ----------------------new file 
+  - ###### - An 8,192-token context therefore requires 1 GiB of KV cache. Eight independent sequences of that length require 8 GiB, assuming no prefix sharing or offloading.
+- ###### Karpathy   
+  - ###### - I've never felt this much behind as a programmer. The profession is being dramatically refactored as the bits contributed by the programmer are increasingly sparse and between. I have a sense that I could be 10X more powerful if I just properly string together what has become available over the last
+- ###### title: "r.e.m. everybody hurts text"
+- # claude.. change project folders
+- ###### Usage
+  - ## My junction (made 20260706), removed 20261217
+- ###### Project settings
+- ###### MEMORY.md
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - - # jb gemini rohlik kosik
+- ###### Milan's music interests and learning — rhythm theory, osu! beatmaps
+- ###### Milan's personal knowledge management workflows, tooling, and self-documentation interests
+- ###### Uses a personal note-taking convention with dated identifiers (e.g., 20260525) and // inline comments for annotations
+- ###### Interested in digital garden and ABOUTME.md-style self-documentation concepts
+ - ###### a personal ABOUTME.md file as a "system prompt for the person themselves," connecting to digital garden and IndieWeb conventions
+- ###### Hashtags in his notes: #aa... (any number of a's) means attention; #yy... means yes
+  - # Memory Index
+  - # Memory Index
+  - ###### - https://claude.ai/new#settings/personalization
+  - # dej mi co ztrácim ,,,,,dej mi čas ,,,,,
+  - # dej mi co ztrácim ,,,,,dej mi čas ,,,,,
+  - - ###### z vlastního spánku ,,,mužeš krást
+  - # is it possible to set daily spending limits 
+  - # is it possible to set daily spending limits 
+  - - ###### *C*, 90 bpm 1. Je statisticky dokázáno Že slunce vyjde každé ráno A ikdyž je tma jako v ranci ...
+  - - ###### Bmp 96 1. Někdo z vás, kdo chutnal dálku, jeden z těch, co rozuměj, ať vám poví, proč mi říkaj, proč mi říkaj ...
+  - - ## Na břehu řeky Sázavy je tichý, klidný kraj na břehu řeky modravý, tam osadu prej maj. Když měsíc kraj ten ozáří a ...
+- ###### Moje MND | Zálohy a vyúčtování
+  - ###### - Mám koupený SmarTag2 bílý, v Alze teď  stojí  490 korun.
+  - ###### - On 2026-01-10 18:59, Jiří Bok wrote:
+  - ###### - Už jsem ho skoro 10 x použil, když už jsem si zoufal...
+  - - ###### Capo I., *D*, 3/4 rytmus, 110 bpm 1. Slunce šlo spát Za hromádku klád Na nebi hvězdy ...
+  - - ###### Z rozmlácenýho kostela v krabici s kusem mýdla přinesl jsem si anděla, polámali mu křídla, díval se na mě oddaně, já ...
+  - ###### - Redukce podporuje přenos zvuku, mikrofon i dálkové ovládání na kabelu sluchátek, takže nepřijdete o žádnou funkci. Nechybí ani podpora OTG, která rozšiřuje možnosti použití s různými zařízeními. Odolné hliníkové tělo v kompaktním provedení zajišťuje dlouhou životnost a spolehlivost při každodenním p
+  - ###### - FIXED Hliníková redukce USB-C na 3,5mm jack
+  -   - - ###### Z rozmlácenýho kostela v krabici s kusem mýdla přinesl jsem si anděla, polámali mu křídla, díval se na mě oddaně, já ...
+  -   - - ###### Capo I., *D*, 3/4 rytmus, 110 bpm 1. Slunce šlo spát Za hromádku klád Na nebi hvězdy ...
+- ###### Karpathy   
+  - ###### - I've never felt this much behind as a programmer. The profession is being dramatically refactored as the bits contributed by the programmer are increasingly sparse and between. I have a sense that I could be 10X more powerful if I just properly string together wh
+  - - ###### Karpathy   .... sleeves ...quote 
+- ###### yaml preamble
+  - # Log: move to a new phone, 20261215
+  -   - # Log: move to a new phone, 20261215
+  -   - # Log: move to a new phone, 20261215
+  - - ###### Ref 2x.: /: Já mám kocábku náram-, náram-, náram-, kocábku náram-, náramnou. :/ Pršelo a blejskalo se sedm neděl, ...
+  - - ###### Capo II., *G*, 133 bpm 1. Na hladinu rybníka svítí sluníčko A kolem stojí v hustém kruhu ...
+  - - ###### Chci dělat, co se nesmí, co je zakázané Chci, ať se spojí vesmír a potom vzplane Chci, ať ten oheň tančí, chci, ať ...
+  - - ###### Chci dělat, co se nesmí, co je zakázané Chci, ať se spojí vesmír a potom vzplane Chci, ať ten oheň tančí, chci, ať ...
+- ###### is it possible to move the definition of the skill
+  - ###### > (the folder was formerly mini-llm-wiki; never use the old path).
+- ###### now i see a dilemma
+  - # AGENTS.md (04-PRIVATE-WIKI)
+  - # AGENTS.md (04-PRIVATE-WIKI)
+- ###### now i suggest making a generalized skill for both wikis,
+- ###### now i suggest making a generalized skill for both wikis,
+- ###### the written YYYYMMDD value, 
+  - - ###### *C*, 90 bpm 1. Je statisticky dokázáno Že slunce vyjde každé ráno A ikdyž je tma jako v ranci ...
+  - - ###### the written YYYYMMDD value, 
+  - # AGENTS.md (04-PRIVATE-WIKI)
+  - - ## Bmp 96 1. Někdo z vás, kdo chutnal dálku, jeden z těch, co rozuměj, ať vám poví, proč mi říkaj, proč mi říkaj ...
+  - - ## Na břehu řeky Sázavy je tichý, klidný kraj na břehu řeky modravý, tam osadu prej maj. Když měsíc kraj ten ozáří a ...
+  - ###### ////  3 hodiny od léku venlafaxine
+- ###### ----------------------new file 
+- ###### rename v tc
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261201.clipboard_log.rr.n8.txt.md
+- ###### ----------------------new file 
+- #TODO preadmble  clipboard_log.rr.n8.txt.md
+  - - ## Bmp 96 1. Někdo z vás, kdo chutnal dálku, jeden z těch, co rozuměj, ať vám poví, proč mi říkaj, proč mi říkaj ...
+- # 20261220 04-PRIVATE-WIKI
+- # 20261220 04-PRIVATE-WIKI
+  - ###### - From now on, I will write my messages as Markdown documents and commit them to GitHub instead of using PDFs, as you suggested.
+  - # Continuation of my argument for Pro
+  - # https://chat.google.com/u/0/app/chat/AAAAKqmKeeY
+- # 20261220 04-PRIVATE-WIKI
+  - # https://chat.google.com/u/0/app/chat/AAAAKqmKeeY
+  - ###### -  ve světlém režimu je žlutý text špatně čitelný.. a zelený text žádná sláva.ale nouzově pár slov přečíst lze...ℹ️ℹ️ℹ️ nápad měl jsem použít emoji
+  - # //// ℹ️ 20261111  musím na kontrolu na psychiatrii ... (doufám, že se mi podaří udržet moji váhu)
+  - ###### songs help me to breathe
+  - ###### song could help me to digest my meds
+  - # 20261204 23:27 I have set the hard limit to $10.00 at both of my accounts
+  - # API spend limits 20261204
+  -   - # //// ℹ️ 20261111  musím na kontrolu na psychiatrii ... (doufám, že se mi podaří udržet moji váhu)
+  -   - ###### songs help me to breathe
+  - ###### song could help me to digest my meds
+  - # //// ℹ️ 20261111  musím na kontrolu na psychiatrii ... (doufám, že se mi podaří udržet moji váhu)
+  - ###### songs help me to breathe
+  - ###### song could help me to digest my med
+  - ###### - The first note is now in your private wiki (04-PRIVATE-WIKI) as wiki-purpose-communication-with-family.md, with created "20261220".
+- ###### many lines from my chats with family
+  - ###### - Why are you opting out of project coordinator?
+- ######   - 1. share a  thread
+- ###### 2. /explain-usage
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+- ###### díky za připomínku
+- ###### musím občas dělat různé druhy přestávek
+- ## díky za připomínku
+- # musím občas dělat různé druhy přestávek
+- ###### díky za připomínku
+- ###### musím občas dělat různé druhy přestávek
+  - - ###### Fernando 
+- ###### Moje rodina po mně chce víc práce, než kolik se svými zdravotními problémy za roky zvládnu. // podváha, proteiny #aaaa 
+- ###### Navíc někteří chtějí všechno řešit hned. Jako kdybych měl zahodit všechny své rozdělané práce a věnovat se jen tomu, co oni chtějí. #aaaa
+- ###### Ve skutečnosti bych asi měl dlouhodobě pracovat naopak ještě 3 krát *míň*, než kolik jsem pracoval za posledních 10 let. #aaaa
