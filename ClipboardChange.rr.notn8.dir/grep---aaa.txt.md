@@ -2698,3 +2698,49 @@
   - # Health: lines from my chats with family
   - - ## Bmp 96 1. Někdo z vás, kdo chutnal dálku, jeden z těch, co rozuměj, ať vám poví, proč mi říkaj, proč mi říkaj ...
   - # Health: lines from my chats with family
+  -  - ## Bmp 96 1. Někdo z vás, kdo chutnal dálku, jeden z těch, co rozuměj, ať vám poví, proč mi říkaj, proč mi říkaj ...
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - ###### - Alive Inside is a joyous cinematic exploration of music's capability to reawaken our souls and uncover the deepest parts of our humanity. Filmmaker Michael Rossato-Bennett chronicles the astonishing experiences of individuals around the country whose minds have been revitalized and awakened by the s
+  - # add linked folder later
+  - # rr⚠️ add linked folder later
+  -   - # rr⚠️ add linked folder later
+  - - ###### Capo I., *D*, 3/4 rytmus, 110 bpm 1. Slunce šlo spát Za hromádku klád Na nebi hvězdy ...
+- ######   - https://globusonline.cz/p/centropen-stiratelna-tabulka-7789-a3
+  - ###### - Desky na výkresy A3
+  - # API spend limits 20261204
+  - # 20261204 23:27 I have set the hard limit to $10.00 at both of my accounts
+  - # 20261204 23:27 I have set the hard limit to $10.00 at both of my accounts
+  - #🟠20261204 🟢🎵---Ch---2403-Ch,M
+  - - ###### // so i finally got around 🎵  to do some
+  - - ###### // so i finally got around 🎵  to do some
+  - ###### -  in google chat ... done 1223
+  - - ###### ❔ smím napsat babičce
+  - ###### -   Tvoje telefonní číslo?
+  - - ###### // so i finally got around 🎵  to do some
+- ###### q.don't get around 
+- ###### q.looked around 
+  -  - # // in my vscode // in a markdown file
+  - ###### - https://www.reddit.com/r/claudexplorers/comments/1saecnt/claude_as_emotional_support_and_cognitive/?sort=top
+  - # API spend limits 20261204
+  - - ###### kardiolog dr. Neu...
+  - - ###### reddit r/omad
+  - - ###### kteří se musí skoro postit
+  - - ###### making my dream
+  - # přecházet ℹ️  na jiné AI raději **postupně** ,  pomalu, spojitě, ℹ️ℹ️ℹ️ srovnávat
+  -   - - ###### // so i finally got around 🎵  to do some
+- # 20261223.2041
+  - - ###### // so i finally got around 🎵  to do some
+  - - ###### // highlighting and annotating
+- # // and THE 04-PRIVATE-WIKI making 
+  -   - ###### // of your messages from whatsapp
+- ###### now i am re-reading your 12/10/2026 
+  - ###### - ////5 Hours... you should protect your health, and take work breaks... to not finish like me
+- ###### ...i will need to see some of your prompts
+- # ////an id for my productivity systems..20261210
+  - # - 100 dollars isn't insignificant. It is 1200 dollars a year. That is around the price of my laptop
+ - ###### what about  GitHub copilot??..////i already pay all these....
+  - ###### - i will have to take time for thinking
+- ######   - i am willing to negotiate... 
+- # - Google lists several services as restricted to users aged 18 and older, including *Antigravity, AI Studio, Jules and Gemini Deep Research*.&#x20;
+- ######   - btw, my dad was diagnosed with Alzheimer's in2025..i will have to pay for care for him ...
+- ###### - btw my mom is behaving strangely, and refuses to get tested
