@@ -2670,3 +2670,31 @@
 - ###### Moje rodina po mně chce víc práce, než kolik se svými zdravotními problémy za roky zvládnu. // podváha, proteiny #aaaa 
 - ###### Navíc někteří chtějí všechno řešit hned. Jako kdybych měl zahodit všechny své rozdělané práce a věnovat se jen tomu, co oni chtějí. #aaaa
 - ###### Ve skutečnosti bych asi měl dlouhodobě pracovat naopak ještě 3 krát *míň*, než kolik jsem pracoval za posledních 10 let. #aaaa
+  - #Products..balousek, Lighting 
+  - # samsung smartpen ... is it powered?
+  - ###### - I use Samsung Notes for handwritten notes and then import them into Obsidian. So far, no plugin has convinced me to switch to writing directly in Obsidian. While Excalidraw and Ink are pretty awesome, my main issue is that hand gestures often accidentally activate menus. My workflow usually follows 
+  - ######   - • Samsung Galaxy Tab S6 Lite (older/used/clearance): Keeps an included EMR S Pen with no charging, though limited RAM makes multitasking or heavy PDFs lag.
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - # breath sync 
+  - ###### - Your body tends to sync with the rhythm around it. Music therapists call this entrainment. When the tempo is slow and steady, your heart rate and breathing often follow, and your nervous system gets the signal that it's safe to rest.
+- # possible connections between
+  - # possible connections between
+- ###### - cognitive behavioral therapy (CBT) of anxiety
+- ######w - antifragility 
+  - ###### - Exposure resembles hormesis. A stressor that is tolerable, repeated and followed by recovery can build capacity. Too much at once can backfire.
+  - ###### - Surprise is useful. In the inhibitory learning model of exposure (Michelle Craske and colleagues), you learn most when your prediction fails: "I expected disaster, and it didn't come." Varying the situations also helps, so some disorder improves the learning.
+  - ###### - Improvement can come by subtraction. Dropping safety behaviors, reassurance-seeking and rumination resembles Taleb's via negativa.
+  - ###### - Where the analogy breaks
+  - ###### - 🎵 For the note-making itself, "Paperback Writer" would fit, but your S Pen page already has it, so here's a Czech one: "Dokud se zpívá, ještě se neumřelo" by Jaromír Nohavica.
+  - ###### - Totals: about 951,000 tokens over 5 requests. Of these, 905,235 were re-read from earlier, 42,889 were newly stored for re-reading, 2,942 were written by me and 10 were other new input.
+  - ###### - Claude's instructions (83.2%): the background text I work from, such as my rules, the list of tools and your saved context. It gets re-read at every step, so it dominates a short session like this one. Re-reading is cheap per token, but there is a lot of it.
+  - ###### - //// 🎵 žít svůj sen 💛🙏
+  - ###### - Claude's instructions (66%): the built-in rules and tool list I re-read at every step. It's the biggest share because this chat had many small steps, not because of anything you wrote.
+  - ###### - Claude's instructions (66%): the built-in rules and tool list I re-read at every step
+  - ###### - • Start fresh chats. Long threads re-process previous messages with every prompt, consuming your quota much faster.
+  - ###### - Pre-trigger your window. Many users send a quick "hi" 2–3 hours before starting heavy work so the 5-hour timer resets right in the middle of their workday.
+  - ## Quirk on Windows (checked)
+  - ## Quirk on Windows (checked)
+  - # Health: lines from my chats with family
+  - - ## Bmp 96 1. Někdo z vás, kdo chutnal dálku, jeden z těch, co rozuměj, ať vám poví, proč mi říkaj, proč mi říkaj ...
+  - # Health: lines from my chats with family
