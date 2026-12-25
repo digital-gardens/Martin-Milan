@@ -1,6 +1,6 @@
 ---
 name: make-wiki-page
-description: Use when the user asks to create or export a Markdown page for one of their wikis (e.g. `make-wiki-page`, "turn this into a wiki page"), often on the topic of the last reply. Do not use for general Markdown drafts or summaries unless a wiki page is requested.
+description: "Use when the user asks to create or export a Markdown page for one of their wikis (e.g. `make-wiki-page`, \"turn this into a wiki page\"), often on the topic of the last reply. Do not use for general Markdown drafts or summaries unless a wiki page is requested."
 ---
 # Skill: make a wiki page
 
@@ -22,9 +22,8 @@ description: Use when the user asks to create or export a Markdown page for one 
    - Infer `conversation` as a short title (roughly 3–6 words) summarizing the current chat.
 
    - writing style ... short sections with headings, short bullet lines
-   - // the user publishes under a pseudonym
-   - ordinary paths such as `C:\Users\marti\...` are fine to publish
-   - health is fine when it is the topic of the page
+
+   - no secrets or legal-identity details
 
    - Prefix warnings inline with `#aaa`, e.g. `#aaa Verify this before running.`
 
