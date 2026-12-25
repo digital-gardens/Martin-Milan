@@ -1,6 +1,6 @@
 ---
 name: make-wiki-page
-description: "Use when the user asks to create or export a Markdown page for one of their wikis (e.g. `make-wiki-page`, \"turn this into a wiki page\"), often on the topic of the last reply. Do not use for general Markdown drafts or summaries unless a wiki page is requested."
+description: Use when the user asks to create or export a Markdown page for one of their wikis (e.g. `make-wiki-page`, "turn this into a wiki page"), often on the topic of the last reply. Do not use for general Markdown drafts or summaries unless a wiki page is requested.
 ---
 # Skill: make a wiki page
 
@@ -20,15 +20,8 @@ description: "Use when the user asks to create or export a Markdown page for one
      # Title
      ```
    - Infer `conversation` as a short title (roughly 3–6 words) summarizing the current chat.
-
    - writing style ... short sections with headings, short bullet lines
-
    - no secrets or legal-identity details
-
    - Prefix warnings inline with `#aaa`, e.g. `#aaa Verify this before running.`
-
-   - copy to the wiki page also the possibly mentioned song names, and emojis
-     - even if they are barely related to the topic
-
-
+   - Keep any song title and emojis from the end of the source reply (include them at the bottom of the page).
 3. **Reply** in one short message: the written `YYYYMMDD` value, the filename in **bold**, two or three lines on what the page covers, and any judgment call you made (including the inferred conversation title and any private detail omitted).
