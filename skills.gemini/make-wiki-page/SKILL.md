@@ -2,7 +2,6 @@
 name: make-wiki-page
 description: Use when the user asks to create or export a Markdown page for one of their wikis (e.g. `make-wiki-page`, "turn this into a wiki page"), often on the topic of the last reply. Do not use for general Markdown drafts or summaries unless a wiki page is requested.
 ---
-
 # Skill: make a wiki page
 
 ## Steps
@@ -14,14 +13,14 @@ description: Use when the user asks to create or export a Markdown page for one 
      ```markdown
      ---
      agent: Gemini
-     conversation: "unknown"
+     conversation: "<short inferred title>"
      created: "YYYYMMDD"
      ---
 
      # Title
      ```
-   - Use the user-supplied conversation title if given; otherwise use `"unknown"` (or a short inferred title if preferred).
+   - Infer `conversation` as a short title (roughly 3–6 words) summarizing the current chat.
    - Write clean, standalone wiki prose. Strip conversational filler, greetings, and chat-only sign-offs.
    - Include no secrets or legal-identity details.
    - Prefix warnings inline with `#aaa`, e.g. `#aaa Verify this before running.`
-3. **Reply** in one short message: the written `YYYYMMDD` value, the filename in **bold**, two or three lines on what the page covers, and any judgment call you made (such as the conversation title used or a private detail omitted).
+3. **Reply** in one short message: the written `YYYYMMDD` value, the filename in **bold**, two or three lines on what the page covers, and any judgment call you made (including the inferred conversation title and any private detail omitted).
