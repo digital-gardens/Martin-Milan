@@ -2728,7 +2728,7 @@
   - - ###### making my dream
   - # přecházet ℹ️  na jiné AI raději **postupně** ,  pomalu, spojitě, ℹ️ℹ️ℹ️ srovnávat
   -   - - ###### // so i finally got around 🎵  to do some
-- # 20261223.2041
+- # 20261223.2041 #compacted
   - - ###### // so i finally got around 🎵  to do some
   - - ###### // highlighting and annotating
 - # // and THE 04-PRIVATE-WIKI making 
@@ -2741,6 +2741,38 @@
  - ###### what about  GitHub copilot??..////i already pay all these....
   - ###### - i will have to take time for thinking
 - ######   - i am willing to negotiate... 
-- # - Google lists several services as restricted to users aged 18 and older, including *Antigravity, AI Studio, Jules and Gemini Deep Research*.&#x20;
+  - ###### - what? Antigravity is restricted to 18+?
 - ######   - btw, my dad was diagnosed with Alzheimer's in2025..i will have to pay for care for him ...
 - ###### - btw my mom is behaving strangely, and refuses to get tested
+  - # přecházet ℹ️  na jiné AI raději **postupně** ,  pomalu, spojitě, ℹ️ℹ️ℹ️ srovnávat
+- # 20261223.2041 #compacted
+  - - ###### // so i finally got around 🎵  to do some
+  - - ###### // highlighting and annotating
+- # // and THE 04-PRIVATE-WIKI making 
+  -   - ###### // of your messages from whatsapp
+  - ###### - ////5 Hours... you should protect your health, and take work breaks... to not finish like me
+- ###### ...i will need to see some of your prompts
+- # ////an id for my productivity systems..20261210
+  -   - # API spend limits 20261204
+  -   - ###### - https://www.reddit.com/r/claudexplorers/comments/1saecnt/claude_as_emotional_support_and_cognitive/?sort=top
+  - # Socratic method
+  - ###### - https://share.google/aimode/L3uQOR4aJA4A1tveF  .... so i will have to slowly move from claude to copilot or gpt
+  - # the make-wiki-page skill was converted and edited from elsewhere ... is it good as a Gemini skill?
+  - # the make-wiki-page skill was converted and heavily edited from Claude app ... is it good as a Gemini web skill?
+  - # Skill: make a wiki page
+  - # Skill: make a wiki page
+  - # delete rejected lines
+  - # Skill: make a wiki page
+  - # fix more secu bugs 
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - - ######  pane prezidente
+  - # maminka v nějakým zařízení a teďka vy jako #aaa dcera za ní přijdete a no a ty seš kdo?
+- # 20261228 Prosím zkus přidat nějaké nadpisy kapitol do toho markdown souboru 
+- ## autohotkey.publ.v2 .. #aa reloaded  ----------------  
+  - - # 20261228 Prosím zkus přidat nějaké nadpisy kapitol
+  - - # 20261228 Prosím zkus přidat nějaké nadpisy kapitol do toho markdown souboru 
+  - ###### - seconds:  -   ^  -   
+ - # 20261228 Prosím zkus přidat nějaké nadpisy kapitol do toho markdown souboru 
+  - ###### - seconds?
+- ######   - seconds:  - 
+  - - # 20261228 Prosím zkus přidat nějaké nadpisy kapitol do toho markdown souboru 

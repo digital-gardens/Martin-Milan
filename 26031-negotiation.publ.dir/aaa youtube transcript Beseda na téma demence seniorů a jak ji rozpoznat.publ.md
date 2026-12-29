@@ -54,6 +54,7 @@ Martin Milan
 Add a comment...
 
 
-maminka v nějakým zařízení a teďka vy jako #aaa dcera za ní přijdete a no a ty seš kdo? A tady je nějaká cizí baba.  1:09:491 hour, 9 minutes, 49 secondsSestříčko, sestříčko, mě tady přišla nějaká cizí baba přip já jí nechci. Jo, já se jí bojím.
+# maminka v nějakým zařízení a teďka vy jako #aaa dcera za ní přijdete a no a ty seš kdo?
+ A tady je nějaká cizí baba.  1:09:491 hour, 9 minutes, 49 secondsSestříčko, sestříčko, mě tady přišla nějaká cizí baba přip já jí nechci. Jo, já se jí bojím.
 
 
