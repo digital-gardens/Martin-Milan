@@ -1,6 +1,9 @@
 youtube transcript Beseda na téma demence seniorů a jak ji rozpoznat.publ.md
 
 
+https://share.gemini.google/TE5BZ5AGLeeV
+
+
 #aaa #n  #y
 #aaa #nn  #yy
 
