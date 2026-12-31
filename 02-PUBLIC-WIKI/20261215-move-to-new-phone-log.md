@@ -47,12 +47,15 @@ Steps: [Move ČSOB to a new Android phone](csob-move-to-new-android-phone.md)
 - [ ] Smart klíč deactivated on the old phone
 
 ## google wallet
-- [ ] Google wallet == Peněženka works on the new phone ... user =  MB,  virtual card is added, payment in kosik.cz todo 
+- [x ] Google wallet == Peněženka works on the new phone ... user =  MB,  virtual card is added, payment in kosik.cz 
 
 
 ## Authenticator apps
 
 - [ ] Codes work on the new phone
+- [x] Mobilní klíč e-government works on the new phone
+- [ ] Mobilní klíč e-government: záloha dat chráněná heslem ... asi má smysl jen pokud někdo nemá bankovní identitu? ... máti ... zkusím cvičně?
+
 
 ## Hand over the old phone
 
