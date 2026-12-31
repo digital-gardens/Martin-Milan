@@ -2629,10 +2629,6 @@
   - - ## Bmp 96 1. Někdo z vás, kdo chutnal dálku, jeden z těch, co rozuměj, ať vám poví, proč mi říkaj, proč mi říkaj ...
   - - ## Na břehu řeky Sázavy je tichý, klidný kraj na břehu řeky modravý, tam osadu prej maj. Když měsíc kraj ten ozáří a ...
   - ###### ////  3 hodiny od léku venlafaxine
-- ###### ----------------------new file 
-- ###### rename v tc
-  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261201.clipboard_log.rr.n8.txt.md
-- ###### ----------------------new file 
 - #TODO preadmble  clipboard_log.rr.n8.txt.md
   - - ## Bmp 96 1. Někdo z vás, kdo chutnal dálku, jeden z těch, co rozuměj, ať vám poví, proč mi říkaj, proč mi říkaj ...
 - # 20261220 04-PRIVATE-WIKI
@@ -2776,3 +2772,37 @@
   - ###### - seconds?
 - ######   - seconds:  - 
   - - # 20261228 Prosím zkus přidat nějaké nadpisy kapitol do toho markdown souboru 
+  - ## 13\. Opakující se IT dotazy a vaskulární demence (1:38:23)
+  - - # prosím o shrnutí kapitol
+ - ###### kanál dobrovolnictví na Discordu.
+ - ###### opakované nastavování techniky přestává dávat smysl, protože skutečný problém není v zařízení.
+- ###### * Zmiňuje i nepříjemný zážitek s paní z Bystrce, která na ni křičela do telefonu kvůli čtyřminutovému zpoždění šaliny.
+- ###### K tématu dobrovolnictví a vzájemné pomoci se krásně hodí píseň *With a Little Help from My Friends* od The Beatles. 🤝👵💻
+   - ###### bočního panelu YouTube.
+  - - # prosím o shrnutí kapitol
+- ###### K tématu vzpomínek, paměti a plynutí času se skvěle hodí **The Beatles – In My Life**.
+  - ### Praxe z univerzity, odměny a netradiční zážitky z terénu (17:26)
+  - # transcript videa pro kapitolu   
+- ###### které mohou porušovat podmínky služby
+  - ###### * Záznam má posloužit i ostatním dobrovolníkům na #Discordu.  
+  - ###### * Záznam má posloužit i ostatním dobrovolníkům na #Discordu.  
+  - ###### - **Jak probíhá zapojení**: Po vyplnění nezávazného registračního formuláře na webu následuje podle článku **Národní asociace dobrovolnictví** krátký online pohovor, zaškolení, doložení výpisu z rejstříku trestů a podpis dobrovolnické smlouvy.
+  - # //  note to human .  https://gemini.google.com/usage  9%
+- ###### *Statistika* z pohádky *Princové jsou na draka* má skvělý kontrast.
+- ###### I ta nejhlubší tma nakonec prohraje s východem slunce.
+- ###### > „Statistika nuda je, má však cenné údaje,
+  - ###### - " Deníček moderního fotra"
+- ###### Tuto fotografii pořídila včera Nataša, když přišla z práce. Na fotografii je zachycen nadšený otec, který v rámci výkonu svého rodičovství prudce rozvíjí své dítě a maximálně se mu v
+  - ###### - 'Mum was a much harder journey. She’s quite articulate and masked really well in front of her doctor and professionals despite the concerns I was expressing.
+  - ###### - My Computer My Way is an AbilityNet run website packed with articles explaining how to use the accessibility features built into your computer, tablet or smartphone. The site is routinely updated as new features and changes are made to the Windows, MacOS, iOS, Chrome OS and Android operating systems
+  - ###### - Cognitive – computer adjustments to do with attention, learning and memory
+- ###### source: "https://alzheimerstech.com/techiuse/"
+- ######   give secondary stats/information like battery levels so I moved to SmartThings as I’m 3 hours away by car.
+  - ###### - One of the main challenges is keeping in touch, especially for long-distance situation. Plus I learned in my support group something really interesting: if you want a person with Alzheimer’s to remember what you tell them, look at them in the eyes while you talk, this will enhance the odds of “stick
+- ###### bixby open conversation history .. add to home screen .. bixby voice commands   
+  - ###### - Important: The Action Blocks app is currently available for English, French, Italian, German, Spanish, Brazilian Portuguese, and Japanese.
+- ###### ----------------------new file 
+- ###### rename v tc
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261201.clipboard_log.rr.n8.txt.md
+- ###### ----------------------new file 
+  - - #TODO preadmble  clipboard_log.rr.n8.txt.md
