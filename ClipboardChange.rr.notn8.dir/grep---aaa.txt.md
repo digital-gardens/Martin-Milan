@@ -2806,3 +2806,13 @@
   - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261201.clipboard_log.rr.n8.txt.md
 - ###### ----------------------new file 
   - - #TODO preadmble  clipboard_log.rr.n8.txt.md
+  - - ###### > „Statistika nuda je, má však cenné údaje,
+  -   - # //  note to human .  https://gemini.google.com/usage  9%
+  - ###### - Aktivace Mobilního klíče 
+  - ###### - Součástí zlepšení uživatelského komfortu jsou nové funkce, které umožňují zobrazit náhled příloh ve formátech PDF, obrázků (JPG, PNG) a ZFO přímo v internetovém prohlížeči – bez nutnosti stahování. Náhledy se otevírají jedním kliknutím v prohlížeči, přičemž samotné přílohy nejsou ukládány do zařízen
+  - ###### - Invalidní třetího stupně
+  - ###### - https://www.datovka.gov.cz/portal/ISDS/nastaveni/informace/
+  - # 20261231
+  - ###### - C:\Users\marti\OneDrive\Dokumenty\DATOVKA-gdrive-mojedatovaschranka.cz
+  - ###### - „Je vhodné zajistit okna, dveře, odstranit nebo zabezpečit nedostatečně ukotvené předměty, stany, skleníky, konstrukce a podobně. Doporučujeme omezit pohyb venku i jízdy autem. V případě nutnosti jízdy jet maximálně opatrně a sledovat dopravní zpravodajství,“ napsali meteorologové ČHMÚ.
+- ###### source: "https://www.denik.cz/pocasi/predpoved-pocasi-boure-eric-chmu-cesko-co-hrozi-snih-vichrice-dest/"
