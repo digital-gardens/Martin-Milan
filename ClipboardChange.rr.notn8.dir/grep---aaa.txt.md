@@ -2816,3 +2816,44 @@
   - ###### - C:\Users\marti\OneDrive\Dokumenty\DATOVKA-gdrive-mojedatovaschranka.cz
   - ###### - „Je vhodné zajistit okna, dveře, odstranit nebo zabezpečit nedostatečně ukotvené předměty, stany, skleníky, konstrukce a podobně. Doporučujeme omezit pohyb venku i jízdy autem. V případě nutnosti jízdy jet maximálně opatrně a sledovat dopravní zpravodajství,“ napsali meteorologové ČHMÚ.
 - ###### source: "https://www.denik.cz/pocasi/predpoved-pocasi-boure-eric-chmu-cesko-co-hrozi-snih-vichrice-dest/"
+- ###### asociace občanských poraden  
+  - - ###### asociace občanských poraden  
+- # 20270101 
+- ###### title: "Deníček moderního pečovatele - Google Gemini"
+  - ###### - Na displeji svítí obří modré tlačítko Pokračovat.
+  - ###### - Připadám si jako lidský stylus.
+  - ###### - K tomuhle životu se perfektně hodí písnička Help! od The Beatles — akorát tady o pomoc nevolá ten, kdo kliká, i když by měl. 🖱️😅
+ - ###### ps5 dying ... get-clipboard -Format Text
+  -   - ###### - „Je vhodné zajistit okna, dveře, odstranit nebo zabezpečit nedostatečně ukotvené předměty, stany, skleníky, konstrukce a podobně. Doporučujeme omezit pohyb venku i jízdy autem. V případě nutnosti jízdy jet maximálně opatrně a sledovat dopravní zpravodajství,“ napsali meteorologové ČHMÚ.
+  -   - ###### - „Je vhodné zajistit okna, dveře, odstranit nebo zabezpečit nedostatečně ukotvené předměty, stany, skleníky, konstrukce a podobně. Doporučujeme omezit pohyb venku i jízdy autem. V případě nutnosti jízdy jet maximálně opatrně a sledovat dopravní zpravodajství,“ napsali meteorologové ČHMÚ.
+  -   - ###### - „Je vhodné zajistit okna, dveře, odstranit nebo zabezpečit nedostatečně ukotvené předměty, stany, skleníky, konstrukce a podobně. Doporučujeme omezit pohyb venku i jízdy autem. V případě nutnosti jízdy jet maximálně opatrně a sledovat dopravní zpravodajství,“ napsali meteorologové ČHMÚ.
+  -   - ###### - „Je vhodné zajistit okna, dveře, odstranit nebo zabezpečit nedostatečně ukotvené předměty, stany, skleníky, konstrukce a podobně. Doporučujeme omezit pohyb venku i jízdy autem. V případě nutnosti jízdy jet maximálně opatrně a sledovat dopravní zpravodajství,“ napsali meteorologové ČHMÚ.
+- ###### ps7   - Get-Clipboard -Delimiter "`r`n", "`n"
+- ######   -   cat C:\Users\marti\OneDrive\Dokumenty\20260511-BIGGER-claude.ai\91438920-24d6-42cf-b257-6ffa459197d8.jsonl  | out-gridview
+- #    Get-Process | Out-GridView	
+- ######   Import-Csv with Out-GridView gives nice results and it can be just a one-liner wrote from memory.	
+- ###### ----------------------new file 
+- ###### rename v tc
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261201.clipboard_log.rr.n8.txt.md
+- ###### ----------------------new file 
+- ###### rename v tc
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261201.clipboard_log.rr.n8.txt.md
+  - - ###### ----------------------new file 	
+- ###### rename v tc	
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261201.clipboard_log.rr.n8.txt.md	
+  - - ###### C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\Charri Lay\November 26, 2026.md	
+  - ###### - C:\Us
+  - - ###### ----------------------new file 
+- ###### rename v tc
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261201.clipboard_log.rr.n8.txt.md
+  - - ###### C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\Charri Lay\November 26, 2026.md
+  - ###### - C:\Users\
+  - - ###### ----------------------new file 
+- ###### rename v tc
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261201.clipboard_log.rr.n8.txt.md
+  - - ###### C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\Charri Lay\November 26, 2026.md
+  - ###### - C:\Users\
+  -   - ##### - #aaa Bmp 130 1. sloka Dávám sbohem všem břehům proklatejm který v drápech má ďábel sám, bílou přídí šalupa My Grave míří ...
+  - #### Bmp 100 1. Když mě brali za vojáka, stříhali mě dohola, já vypadal jsem jako blbec, jak ti všichni doko la, la, la, ... 
+- ###### 130 bmp 1. Býval jsem 
+  - # Source - https://stackoverflow.com/a/60749422
