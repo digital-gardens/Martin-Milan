@@ -2856,4 +2856,25 @@
   -   - ##### - #aaa Bmp 130 1. sloka Dávám sbohem všem břehům proklatejm který v drápech má ďábel sám, bílou přídí šalupa My Grave míří ...
   - #### Bmp 100 1. Když mě brali za vojáka, stříhali mě dohola, já vypadal jsem jako blbec, jak ti všichni doko la, la, la, ... 
 - ###### 130 bmp 1. Býval jsem 
+- # copied lines there 20270101 echo C:\Users\marti\OneDrive\Dokumenty\00-MM\Out-GridView\Out-GridView.f8.ps1
   - # Source - https://stackoverflow.com/a/60749422
+  - - # copied lines there 20270101 
+  - - ###### ----------------------new file 	
+- ###### rename v tc	
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261201.clipboard_log.rr.n8.txt.md	
+  - - ###### ----------------------new file 	
+- ###### rename v tc	
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261201.clipboard_log.rr.n8.txt.md	
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\9.bude.new.clipboard_log.rr.n8.txt.md	
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\9.bude.new.clipboard_log.rr.n8.txt.md	
+  - ###### - ogv -pa -ov yy
+  -   - # Source - https://stackoverflow.com/q/47341167
+  -   - # Source - https://stackoverflow.com/q/47341167
+  - ###### - C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\20261216.ogv.out-gridview.clipboard_log.rr.n8.txt.md
+- ###### C:\Users\marti\OneDrive\11c3aaaa\ClipboardChange.rr.n8.dir\bash.Untitled-2.tsv
+  -   -   - # Source - https://stackoverflow.com/q/47341167
+  - - # #bug BOM is  why is this line not grepped
+- # #q    autohotkey  reload 
+- #    3.    tasks run;  git commit;  copy 11c3  00   ;  - # vscode ^a delete lines 130- ;  tasks run;  git commit 
+- # linksystem namesystem @  aa        a.lang.comp
+- # 5.  ..rr ..rrr ....repeatSpace .mk .new .space 
